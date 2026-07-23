@@ -25,9 +25,10 @@ permalink: /produccion-academica/red-datos.json
 {% endfor %}
 {% for cat in site.data.categorias_archivo %}
 {% assign cat_slug = cat.nombre | slugify %}
+{% assign cat_url_slug = cat.url_slug | default: cat_slug %}
 {% unless first_item %},{% endunless %}
 {% assign first_item = false %}
-{"id": {{ "cat-archivo-" | append: cat_slug | jsonify }}, "type": "categoria", "label": {{ cat.nombre | jsonify }}, "color": "#FFCA39", "url": {{ "/produccion-academica/#" | append: cat_slug | relative_url | jsonify }}, "val": 8}
+{"id": {{ "cat-archivo-" | append: cat_slug | jsonify }}, "type": "categoria", "label": {{ cat.nombre | jsonify }}, "color": "#FFCA39", "url": {{ "/produccion-academica/#" | append: cat_url_slug | relative_url | jsonify }}, "val": 8}
 {% endfor %}
 ],
 "links": [

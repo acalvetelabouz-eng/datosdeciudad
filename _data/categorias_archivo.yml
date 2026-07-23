@@ -30,6 +30,7 @@
   color: "#CEBA90"
 - nombre: "Presupuesto Participativo 2"
   color: "#CEBA90"
+  url_slug: "presupuesto-participativo"
 - nombre: "Seguridad y Convivencia Ciudadana"
   color: "#493289"
 - nombre: "Vivienda y Hábitat"
