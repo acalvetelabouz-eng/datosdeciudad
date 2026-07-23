@@ -2,7 +2,7 @@
 title: "Movilidad y transporte"
 slug: movilidad-transporte
 color: "#006679"
-resumen: "Cómo se mueve la ciudad: sistema integrado de transporte, accidentalidad y malla vial."
+resumen: "¿Cómo se mueve la ciudad: sistema integrado de transporte, accidentalidad y malla vial?"
 orden: 5
 ---
 
