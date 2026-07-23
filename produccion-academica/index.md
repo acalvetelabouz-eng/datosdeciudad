@@ -9,7 +9,7 @@ permalink: /produccion-academica/
 
 {% assign docs_por_categoria = site.data.produccion_academica | group_by: "categoria_principal" | sort: "name" %}
 {% for grupo in docs_por_categoria %}
-<section class="pa-categoria" id="{{ grupo.name | slugify }}">
+<section class="pa-categoria" id="{{ grupo.name | slugify }}" data-categoria="{{ grupo.name | escape }}">
   <h2>{{ grupo.name }} <span class="pa-count">({{ grupo.items | size }})</span></h2>
   <ul class="pa-lista">
     {% assign items_ordenados = grupo.items | sort: "anio" | reverse %}

@@ -50,3 +50,24 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 })();
+
+(function () {
+  var secciones = document.querySelectorAll('.pa-categoria');
+  if (!secciones.length) return;
+
+  var params = new URLSearchParams(window.location.search);
+  var categoria = params.get('categoria');
+  if (!categoria) return; // sin parámetro: mostrar todo (comportamiento normal)
+
+  var match = null;
+  secciones.forEach(function (sec) {
+    if (sec.dataset.categoria === categoria) match = sec;
+  });
+
+  if (!match) return; // no coincide con ninguna sección: fail open, mostrar todo
+
+  secciones.forEach(function (sec) {
+    sec.style.display = (sec === match) ? '' : 'none';
+  });
+  match.scrollIntoView();
+})();
