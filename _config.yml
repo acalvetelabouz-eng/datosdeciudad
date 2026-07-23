@@ -1,0 +1,39 @@
+title: "Datos de Ciudad"
+description: "Directorio y wiki de datos de la ciudad de Medellín — Observatorio Distrital del Concejo de Medellín"
+baseurl: "/datosdeciudad"
+url: "https://acalvetelabouz-eng.github.io"
+lang: es
+
+collections:
+  categorias:
+    output: true
+    permalink: /categorias/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: "categorias"
+    values:
+      layout: "categoria"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+  - node_modules
+  - MANUAL-DE-IDENTIDAD-VISUAL-CON-ANEXOS.pdf
+  - "Manual de submarca - Observatorio Distrital.pdf"
+  - "Observatorio Polítcas Públicas CLAUDE"
+  - docs
+  - "Logo Obervatorio Distrital-Color.png"
+  - "Logo Obervatorio Distrital-Gris.png"

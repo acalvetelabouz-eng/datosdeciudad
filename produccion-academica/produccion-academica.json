@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /produccion-academica/produccion-academica.json
+---
+{{ site.data.produccion_academica | jsonify }}

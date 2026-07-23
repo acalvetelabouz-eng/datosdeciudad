@@ -1,0 +1,15 @@
+<div class="fuente-card" data-tipo="{{ include.fuente.tipo }}">
+  <h3>{{ include.fuente.nombre }}</h3>
+  <p class="fuente-org">{{ include.fuente.organizacion }}</p>
+  <p>{{ include.fuente.que_ofrece }}</p>
+  <dl class="fuente-meta">
+    <dt>Cobertura</dt><dd>{{ include.fuente.cobertura_temporal }}</dd>
+    <dt>Periodicidad</dt><dd>{{ include.fuente.periodicidad }}</dd>
+    <dt>Formato</dt><dd>{{ include.fuente.formato }}</dd>
+  </dl>
+  {% if include.fuente.url %}
+    <a class="fuente-link" href="{{ include.fuente.url }}" target="_blank" rel="noopener">Ir a la fuente →</a>
+  {% else %}
+    <span class="fuente-link disabled">Acceso mediante solicitud</span>
+  {% endif %}
+</div>

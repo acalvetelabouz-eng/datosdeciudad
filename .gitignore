@@ -1,1 +1,7 @@
 .worktrees/
+.superpowers/
+_site/
+.jekyll-cache/
+.bundle/
+vendor/bundle/
+.sass-cache/

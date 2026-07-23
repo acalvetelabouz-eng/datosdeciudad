@@ -1,0 +1,21 @@
+---
+layout: null
+permalink: /search-index.json
+---
+[
+  {% assign total_fuentes = site.data.fuentes | size %}
+  {% for cat in site.categorias %}
+  {
+    "titulo": {{ cat.title | jsonify }},
+    "url": {{ cat.url | relative_url | jsonify }},
+    "contenido": {{ cat.content | strip_html | truncate: 500 | jsonify }}
+  }{% unless forloop.last and total_fuentes == 0 %},{% endunless %}
+  {% endfor %}
+  {% for fuente in site.data.fuentes %}
+  {
+    "titulo": {{ fuente.nombre | jsonify }},
+    "url": {{ '/directorio.html' | relative_url | jsonify }},
+    "contenido": {{ fuente.organizacion | append: ' ' | append: fuente.que_ofrece | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+]

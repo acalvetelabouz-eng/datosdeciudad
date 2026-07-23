@@ -214,3 +214,9 @@ durante la implementación, no darse por sentadas de este listado inicial.
 8. Verificación local (build + revisión de enlaces) y guía de despliegue en GitHub
    Pages para el repo ya creado por el usuario, incluyendo el recordatorio de revisar
    permisos de Google Drive.
+
+## Nota de despliegue (post-implementación)
+
+Antes de anunciar el sitio como público:
+1. En GitHub → Settings → Pages del repo `datosdeciudad`, confirmar que "Source" apunta a la rama `main`/`master` (build nativo de Jekyll, sin Actions).
+2. Verificar manualmente, en Google Drive, que los 114 enlaces de `_data/produccion_academica.yml` tengan permiso "Cualquier persona con el enlace puede ver" — este script no puede comprobar permisos, solo que la URL responde.
