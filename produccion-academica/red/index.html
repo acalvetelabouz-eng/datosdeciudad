@@ -166,19 +166,15 @@ permalink: /produccion-academica/red/
   fetch((window.baseurlRed || '{{ site.baseurl }}') + '/produccion-academica/red-datos.json')
     .then(function (r) { return r.json(); })
     .then(function (data) {
-      var docsCount = 0, fuentesCount = 0;
-      var catCounts = {};
+      var docsCount = 0, fuentesCount = 0, catsCount = 0;
       data.nodes.forEach(function (n) {
         if (n.type === 'documento') docsCount++;
         else if (n.type === 'fuente') fuentesCount++;
-        else {
-          catCounts[n.label] = catCounts[n.label] || { color: n.color, count: 0 };
-          catCounts[n.label].count++;
-        }
+        else catsCount++;
       });
       document.getElementById('stat-docs').textContent = docsCount;
       document.getElementById('stat-fuentes').textContent = fuentesCount;
-      document.getElementById('stat-cats').textContent = Object.keys(catCounts).length;
+      document.getElementById('stat-cats').textContent = catsCount;
 
       var legendList = document.getElementById('legend-list');
       // Category hub nodes are all rendered gold (n.color), so grouping by
