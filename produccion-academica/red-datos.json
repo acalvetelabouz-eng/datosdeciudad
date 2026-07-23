@@ -9,26 +9,26 @@ permalink: /produccion-academica/red-datos.json
 {% assign doc_color_entry = site.data.categorias_archivo | where: "nombre", doc.categoria_principal | first %}
 {% unless first_item %},{% endunless %}
 {% assign first_item = false %}
-{"id": {{ "doc-" | append: doc.id | jsonify }}, "type": "documento", "label": {{ doc.titulo | jsonify }}, "color": {{ doc_color_entry.color | jsonify }}, "url": {{ "/produccion-academica/documento.html?id=" | append: doc.id | relative_url | jsonify }}, "val": 3}
+{"id": {{ "doc-" | append: doc.id | jsonify }}, "type": "documento", "label": {{ doc.titulo | jsonify }}, "color": {{ doc_color_entry.color | jsonify }}, "category_color": {{ doc_color_entry.color | jsonify }}, "url": {{ "/produccion-academica/documento.html?id=" | append: doc.id | relative_url | jsonify }}, "val": 3}
 {% endfor %}
 {% for fuente in site.data.fuentes %}
 {% assign primer_slug = fuente.categorias | first %}
 {% assign fuente_cat_page = site.categorias | where: "slug", primer_slug | first %}
 {% unless first_item %},{% endunless %}
 {% assign first_item = false %}
-{"id": {{ "fuente-" | append: fuente.id | jsonify }}, "type": "fuente", "label": {{ fuente.nombre | jsonify }}, "color": {{ fuente_cat_page.color | jsonify }}, "url": {{ "/directorio.html" | relative_url | jsonify }}, "val": 3}
+{"id": {{ "fuente-" | append: fuente.id | jsonify }}, "type": "fuente", "label": {{ fuente.nombre | jsonify }}, "color": {{ fuente_cat_page.color | jsonify }}, "category_color": {{ fuente_cat_page.color | jsonify }}, "url": {{ "/directorio.html" | relative_url | jsonify }}, "val": 3}
 {% endfor %}
 {% for cat in site.categorias %}
 {% unless first_item %},{% endunless %}
 {% assign first_item = false %}
-{"id": {{ "cat-site-" | append: cat.slug | jsonify }}, "type": "categoria", "label": {{ cat.title | jsonify }}, "color": "#FFCA39", "url": {{ cat.url | relative_url | jsonify }}, "val": 8}
+{"id": {{ "cat-site-" | append: cat.slug | jsonify }}, "type": "categoria", "label": {{ cat.title | jsonify }}, "color": "#FFCA39", "category_color": {{ cat.color | jsonify }}, "url": {{ cat.url | relative_url | jsonify }}, "val": 8}
 {% endfor %}
 {% for cat in site.data.categorias_archivo %}
 {% assign cat_slug = cat.nombre | slugify %}
 {% assign cat_url_slug = cat.url_slug | default: cat_slug %}
 {% unless first_item %},{% endunless %}
 {% assign first_item = false %}
-{"id": {{ "cat-archivo-" | append: cat_slug | jsonify }}, "type": "categoria", "label": {{ cat.nombre | jsonify }}, "color": "#FFCA39", "url": {{ "/produccion-academica/#" | append: cat_url_slug | relative_url | jsonify }}, "val": 8}
+{"id": {{ "cat-archivo-" | append: cat_slug | jsonify }}, "type": "categoria", "label": {{ cat.nombre | jsonify }}, "color": "#FFCA39", "category_color": {{ cat.color | jsonify }}, "url": {{ "/produccion-academica/#" | append: cat_url_slug | relative_url | jsonify }}, "val": 8}
 {% endfor %}
 ],
 "links": [

@@ -181,21 +181,37 @@ permalink: /produccion-academica/red/
       document.getElementById('stat-cats').textContent = Object.keys(catCounts).length;
 
       var legendList = document.getElementById('legend-list');
-      var categoryColors = {};
+      // Category hub nodes are all rendered gold (n.color), so grouping by
+      // rendered color can't distinguish categories. Group instead by
+      // category_color (the real, per-category color also used to tint
+      // that category's documento/fuente nodes), and take the label(s)
+      // from the actual category nodes that own that color.
+      var colorToLabels = {};
       data.nodes.forEach(function (n) {
-        if (n.type !== 'categoria') categoryColors[n.color] = categoryColors[n.color] || n.label;
+        if (n.type === 'categoria') {
+          colorToLabels[n.category_color] = colorToLabels[n.category_color] || [];
+          if (colorToLabels[n.category_color].indexOf(n.label) === -1) {
+            colorToLabels[n.category_color].push(n.label);
+          }
+        }
       });
-      Object.keys(categoryColors).sort().forEach(function (color) {
-        var count = data.nodes.filter(function (n) { return n.color === color && n.type !== 'categoria'; }).length;
+      var legendColors = {};
+      data.nodes.forEach(function (n) {
+        if (n.type !== 'categoria') legendColors[n.category_color] = true;
+      });
+      Object.keys(legendColors).sort().forEach(function (color) {
+        var count = data.nodes.filter(function (n) { return n.category_color === color && n.type !== 'categoria'; }).length;
+        var labels = colorToLabels[color] || ['(sin categoría)'];
         var item = document.createElement('div');
         item.className = 'legend-item';
         item.dataset.color = color;
-        item.innerHTML = '<span class="dot" style="background:' + color + '"></span><span class="name">' + categoryColors[color] + '</span><span class="count">' + count + '</span>';
+        item.title = labels.join(', ');
+        item.innerHTML = '<span class="dot" style="background:' + color + '"></span><span class="name">' + labels.join(' / ') + '</span><span class="count">' + count + '</span>';
         item.addEventListener('click', function () {
           item.classList.toggle('dim');
           var dimmedColors = Array.prototype.slice.call(legendList.querySelectorAll('.legend-item.dim')).map(function (el) { return el.dataset.color; });
           Graph.nodeColor(function (n) {
-            return dimmedColors.indexOf(n.color) !== -1 ? 'rgba(150,150,150,0.15)' : n.color;
+            return n.type !== 'categoria' && dimmedColors.indexOf(n.category_color) !== -1 ? 'rgba(150,150,150,0.15)' : n.color;
           });
         });
         legendList.appendChild(item);
