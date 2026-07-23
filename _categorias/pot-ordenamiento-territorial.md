@@ -2,7 +2,7 @@
 title: "Ordenamiento territorial (POT)"
 slug: pot-ordenamiento-territorial
 color: "#595859"
-resumen: "Cómo está ordenado el territorio: usos del suelo, tratamientos urbanísticos y seguimiento al POT."
+resumen: "¿Cómo está ordenado el territorio: usos del suelo, tratamientos urbanísticos y seguimiento al POT?"
 orden: 9
 ---
 
