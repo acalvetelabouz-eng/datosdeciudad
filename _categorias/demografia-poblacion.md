@@ -2,7 +2,7 @@
 title: "Demografía y población"
 slug: demografia-poblacion
 color: "#305B75"
-resumen: "Cuántos somos, cómo crece y envejece la población de Medellín, y cómo se distribuye por comuna."
+resumen: "¿Cuántos somos, cómo crece y envejece la población de Medellín, y cómo se distribuye por comuna?"
 orden: 1
 ---
 
