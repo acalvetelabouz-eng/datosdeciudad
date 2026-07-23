@@ -1,1 +1,43 @@
-[]
+- id: dane-proyecciones-poblacion-medellin
+  nombre: "Proyecciones de población municipal (incluye Medellín)"
+  organizacion: "DANE"
+  tipo: oficial
+  url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion"
+  que_ofrece: "Series de proyecciones y retroproyecciones de población para los municipios de Colombia, incluida Medellín, desagregadas por área (urbano/rural), sexo y edad, calculadas a partir del Censo Nacional de Población y Vivienda 2018."
+  cobertura_temporal: "1985–2042 a nivel municipal, con base en el Censo 2018"
+  periodicidad: "Actualización periódica (última actualización: agosto de 2025)"
+  formato: "Portal web / hojas de cálculo Excel descargables"
+  categorias: ["demografia-poblacion"]
+
+- id: dane-censo-nacional-poblacion-vivienda-2018
+  nombre: "Censo Nacional de Población y Vivienda (CNPV) 2018"
+  organizacion: "DANE"
+  tipo: oficial
+  url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/censo-nacional-de-poblacion-y-vivenda-2018"
+  que_ofrece: "Resultados oficiales del censo 2018: población total, estructura por edad y sexo, pertenencia étnica y condiciones de vivienda, con desagregación municipal para Medellín y comparación con el Censo General 2005."
+  cobertura_temporal: "Censo 2018 (comparable con el Censo General 2005)"
+  periodicidad: "Censo decenal (última versión disponible: 2018)"
+  formato: "Portal web, hojas de cálculo, geovisor e infografías descargables"
+  categorias: ["demografia-poblacion"]
+
+- id: alcaldia-medellin-proyecciones-poblacion-comuna
+  nombre: "Proyecciones de Población, Viviendas y Hogares por comuna y corregimiento"
+  organizacion: "Alcaldía de Medellín – Departamento Administrativo de Planeación"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/centro-documental/proyecciones-poblacion-viviendas-y-hogares/"
+  que_ofrece: "Proyecciones de población, vivienda y hogares desagregadas por las 16 comunas y 5 corregimientos de Medellín, con desagregación por sexo y edad, esperanza de vida, razón de dependencia y otros indicadores demográficos."
+  cobertura_temporal: "1993–2030, por comuna y corregimiento"
+  periodicidad: "Actualización periódica (última actualización: julio de 2025)"
+  formato: "Hojas de cálculo Excel / tablero interactivo Power BI"
+  categorias: ["demografia-poblacion"]
+
+- id: medellin-como-vamos-retos-2025-demografico
+  nombre: "Retos de Medellín 2025 — cambio demográfico"
+  organizacion: "Medellín Cómo Vamos"
+  tipo: veeduria
+  url: "https://www.medellincomovamos.org/download/retos-de-medellin-2025/"
+  que_ofrece: "Análisis ciudadano e independiente sobre el envejecimiento poblacional, la caída sostenida de la natalidad y el cambio en la composición de los hogares en Medellín, con series históricas y proyecciones a 2035."
+  cobertura_temporal: "Serie 2005–2025, con proyecciones a 2035"
+  periodicidad: "Publicación anual"
+  formato: "Informe en PDF descargable"
+  categorias: ["demografia-poblacion"]
