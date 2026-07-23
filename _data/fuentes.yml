@@ -602,3 +602,69 @@
   periodicidad: "Página institucional actualizada según el avance de los programas municipales de servicios públicos"
   formato: "Página web institucional"
   categorias: ["servicios-publicos"]
+
+- id: isvimed-alcaldia-viviendas-entregadas-2025
+  nombre: "Isvimed proyecta la construcción de 1.383 viviendas más en Medellín"
+  organizacion: "Alcaldía de Medellín / Instituto Social de Vivienda y Hábitat de Medellín (Isvimed)"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/tras-su-recuperacion-financiera-e-institucional-isvimed-proyecta-la-construccion-de-1-383-viviendas-mas-en-medellin/"
+  que_ofrece: "Noticia de la sala de prensa de la Alcaldía de Medellín, con byline 'Isvimed - Andrea Gaviria Arango' fechado el 21 de diciembre de 2025 a las 2:19 p.m., titulada 'Tras su recuperación financiera e institucional, Isvimed proyecta la construcción de 1.383 viviendas más en Medellín'. Reporta que en 2025 el Instituto Social de Vivienda y Hábitat de Medellín (Isvimed) entregó 588 viviendas nuevas en los proyectos La Playita, La Colinita, Ventto y El Triunfo, con una inversión superior a 98.000 millones de pesos, y que proyecta la construcción de 1.383 viviendas adicionales en los próximos años. Sobre mejoramiento de vivienda, indica que en 2025 se distribuyeron 7.200 subsidios de mejoramiento, con 3.700 viviendas ya intervenidas y 3.500 en proceso, con una inversión de 124.000 millones de pesos (77 % del Distrito y 23 % de aliados). Reporta también que en la Feria Distrital de la Vivienda Social se ofrecieron 1.199 viviendas VIS y VIP, con 16.164 millones de pesos adjudicados en cierres financieros a la fecha, que en 2025 se habilitaron 935 inmuebles de Vivienda de Interés Prioritario (VIP) en Antioquia frente a solo 64 habilitados en todo 2024, y que se recuperaron 67 apartamentos abandonados para su entrega."
+  cobertura_temporal: "Balance de gestión de Isvimed para el año 2025 (viviendas entregadas, mejoramientos y feria de vivienda), con comparación frente a la habilitación de VIP en Antioquia en 2024 y proyección de construcción para los años siguientes"
+  periodicidad: "Noticias de gestión de Isvimed publicadas de forma irregular por la sala de prensa de la Alcaldía de Medellín"
+  formato: "Noticia web"
+  categorias: ["vivienda"]
+
+- id: todospormedellin-deficit-habitacional-vivienda
+  nombre: "Vivienda — Todos por Medellín"
+  organizacion: "Todos por Medellín (veeduría ciudadana)"
+  tipo: veeduria
+  url: "https://todospormedellin.org/vivienda/"
+  que_ofrece: "Página temática sobre vivienda del sitio web de Todos por Medellín, veeduría ciudadana fundada en 2020 ('Nacimos en 2020 para promover la participación ciudadana, cuidar el patrimonio público y generar conversaciones ciudadanas informadas'), integrada por cerca de 50 personas y organizaciones que hacen seguimiento a la gestión pública en Medellín y el área metropolitana. Reporta que, según información entregada por la Administración Distrital para 2024, la ciudad tenía un déficit habitacional del 19,1 % (192.475 hogares), del cual 3,8 % corresponde a déficit cuantitativo (38.206 unidades) y 15,3 % a déficit cualitativo (154.269 unidades); para años anteriores señala 3,9 % cuantitativo y 16,6 % cualitativo en 2023, y 1,8 % cuantitativo y 13,5 % cualitativo en 2022. Desagrega también el déficit de 2024 por comuna: en déficit cuantitativo, las de mayor magnitud son Robledo (6.533), Manrique (4.949), Villa Hermosa (3.687), Popular (3.203), San Cristóbal (2.181) y Castilla (2.171); en déficit cualitativo, San Javier (15.000), Popular (13.104), Manrique (13.101), Villa Hermosa (11.797), Robledo (11.615) y San Cristóbal (10.757). La página no muestra fecha de publicación ni de última actualización, y no identifica un documento o instrumento específico como fuente de las cifras más allá de 'información entregada por la administración distrital'."
+  cobertura_temporal: "Déficit habitacional cuantitativo y cualitativo de Medellín para 2022, 2023 y 2024, con desglose por comuna para 2024, según datos atribuidos a la Administración Distrital"
+  periodicidad: "Página de análisis actualizada de forma no periódica por la organización"
+  formato: "Página web"
+  categorias: ["vivienda"]
+
+- id: dane-deficit-habitacional
+  nombre: "Déficit habitacional — DANE"
+  organizacion: "DANE"
+  tipo: oficial
+  url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/deficit-habitacional"
+  que_ofrece: "Página temática de estadísticas del DANE sobre déficit habitacional, indicador que distingue el déficit cuantitativo (hogares en viviendas con carencias estructurales o de espacio que exigen sumar unidades nuevas al parque habitacional del país) del déficit cualitativo (viviendas que requieren mejoras o adecuaciones para cumplir condiciones adecuadas de habitabilidad). Según la ronda más reciente citada en la página, la Encuesta Nacional de Calidad de Vida (ECV) 2021, el número de hogares que habitaba en viviendas distintas de la tradicional indígena era de 16.908 miles a nivel nacional, con un déficit total de 31,0 % (7,5 % cuantitativo y 23,5 % cualitativo). La página enlaza también los boletines técnicos de la ronda 2020 (publicada el 2 de septiembre de 2021) y la actualización metodológica del indicador con base en el Censo Nacional de Población y Vivienda (CNPV) 2018 y apoyo de ONU-Hábitat (publicada el 16 de abril de 2020). Las cifras que muestra el cuerpo de esta página corresponden al nivel nacional, sin desagregación municipal visible en ella."
+  cobertura_temporal: "Resultados por ronda de la Encuesta Nacional de Calidad de Vida para 2020 y 2021, sobre la metodología basada en el Censo Nacional de Población y Vivienda (CNPV) 2018, a nivel nacional"
+  periodicidad: "Actualización según cada ronda de la Encuesta Nacional de Calidad de Vida (ECV), aproximadamente anual"
+  formato: "Página web con boletines técnicos en PDF y anexos en Excel descargables"
+  categorias: ["vivienda"]
+
+- id: dane-geovisor-deficit-habitacional
+  nombre: "Geovisor Déficit Habitacional CNPV 2018 — DANE"
+  organizacion: "DANE"
+  tipo: oficial
+  url: "https://geoportal.dane.gov.co/geovisores/sociedad/deficit-habitacional/"
+  que_ofrece: "Geovisor del Geoportal del DANE, publicado el 29 de abril de 2019, que permite consultar el déficit habitacional cuantitativo y cualitativo —y sus componentes: tipo de vivienda, material de paredes, hacinamiento, pisos, cocina, acceso a acueducto y alcantarillado, energía eléctrica y recolección de basuras— con base en el Censo Nacional de Población y Vivienda (CNPV) 2018, filtrando por departamento, municipio, clase (urbano/rural) y centro poblado, con un mapa de intensidad de color en el que los tonos más oscuros representan mayores rangos de déficit. Permite obtener así el déficit habitacional específico de Medellín según el Censo 2018 al seleccionar el municipio en el filtro correspondiente, aunque la vista que carga por defecto muestra datos de Bogotá D.C., no de Medellín."
+  cobertura_temporal: "Datos del Censo Nacional de Población y Vivienda (CNPV) 2018, consultables por departamento y municipio, con el geovisor publicado el 29 de abril de 2019"
+  periodicidad: "Herramienta basada en el CNPV 2018, sin evidencia de actualización periódica posterior a partir de nuevas rondas censales"
+  formato: "Geovisor interactivo (mapa web)"
+  categorias: ["vivienda"]
+
+- id: camacol-antioquia-ventas-vivienda-h1-2025
+  nombre: "Ventas de vivienda en Antioquia crecen el 30,1 % en el primer semestre 2025"
+  organizacion: "Camacol Antioquia (Cámara Colombiana de la Construcción, Regional Antioquia)"
+  tipo: veeduria
+  url: "https://www.camacolantioquia.org.co/2025/08/28/ventas-de-vivienda-en-antioquia-crecen-el-301-en-el-primer-semestre-2025-continua-la-recuperacion-del-sector-de-la-construccion-en-la-region-2/"
+  que_ofrece: "Boletín de prensa publicado en el sitio web de Camacol Antioquia, sin fecha de publicación explícita en el cuerpo del artículo (la ruta de la URL sugiere el 28 de agosto de 2025), titulado 'Ventas de vivienda en Antioquia crecen el 30,1 % en el primer semestre 2025. Continúa la recuperación del sector de la construcción en la región'. Reporta que entre enero y junio de 2025 se vendieron cerca de 11.000 viviendas nuevas en el departamento, un incremento del 30,1 % frente al mismo período de 2024, con crecimientos de 28,8 % en vivienda de interés social (VIS) y 31,3 % en vivienda no VIS. Señala además que había 381 proyectos activos en oferta en el departamento, equivalentes a 19.440 unidades habitacionales, y que entre julio de 2025 y junio de 2027 se proyectaba el inicio de 176 nuevos proyectos residenciales y 25 no residenciales, con cerca de 2,5 millones de m² de inicios de obra proyectados en el territorio."
+  cobertura_temporal: "Ventas de vivienda nueva en Antioquia entre enero y junio de 2025, comparadas con el mismo período de 2024"
+  periodicidad: "Boletines de coyuntura inmobiliaria publicados periódicamente por Camacol Antioquia"
+  formato: "Noticia web / boletín de prensa"
+  categorias: ["vivienda"]
+
+- id: camacol-antioquia-balance-vivienda-2025
+  nombre: "Antioquia muestra dinámica diferencial en edificaciones jalonadas por la vivienda — balance 2025"
+  organizacion: "Camacol Antioquia (Cámara Colombiana de la Construcción, Regional Antioquia)"
+  tipo: veeduria
+  url: "https://www.camacolantioquia.org.co/2026/02/12/expoinmobiliaria-2026-rompe-record-con-una-oferta-de-518-proyectos-nuevos/"
+  que_ofrece: "Boletín de prensa de Camacol Antioquia con dateline 'Medellín, 10 de febrero de 2026', titulado 'Antioquia muestra dinámica diferencial en edificaciones jalonadas por la vivienda y proyecta importantes expectativas a partir de Expoinmobiliaria 2026'. Reporta el balance del sector de la construcción de vivienda en Antioquia para el año 2025 completo: 23.762 unidades de vivienda nueva vendidas, un crecimiento de 31,7 % frente a 2024 —cerca del triple del 12,4 % registrado a nivel nacional en el mismo período—, 17.187 viviendas iniciadas, 22.641 unidades lanzadas en proyectos nuevos, y licencias de construcción aprobadas para 3.707.840 m² (equivalentes al 19 % del área licenciada en el país, con 80 % de uso residencial y 20 % no residencial), cifras que el boletín asocia con 491.000 empleos directos e indirectos generados por la actividad edificadora. Señala que marzo y agosto de 2025 —coincidiendo con las ferias Expoinmobiliaria 2025 y el Salón del Inmueble— fueron los meses de mayor venta, con más de 2.600 unidades vendidas cada uno, y anuncia que Expoinmobiliaria 2026 ofrecerá una cifra récord de 518 proyectos de vivienda y otras edificaciones, los días 27 y 28 de febrero y 1 de marzo de 2026."
+  cobertura_temporal: "Balance de ventas, iniciaciones, lanzamientos y licencias de construcción de vivienda en Antioquia para el año 2025 completo, comparado con 2024"
+  periodicidad: "Boletines de coyuntura inmobiliaria publicados periódicamente por Camacol Antioquia"
+  formato: "Noticia web / boletín de prensa"
+  categorias: ["vivienda"]
