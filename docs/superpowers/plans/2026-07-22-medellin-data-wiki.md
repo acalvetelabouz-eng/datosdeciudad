@@ -878,10 +878,10 @@ Run:
 
 ```bash
 bundle exec jekyll build
-python -c "import json; json.load(open('_site/datosdeciudad/search-index.json', encoding='utf-8')); print('valid JSON')"
+python -c "import json; json.load(open('_site/search-index.json', encoding='utf-8')); print('valid JSON')"
 ```
 
-Expected: prints `valid JSON` (adjust the path if `baseurl` changes where Jekyll writes it — it will be under `_site/<baseurl>/search-index.json` since `baseurl: /datosdeciudad` is set).
+Expected: prints `valid JSON`. Note: Jekyll's `baseurl` config only affects generated URLs (`relative_url`), not the physical `_site/` output layout — the file lands at `_site/search-index.json`, not nested under a `datosdeciudad/` subdirectory.
 
 - [ ] **Step 4: Commit**
 
@@ -988,7 +988,7 @@ Run:
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/demografia-poblacion/index.html && echo "OK: page built"
+test -f _site/categorias/demografia-poblacion/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links**
@@ -1049,7 +1049,7 @@ orden: 2
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/economia-empleo/index.html && echo "OK: page built"
+test -f _site/categorias/economia-empleo/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links**
@@ -1108,7 +1108,7 @@ orden: 3
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/presupuesto-hacienda/index.html && echo "OK: page built"
+test -f _site/categorias/presupuesto-hacienda/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links** — `python scripts/check_links.py _data/fuentes.yml url`
@@ -1165,7 +1165,7 @@ orden: 4
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/seguridad-convivencia/index.html && echo "OK: page built"
+test -f _site/categorias/seguridad-convivencia/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links** — `python scripts/check_links.py _data/fuentes.yml url`
@@ -1222,7 +1222,7 @@ orden: 5
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/movilidad-transporte/index.html && echo "OK: page built"
+test -f _site/categorias/movilidad-transporte/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links** — `python scripts/check_links.py _data/fuentes.yml url`
@@ -1279,7 +1279,7 @@ orden: 6
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/salud/index.html && echo "OK: page built"
+test -f _site/categorias/salud/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links** — `python scripts/check_links.py _data/fuentes.yml url`
@@ -1336,7 +1336,7 @@ orden: 7
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/educacion/index.html && echo "OK: page built"
+test -f _site/categorias/educacion/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links** — `python scripts/check_links.py _data/fuentes.yml url`
@@ -1393,7 +1393,7 @@ orden: 8
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/medio-ambiente/index.html && echo "OK: page built"
+test -f _site/categorias/medio-ambiente/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links** — `python scripts/check_links.py _data/fuentes.yml url`
@@ -1450,7 +1450,7 @@ orden: 9
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/pot-ordenamiento-territorial/index.html && echo "OK: page built"
+test -f _site/categorias/pot-ordenamiento-territorial/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links** — `python scripts/check_links.py _data/fuentes.yml url`
@@ -1506,7 +1506,7 @@ orden: 10
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/servicios-publicos/index.html && echo "OK: page built"
+test -f _site/categorias/servicios-publicos/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links** — `python scripts/check_links.py _data/fuentes.yml url`
@@ -1563,7 +1563,7 @@ orden: 11
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/categorias/vivienda/index.html && echo "OK: page built"
+test -f _site/categorias/vivienda/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 6: Check links** — `python scripts/check_links.py _data/fuentes.yml url`
@@ -1751,7 +1751,7 @@ Run:
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/produccion-academica/index.html && echo "OK: page built"
+test -f _site/produccion-academica/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 5: Manual browser check**
@@ -1849,8 +1849,8 @@ Run:
 
 ```bash
 bundle exec jekyll build
-python -c "import json; d = json.load(open('_site/datosdeciudad/produccion-academica/produccion-academica.json', encoding='utf-8')); assert len(d) == 114; print('OK: 114 docs in JSON')"
-test -f _site/datosdeciudad/produccion-academica/documento.html && echo "OK: page built"
+python -c "import json; d = json.load(open('_site/produccion-academica/produccion-academica.json', encoding='utf-8')); assert len(d) == 114; print('OK: 114 docs in JSON')"
+test -f _site/produccion-academica/documento.html && echo "OK: page built"
 ```
 
 - [ ] **Step 5: Manual browser check**
@@ -1924,7 +1924,7 @@ Run:
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/produccion-academica/red/index.html && echo "OK: page built"
+test -f _site/produccion-academica/red/index.html && echo "OK: page built"
 ```
 
 - [ ] **Step 5: Manual browser check**
@@ -1979,7 +1979,7 @@ Run:
 
 ```bash
 bundle exec jekyll build
-test -f _site/datosdeciudad/acerca.html && echo "OK: page built"
+test -f _site/acerca.html && echo "OK: page built"
 ```
 
 - [ ] **Step 3: Commit**
@@ -2025,7 +2025,7 @@ for path in \
   "categorias/pot-ordenamiento-territorial/index.html" \
   "categorias/servicios-publicos/index.html" \
   "categorias/vivienda/index.html"; do
-  test -f "_site/datosdeciudad/$path" && echo "OK  $path" || echo "MISSING  $path"
+  test -f "_site/$path" && echo "OK  $path" || echo "MISSING  $path"
 done
 ```
 
