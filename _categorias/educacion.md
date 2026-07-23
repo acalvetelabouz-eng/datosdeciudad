@@ -2,7 +2,7 @@
 title: "Educación"
 slug: educacion
 color: "#8B8B84"
-resumen: "Cobertura educativa, calidad (pruebas Saber) y deserción escolar."
+resumen: "¿Cobertura educativa, calidad (pruebas Saber) y deserción escolar?"
 orden: 7
 ---
 
