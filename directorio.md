@@ -23,6 +23,7 @@ title: Directorio de Fuentes
   </select>
 </div>
 
+<div class="table-scroll">
 <table id="directorio-tabla">
   <thead>
     <tr><th>Fuente</th><th>Organización</th><th>Categorías</th><th>Tipo</th><th>Periodicidad</th><th>Enlace</th></tr>
@@ -42,3 +43,4 @@ title: Directorio de Fuentes
     {% endfor %}
   </tbody>
 </table>
+</div>
