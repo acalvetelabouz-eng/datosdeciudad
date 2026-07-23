@@ -230,14 +230,14 @@
   categorias: ["movilidad-transporte"]
 
 - id: amva-observatorio-encuesta-origen-destino
-  nombre: "Observatorio de Movilidad – visor histórico de la Encuesta Origen Destino"
+  nombre: "Observatorio de Movilidad – visor interactivo de la Encuesta Origen-Destino 2017"
   organizacion: "Área Metropolitana del Valle de Aburrá (AMVA)"
   tipo: oficial
   url: "https://www.metropol.gov.co/observatorio/Paginas/encuestaorigendestino.aspx"
-  que_ofrece: "Visor gráfico de los resultados históricos de la Encuesta Origen-Destino organizados en siete ejes temáticos (estadísticas generales, motorización, distribución geográfica por macrozona, patrones de movilidad, caracterización de viajes, tenencia vehicular y caracterización socioeconómica), base técnica del Plan Maestro de Movilidad del Valle de Aburrá."
-  cobertura_temporal: "Rondas históricas de la encuesta (2005, 2017, 2025)"
-  periodicidad: "Plurianual"
-  formato: "Visor web con exportación a Excel/PDF"
+  que_ofrece: "Visor web interactivo embebido con los resultados de la ronda 2017 de la Encuesta Origen-Destino: reparto modal de los viajes, tiempo y distancia promedio, mapas de flujo de viajes por macrozona (origen y destino) y desagregación por hora del día, género, motivo del viaje, ocupación, estrato, edad y escolaridad, filtrable por zona."
+  cobertura_temporal: "Ronda 2017 de la encuesta (única ronda disponible en este visor)"
+  periodicidad: "Plurianual (la encuesta se repite cada varios años, pero este visor no se ha actualizado con rondas posteriores)"
+  formato: "Visor web interactivo (mapas y gráficos en línea), sin opción de exportación a Excel/PDF"
   categorias: ["movilidad-transporte"]
 
 - id: metro-medellin-memoria-sostenibilidad-2025
@@ -268,7 +268,7 @@
   tipo: veeduria
   url: "https://www.medellincomovamos.org/download/sostenibilidad-futura-del-sistema-de-transporte-publico-del-valle-de-aburra/"
   que_ofrece: "Análisis ciudadano independiente sobre los riesgos financieros y operativos para la sostenibilidad futura del Sistema Integrado de Transporte del Valle de Aburrá (SITVA) tras la pandemia, incluyendo el cambio de hábitos de movilidad hacia modos privados, la dependencia del recaudo de la tarjeta Cívica y el crecimiento de motos y carros particulares."
-  cobertura_temporal: "Análisis pospandemia, publicado en 2025"
+  cobertura_temporal: "Análisis pospandemia, publicado el 8 de abril de 2022"
   periodicidad: "Publicación de análisis periódicos sobre el sector de movilidad y espacio público"
   formato: "Presentación/informe en PDF"
   categorias: ["movilidad-transporte"]
