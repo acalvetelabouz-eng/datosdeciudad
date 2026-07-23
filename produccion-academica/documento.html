@@ -1,0 +1,38 @@
+---
+layout: default
+title: Documento — Producción Académica
+permalink: /produccion-academica/documento.html
+---
+<div id="documento-detalle">Cargando…</div>
+
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var id = parseInt(params.get('id'), 10);
+  var container = document.getElementById('documento-detalle');
+
+  fetch((window.baseurl || '') + '/produccion-academica/produccion-academica.json')
+    .then(function (r) { return r.json(); })
+    .then(function (docs) {
+      var doc = docs.find(function (d) { return d.id === id; });
+      if (!doc) {
+        container.textContent = 'Documento no encontrado.';
+        return;
+      }
+      var estadoOk = doc.estado === 'Disponible';
+      container.innerHTML =
+        '<p class="kicker">' + doc.categoria_principal + '</p>' +
+        '<h1>' + doc.titulo + '</h1>' +
+        '<p class="pa-meta">' + doc.tipo + (doc.anio ? ' · ' + doc.anio : '') + ' · ' + doc.estado + '</p>' +
+        '<p>' + (doc.descripcion || '').replace(/\n/g, '<br>') + '</p>' +
+        '<p><strong>Categorías:</strong> ' + doc.categorias.join(', ') + '</p>' +
+        (doc.nota ? '<p class="pa-nota"><strong>Nota:</strong> ' + doc.nota + '</p>' : '') +
+        (estadoOk && doc.drive_url
+          ? '<a class="drive-btn" href="' + doc.drive_url + '" target="_blank" rel="noopener">Ver en Google Drive</a>'
+          : '<p class="pa-nota"><strong>Informe no disponible.</strong></p>');
+    })
+    .catch(function () {
+      container.textContent = 'No se pudo cargar el documento.';
+    });
+})();
+</script>
