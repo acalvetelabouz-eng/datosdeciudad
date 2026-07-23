@@ -96,3 +96,58 @@
   periodicidad: "Publicación anual"
   formato: "Informe en PDF descargable"
   categorias: ["economia-empleo"]
+
+- id: alcaldia-medellin-presupuesto-general-modificaciones
+  nombre: "Presupuesto General y Modificaciones Presupuestales"
+  organizacion: "Alcaldía de Medellín – Secretaría de Hacienda"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/centro-documental/presupuesto-general-y-modificaciones-presupuestales/"
+  que_ofrece: "Decretos de liquidación del presupuesto general del Distrito, acuerdos del Concejo que lo establecen y los informes de modificaciones presupuestales de ingresos y gastos exigidos por la Ley 1474 de 2011, organizados por vigencia fiscal."
+  cobertura_temporal: "2007–2026"
+  periodicidad: "Publicación anual (presupuesto) y según ocurran las modificaciones"
+  formato: "Documentos PDF (decretos, acuerdos y gacetas oficiales)"
+  categorias: ["presupuesto-hacienda"]
+
+- id: concejo-medellin-presupuesto-ejecucion-presupuestal
+  nombre: "Presupuesto y ejecución presupuestal"
+  organizacion: "Concejo de Medellín – Portal de Transparencia"
+  tipo: oficial
+  url: "https://www.concejodemedellin.gov.co/transparencia/planeacion-presupuesto-e-informes/presupuesto-y-ejecucion-presupuestal/"
+  que_ofrece: "Presupuesto vigente, informes mensuales de ejecución presupuestal, traslados presupuestales y resúmenes de presupuesto ejecutado del Distrito, publicados en cumplimiento de la Ley 1712 de 2014."
+  cobertura_temporal: "2022–2026, con ejecución mes a mes"
+  periodicidad: "Publicación mensual"
+  formato: "Documentos PDF descargables"
+  categorias: ["presupuesto-hacienda"]
+
+- id: contraloria-medellin-informes-auditoria
+  nombre: "Informes de Auditoría"
+  organizacion: "Contraloría General de Medellín"
+  tipo: oficial
+  url: "https://www.cdm.gov.co/cgm/Paginaweb/IP/"
+  que_ofrece: "Informes de auditoría fiscal a la Alcaldía de Medellín y sus entidades descentralizadas, organizados por modalidad de auditoría, entidad auditada, vigencia y tipo, como parte de la vigilancia de la gestión fiscal del Distrito."
+  cobertura_temporal: "2016–2025, con actualización continua"
+  periodicidad: "Publicación continua según el ciclo del Plan de Vigilancia y Control Fiscal"
+  formato: "Carpetas con informes en PDF, organizadas por año y entidad"
+  categorias: ["presupuesto-hacienda"]
+
+- id: dnp-indice-desempeno-fiscal
+  nombre: "Índice de Desempeño Fiscal (IDF) e información fiscal y financiera territorial"
+  organizacion: "Departamento Nacional de Planeación (DNP)"
+  tipo: oficial
+  url: "https://www.dnp.gov.co/LaEntidad_/subdireccion-general-descentralizacion-desarrollo-territorial/direccion-descentralizacion-fortalecimiento-fiscal/Paginas/informacion-fiscal-y-financiera.aspx"
+  que_ofrece: "Resultados del Índice de Desempeño Fiscal (que mide sostenibilidad y eficiencia en el manejo de recursos públicos) y ejecuciones presupuestales consolidadas de ingresos y gastos para todos los municipios y departamentos del país, incluida Medellín."
+  cobertura_temporal: "IDF: 2006–2024; ejecuciones presupuestales municipales: 1984–2024"
+  periodicidad: "Publicación anual"
+  formato: "Boletines PDF, anexos en Excel y tableros interactivos Power BI"
+  categorias: ["presupuesto-hacienda"]
+
+- id: alcaldia-medellin-sala-prensa-presupuesto-2026
+  nombre: "Concejo aprobó presupuesto del Distrito para 2026"
+  organizacion: "Alcaldía de Medellín – Sala de Prensa"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/concejo-aprobo-presupuesto-del-distrito-para-2026-por-12-06-billones-estan-garantizados-los-recursos-para-llevar-la-ciudad-a-otro-nivel-dijo-federico-gutierrez/"
+  que_ofrece: "Comunicado oficial con el desglose del presupuesto aprobado para la vigencia 2026: fuentes de ingreso (ingresos corrientes, recursos de capital, empresas públicas), distribución entre inversión, funcionamiento y deuda, y asignaciones por sector."
+  cobertura_temporal: "Vigencia 2026"
+  periodicidad: "Comunicado anual al aprobarse el presupuesto de cada vigencia"
+  formato: "Página web (noticia de prensa institucional)"
+  categorias: ["presupuesto-hacienda"]

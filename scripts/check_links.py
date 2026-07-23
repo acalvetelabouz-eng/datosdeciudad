@@ -10,6 +10,14 @@ import yaml
 import requests
 
 
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+        "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+    )
+}
+
+
 def check_urls(path, url_field, timeout=10):
     with open(path, encoding="utf-8") as f:
         data = yaml.safe_load(f) or []
@@ -21,9 +29,9 @@ def check_urls(path, url_field, timeout=10):
             continue
         label = entry.get("id", entry.get("nombre", "?"))
         try:
-            resp = requests.head(url, allow_redirects=True, timeout=timeout)
+            resp = requests.head(url, allow_redirects=True, timeout=timeout, headers=HEADERS)
             if resp.status_code >= 400:
-                resp = requests.get(url, allow_redirects=True, timeout=timeout)
+                resp = requests.get(url, allow_redirects=True, timeout=timeout, headers=HEADERS)
             if resp.status_code >= 400:
                 broken.append((label, url, resp.status_code))
         except requests.RequestException as exc:
