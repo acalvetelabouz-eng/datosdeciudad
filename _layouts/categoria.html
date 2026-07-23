@@ -1,0 +1,37 @@
+---
+layout: default
+---
+<article class="categoria" style="--categoria-color: {{ page.color }}">
+  <header class="categoria-header">
+    <span class="categoria-tag" style="background-color: {{ page.color }}">{{ page.title }}</span>
+    <h1>{{ page.title }}</h1>
+    <p class="categoria-resumen">{{ page.resumen }}</p>
+  </header>
+
+  <div class="categoria-body">
+    {{ content }}
+  </div>
+
+  <section class="fuentes-relacionadas">
+    <h2>Fuentes de datos</h2>
+    <div class="fuentes-grid">
+      {% assign fuentes_categoria = site.data.fuentes | where_exp: "f", "f.categorias contains page.slug" %}
+      {% for fuente in fuentes_categoria %}
+        {% include fuente-card.html fuente=fuente %}
+      {% endfor %}
+    </div>
+  </section>
+
+  {% assign cruces = site.data.cruces_produccion_academica[page.slug] %}
+  {% if cruces and cruces.size > 0 %}
+  <section class="estudios-relacionados">
+    <h2>Estudios relacionados del Observatorio</h2>
+    <p>Producción académica histórica del Observatorio de Políticas Públicas sobre este tema:</p>
+    <ul>
+      {% for cat_original in cruces %}
+        <li><a href="{{ '/produccion-academica/' | relative_url }}?categoria={{ cat_original | url_encode }}">{{ cat_original }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</article>
