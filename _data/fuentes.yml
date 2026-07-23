@@ -536,3 +536,69 @@
   periodicidad: "Publicación mensual"
   formato: "Boletín técnico PDF y anexos en Excel/CSV descargables; geovisor interactivo"
   categorias: ["pot-ordenamiento-territorial"]
+
+- id: epm-cobertura-acueducto-alcantarillado-2025
+  nombre: "EPM tiene una cobertura del 98,18 % en acueducto y 96,37 % en alcantarillado en las zonas donde opera en el Valle de Aburrá y Rionegro"
+  organizacion: "Empresas Públicas de Medellín (EPM)"
+  tipo: oficial
+  url: "https://www.epm.com.co/institucional/sala-de-prensa/noticias-y-novedades/epm-cobertura-acueducto-alcantarillado/"
+  que_ofrece: "Boletín de prensa de EPM, publicado el 21 de marzo de 2025, con cifras de cobertura de acueducto y alcantarillado en los diez municipios donde la empresa presta directamente estos servicios —Medellín y, en el Valle de Aburrá, Barbosa, Copacabana, Girardota, Bello, Envigado, Itagüí, Sabaneta, La Estrella y Caldas, además de Rionegro (Oriente antioqueño)—: 98,18 % de cobertura en acueducto (1.452.874 clientes) y 96,37 % en alcantarillado (1.438.223 clientes). Reporta que en 2024 EPM conectó 8.605 viviendas nuevas a estos servicios —a las que se suman otras 917 conectadas por el Distrito de Medellín, para un total de 9.522 familias— y que, entre 2024 y 2027, proyecta una inversión de 330.000 millones de pesos para beneficiar a 59.000 hogares adicionales bajo su meta de universalización, mientras el Distrito de Medellín desarrolla conexiones para otras 13.000 viviendas."
+  cobertura_temporal: "Cifras de cobertura y clientes con corte reportado en el boletín del 21 de marzo de 2025; balance de conexiones de 2024 y proyección de inversión 2024-2027"
+  periodicidad: "Boletines de prensa sobre cobertura publicados de forma irregular por EPM"
+  formato: "Noticia web"
+  categorias: ["servicios-publicos"]
+
+- id: epm-transparencia-cobertura-servicios-publicos
+  nombre: "Cobertura servicios públicos — Apertura informativa en época electoral"
+  organizacion: "Empresas Públicas de Medellín (EPM)"
+  tipo: oficial
+  url: "https://www.epm.com.co/institucional/transparencia/apertura-informativa-en-epoca-electoral/cobertura-servicios-publicos/"
+  que_ofrece: "Página de la sección de transparencia de EPM, publicada en el marco de la apertura informativa en época electoral, con cobertura y número de clientes por servicio a nivel de todo el territorio donde opera la empresa en Colombia (no específico de Medellín), con corte a diciembre de 2021: energía eléctrica, 97,17 % de cobertura (6.481.986 clientes); acueducto, 97,63 % (1.498.664 clientes); alcantarillado, 94,45 % (1.454.216 clientes); aseo, superior al 99,29 % (917.768 clientes); y gas, 85,94 % (1.363.562 clientes). La propia página cita como fuente de estas cifras el Informe de gestión 2021 y el aplicativo interno de cuadro de mando integral de EPM, ambos con corte a diciembre de 2021, y no muestra evidencia de una actualización posterior verificada el 22 de julio de 2026."
+  cobertura_temporal: "Cifras de cobertura con corte a diciembre de 2021 (última actualización verificada de esta página al 22 de julio de 2026)"
+  periodicidad: "Página de transparencia sin periodicidad de actualización explícita; corresponde a un requisito de apertura informativa en época electoral"
+  formato: "Página web institucional"
+  categorias: ["servicios-publicos"]
+
+- id: concejo-medellin-oppcm-tarifas-servicios-publicos-epm
+  nombre: "Tarifas de los servicios públicos de Empresas Públicas de Medellín — Observatorio de Políticas Públicas del Concejo (OPPCM)"
+  organizacion: "Concejo de Medellín – Observatorio de Políticas Públicas del Concejo de Medellín (OPPCM)"
+  tipo: oficial
+  url: "https://www.concejodemedellin.gov.co/wp-content/uploads/files/Tarifas%20de%20los%20servicios%20pu%CC%81blicos%20de%20EPM.pdf"
+  que_ofrece: "Informe de 62 páginas del OPPCM que estudia el comportamiento mensual, entre 2016 y 2020, de las tarifas de gas natural, energía eléctrica, acueducto y alcantarillado prestados directamente por EPM en el Municipio de Medellín, con base en una matriz que el propio Observatorio sistematizó a partir de los reportes tarifarios publicados por EPM para el estrato 4. Documenta, entre otros hallazgos, que el cargo variable de acueducto no registró ninguna disminución entre 2016 y 2020 (su mayor alza fue de cerca de 24 % en agosto de 2016); que el cargo fijo de acueducto tuvo su caída más pronunciada en noviembre de 2018 (cerca de 30 %); que el cargo variable de alcantarillado tuvo su mayor incremento en febrero de 2019 (cerca de 18 %); y que 2020 fue, para energía, acueducto y alcantarillado, un año de menor variación tarifaria, que el informe vincula con la suspensión temporal de incrementos por costos económicos de referencia dispuesta por la CRA (Resolución 936 de 2020) durante la contingencia por COVID-19. También describe el marco normativo aplicable (Ley 142 y Ley 143 de 1994, resoluciones de la CRA y la CREG, y los Acuerdos municipales 60 de 2017 y 029 de 2021 sobre subsidios y contribuciones). El informe no lleva fecha de publicación explícita en la portada; sus referencias bibliográficas más recientes citan el Informe de gestión 2020 de EPM (publicado en 2021) y el Acuerdo municipal 029 de 2021, por lo que se elaboró en 2021 o después."
+  cobertura_temporal: "Comportamiento mensual de las tarifas de gas, energía, acueducto y alcantarillado para el estrato 4 entre 2016 y 2020"
+  periodicidad: "Informe de análisis elaborado por el OPPCM de forma no periódica"
+  formato: "Documento PDF"
+  categorias: ["servicios-publicos"]
+
+- id: sui-superservicios-datos-abiertos
+  nombre: "Datos abiertos — Portal SUI"
+  organizacion: "Superintendencia de Servicios Públicos Domiciliarios (Superservicios)"
+  tipo: oficial
+  url: "https://sui.superservicios.gov.co/Datos-abiertos"
+  que_ofrece: "Página del Portal del Sistema Único de Información (SUI) que, en cumplimiento de las políticas de Gobierno Digital y de apertura de datos, explica que la Superservicios registra en el portal nacional datos.gov.co información de interés sobre los servicios públicos de acueducto, alcantarillado, aseo, energía y gas (natural y GLP), reportada por las empresas prestadoras y otras entidades al SUI; para energía y gas remite a conjuntos de datos separados por restricciones de tamaño de archivo. Plantea como propósito declarado apoyar la transparencia, el acceso público a la información, la competitividad y el desarrollo económico, para que ciudadanos, academia, prestadores y entidades públicas puedan analizar la información y tomar decisiones informadas."
+  cobertura_temporal: "Portal activo; remite a los conjuntos de datos publicados en datos.gov.co, con cobertura temporal propia de cada conjunto"
+  periodicidad: "Actualización continua del portal, según la periodicidad de reporte de cada conjunto de datos"
+  formato: "Página web con enlaces a conjuntos de datos abiertos en datos.gov.co"
+  categorias: ["servicios-publicos"]
+
+- id: superservicios-acueducto-alcantarillado
+  nombre: "Acueducto y alcantarillado — Superintendencia de Servicios Públicos Domiciliarios"
+  organizacion: "Superintendencia de Servicios Públicos Domiciliarios (Superservicios)"
+  tipo: oficial
+  url: "https://www.superservicios.gov.co/Empresas-vigiladas/Acueducto-alcantarillado-y-aseo/Acueducto-y-alcantarillado"
+  que_ofrece: "Página institucional de la Superintendencia Delegada correspondiente, que describe su función de inspección, vigilancia y control sobre la prestación de los servicios de acueducto y alcantarillado: evalúa la gestión técnica, financiera, contable, comercial y administrativa de las empresas prestadoras a partir de la información que estas reportan al Sistema Único de Información (SUI), clasifica a las empresas prestadoras según sus niveles de riesgo, y elabora estudios sectoriales y participa en el análisis de proyectos regulatorios. Da acceso, mediante enlaces, a los listados de empresas vigiladas, evaluaciones de desempeño, niveles de riesgo, programas de gestión e información tarifaria del sector."
+  cobertura_temporal: "Página institucional de funciones y enlaces, sin serie temporal propia"
+  periodicidad: "Página institucional actualizada según los ciclos de vigilancia y reporte del sector"
+  formato: "Página web institucional con enlaces a listados, evaluaciones e información tarifaria"
+  categorias: ["servicios-publicos"]
+
+- id: medellin-subsecretaria-servicios-publicos
+  nombre: "Subsecretaría de Servicios Públicos de Medellín"
+  organizacion: "Alcaldía de Medellín – Secretaría de Gestión y Control Territorial (Subsecretaría de Servicios Públicos)"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/secretaria-gestion-y-control-territorial/subsecretaria-de-servicios-publicos/"
+  que_ofrece: "Página institucional de la Subsecretaría de Servicios Públicos de la Alcaldía de Medellín, encargada de la gestión municipal (distinta de la prestación directa a cargo de EPM) sobre acueducto, alcantarillado, aseo, energía y gas. Describe, con metas propias declaradas en la página, el programa 'Unidos por el Agua' (meta de 50.000 hogares beneficiarios, en alianza con EPM, para ampliar cobertura de acueducto en zonas con crecimiento urbano no controlado) y el programa 'Unidos por el Gas' (meta de 25.230 hogares beneficiados con conexión al servicio de gas natural). Describe también el Plan de Gestión Integral de Residuos Sólidos (PGIRS) como instrumento de planeación municipal para el manejo de residuos sólidos, un programa de modernización del alumbrado público con tecnología LED, y los subsidios del Fondo de Solidaridad y Redistribución de Ingresos (para estratos 1, 2 y 3) y del programa Mínimo Vital de Agua Potable."
+  cobertura_temporal: "Página institucional de programas y metas vigentes, consultada el 22 de julio de 2026, sin fecha de última actualización visible"
+  periodicidad: "Página institucional actualizada según el avance de los programas municipales de servicios públicos"
+  formato: "Página web institucional"
+  categorias: ["servicios-publicos"]
