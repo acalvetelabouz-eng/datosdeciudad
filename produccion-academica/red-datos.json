@@ -1,0 +1,61 @@
+---
+layout: null
+permalink: /produccion-academica/red-datos.json
+---
+{
+"nodes": [
+{% assign first_item = true %}
+{% for doc in site.data.produccion_academica %}
+{% assign doc_color_entry = site.data.categorias_archivo | where: "nombre", doc.categoria_principal | first %}
+{% unless first_item %},{% endunless %}
+{% assign first_item = false %}
+{"id": {{ "doc-" | append: doc.id | jsonify }}, "type": "documento", "label": {{ doc.titulo | jsonify }}, "color": {{ doc_color_entry.color | jsonify }}, "url": {{ "/produccion-academica/documento.html?id=" | append: doc.id | relative_url | jsonify }}, "val": 3}
+{% endfor %}
+{% for fuente in site.data.fuentes %}
+{% assign primer_slug = fuente.categorias | first %}
+{% assign fuente_cat_page = site.categorias | where: "slug", primer_slug | first %}
+{% unless first_item %},{% endunless %}
+{% assign first_item = false %}
+{"id": {{ "fuente-" | append: fuente.id | jsonify }}, "type": "fuente", "label": {{ fuente.nombre | jsonify }}, "color": {{ fuente_cat_page.color | jsonify }}, "url": {{ "/directorio.html" | relative_url | jsonify }}, "val": 3}
+{% endfor %}
+{% for cat in site.categorias %}
+{% unless first_item %},{% endunless %}
+{% assign first_item = false %}
+{"id": {{ "cat-site-" | append: cat.slug | jsonify }}, "type": "categoria", "label": {{ cat.title | jsonify }}, "color": "#FFCA39", "url": {{ cat.url | relative_url | jsonify }}, "val": 8}
+{% endfor %}
+{% for cat in site.data.categorias_archivo %}
+{% assign cat_slug = cat.nombre | slugify %}
+{% unless first_item %},{% endunless %}
+{% assign first_item = false %}
+{"id": {{ "cat-archivo-" | append: cat_slug | jsonify }}, "type": "categoria", "label": {{ cat.nombre | jsonify }}, "color": "#FFCA39", "url": {{ "/produccion-academica/#" | append: cat_slug | relative_url | jsonify }}, "val": 8}
+{% endfor %}
+],
+"links": [
+{% assign first_link = true %}
+{% for doc in site.data.produccion_academica %}
+{% for cat_nombre in doc.categorias %}
+{% assign cat_slug = cat_nombre | slugify %}
+{% unless first_link %},{% endunless %}
+{% assign first_link = false %}
+{"source": {{ "doc-" | append: doc.id | jsonify }}, "target": {{ "cat-archivo-" | append: cat_slug | jsonify }}}
+{% endfor %}
+{% endfor %}
+{% for fuente in site.data.fuentes %}
+{% for cat_slug in fuente.categorias %}
+{% unless first_link %},{% endunless %}
+{% assign first_link = false %}
+{"source": {{ "fuente-" | append: fuente.id | jsonify }}, "target": {{ "cat-site-" | append: cat_slug | jsonify }}}
+{% endfor %}
+{% endfor %}
+{% for entry in site.data.cruces_produccion_academica %}
+{% assign site_slug = entry[0] %}
+{% assign archivo_lista = entry[1] %}
+{% for cat_nombre in archivo_lista %}
+{% assign cat_slug = cat_nombre | slugify %}
+{% unless first_link %},{% endunless %}
+{% assign first_link = false %}
+{"source": {{ "cat-site-" | append: site_slug | jsonify }}, "target": {{ "cat-archivo-" | append: cat_slug | jsonify }}}
+{% endfor %}
+{% endfor %}
+]
+}
