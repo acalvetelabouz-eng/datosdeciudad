@@ -162,3 +162,58 @@
   periodicidad: "Publicación al aprobarse el presupuesto de cada vigencia"
   formato: "Página web (blog institucional)"
   categorias: ["presupuesto-hacienda"]
+
+- id: alcaldia-medellin-sisc
+  nombre: "Sistema de Información para la Seguridad y la Convivencia (SISC)"
+  organizacion: "Alcaldía de Medellín – Secretaría de Seguridad y Convivencia"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/secretaria-seguridad/sisc/"
+  que_ofrece: "Sistema oficial que centraliza los registros administrativos de seguridad y convivencia de la ciudad: serie histórica de homicidios desde 1919 en un tablero interactivo Power BI, boletines semanales ('dateo') de hurtos, extorsión, incautaciones, capturas, lesiones personales y violencia intrafamiliar para Medellín y sus 16 comunas y 5 corregimientos, además de encuestas propias de percepción, victimización y convivencia."
+  cobertura_temporal: "Serie de homicidios desde 1919; boletines semanales y encuestas de percepción/victimización 2016–2024"
+  periodicidad: "Boletines semanales; tablero interactivo con actualización continua"
+  formato: "Tablero interactivo Power BI, boletines e informes en PDF descargables"
+  categorias: ["seguridad-convivencia"]
+
+- id: medicina-legal-presuntos-homicidios-datos-abiertos
+  nombre: "Presuntos Homicidios. Colombia, 2015 a 2024 (cifras definitivas)"
+  organizacion: "Instituto Nacional de Medicina Legal y Ciencias Forenses"
+  tipo: oficial
+  url: "https://www.datos.gov.co/Justicia-y-Derecho/Presuntos-Homicidios-Colombia-2015-a-2024-Cifras-d/vtub-3de2"
+  que_ofrece: "Microdatos de todos los presuntos homicidios investigados por Medicina Legal en Colombia (registro por caso), con variables como año, mes, día y hora del hecho, municipio y departamento (código DANE), sexo y edad de la víctima, mecanismo causal de la lesión y escenario del hecho, lo que permite aislar y analizar los casos ocurridos en Medellín."
+  cobertura_temporal: "2015–2024 (cifras definitivas, sin variación)"
+  periodicidad: "Publicación con corte anual, dentro de la serie de cifras definitivas del informe Forensis"
+  formato: "Base de datos descargable (CSV/JSON) en el portal de Datos Abiertos de Colombia"
+  categorias: ["seguridad-convivencia"]
+
+- id: medellin-como-vamos-20-anos-menos-homicidios
+  nombre: "20 años: menos homicidios, más miedos"
+  organizacion: "Medellín Cómo Vamos"
+  tipo: veeduria
+  url: "https://www.medellincomovamos.org/20-anos-menos-homicidios/"
+  que_ofrece: "Análisis ciudadano e independiente que contrasta dos décadas de cifras de homicidios en Medellín con la evolución de la percepción ciudadana de seguridad, a partir de la Encuesta de Percepción Ciudadana que la organización aplica desde 2006, incluyendo las principales preocupaciones de seguridad reportadas por los habitantes."
+  cobertura_temporal: "2006–2025"
+  periodicidad: "Publicación anual de la encuesta, con análisis especiales por aniversario"
+  formato: "Artículo/informe en página web"
+  categorias: ["seguridad-convivencia"]
+
+- id: policia-nacional-estadistica-delictiva
+  nombre: "Estadística delictiva (delitos contra la seguridad y convivencia ciudadana)"
+  organizacion: "Policía Nacional de Colombia"
+  tipo: oficial
+  url: "https://www.policia.gov.co/estadistica-delictiva"
+  que_ofrece: "Cifras oficiales de 12 categorías de delitos —homicidios, lesiones personales, violencia intrafamiliar, delitos sexuales, extorsión, amenazas, hurto, secuestro y terrorismo, entre otros— con desagregación departamental y municipal (incluida Medellín), en tablas resumen mensuales/anuales y archivos a nivel de registro para análisis detallado."
+  cobertura_temporal: "2020–2026, con corte mensual"
+  periodicidad: "Publicación mensual (los datos de cada mes se extraen el día 16 del mes siguiente)"
+  formato: "Hojas de cálculo Excel (tablas resumen y microdatos a nivel de registro)"
+  categorias: ["seguridad-convivencia"]
+
+- id: casa-de-las-estrategias-capsula-homicidios
+  nombre: "Cápsula de Análisis de Homicidios en Medellín"
+  organizacion: "Casa de las Estrategias, con el Instituto de Estudios Políticos de la Universidad de Antioquia"
+  tipo: academica
+  url: "https://casadelasestrategias.com/capsula-analisis-de-homicidios-2024-ii/"
+  que_ofrece: "Análisis académico periódico de los homicidios en Medellín a partir de los registros administrativos del SISC, con desagregación por sexo y edad de las víctimas, arma empleada, presunto móvil (estructuras criminales, conflictos de convivencia) y comuna, incluyendo el conteo de presuntos feminicidios dentro del total de homicidios."
+  cobertura_temporal: "Análisis periódicos con series recientes (2023–2024)"
+  periodicidad: "Publicación periódica ('cápsulas' de análisis)"
+  formato: "Informe/artículo en página web"
+  categorias: ["seguridad-convivencia"]
