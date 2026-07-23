@@ -2,7 +2,7 @@
 title: "Economía y empleo"
 slug: economia-empleo
 color: "#FF8442"
-resumen: "Qué tan grande es la economía de la ciudad, cuánto empleo genera y qué tan formal es."
+resumen: "¿Qué tan grande es la economía de la ciudad, cuánto empleo genera y qué tan formal es?"
 orden: 2
 ---
 
