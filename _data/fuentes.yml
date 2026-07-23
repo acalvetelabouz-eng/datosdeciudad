@@ -272,3 +272,58 @@
   periodicidad: "Publicación de análisis periódicos sobre el sector de movilidad y espacio público"
   formato: "Presentación/informe en PDF"
   categorias: ["movilidad-transporte"]
+
+- id: alcaldia-medellin-observatorio-salud
+  nombre: "Observatorio de Salud de Medellín"
+  organizacion: "Alcaldía de Medellín – Secretaría de Salud"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/secretaria-de-salud/que-hacemos/observatorio-de-salud/observatorio-de-salud-de-medellin/"
+  que_ofrece: "Portal de difusión de indicadores, análisis y monitoreo en salud del Distrito: documentos de Análisis de Situación de Salud (ASIS) para las 16 comunas y 5 corregimientos, libros anuales de 'Indicadores Básicos en Salud' (dinámica poblacional, natalidad y embarazo adolescente, eventos de interés en salud pública, coberturas de vacunación, mortalidad y morbilidad), la Revista de Salud Pública de Medellín y boletines especializados, como uno sobre bajo peso al nacer publicado en 2025."
+  cobertura_temporal: "Indicadores Básicos en Salud disponibles para 2016, 2017, 2018, 2021 y 2022; ASIS y boletines más recientes de 2024-2025"
+  periodicidad: "Publicación periódica (anual para los libros de indicadores; variable para boletines especializados)"
+  formato: "Portal web con documentos PDF descargables"
+  categorias: ["salud"]
+
+- id: alcaldia-medellin-asis-2024
+  nombre: "Análisis de Situación de Salud (ASIS) — Medellín 2024"
+  organizacion: "Alcaldía de Medellín – Secretaría de Salud"
+  tipo: oficial
+  url: "https://dssa.gov.co/asis/documentos2024/asis2024/VALLE_DE_ABURRA/Medell%C3%ADn%202024.pdf"
+  que_ofrece: "Documento oficial de 119 páginas con el diagnóstico de salud del Distrito: caracterización del aseguramiento en salud (cobertura del 111 % de la población proyectada por el DANE para 2023, con 2.908.693 personas afiliadas al Sistema General de Seguridad Social en Salud), tasas de mortalidad general ajustada por grandes causas entre 2014 y 2023 desagregadas por sexo, años de vida potencialmente perdidos (AVPP), mortalidad materno-infantil y en la niñez, y priorización participativa de problemas de salud por comuna y corregimiento."
+  cobertura_temporal: "Serie 2014–2023 (mortalidad y AVPP); corte de aseguramiento a 2023; edición 2024"
+  periodicidad: "Publicación periódica (ediciones previas en 2020 y 2022)"
+  formato: "Informe en PDF descargable"
+  categorias: ["salud"]
+
+- id: alcaldia-medellin-boletin-epidemiologico-sivigila
+  nombre: "Boletín de Período Epidemiológico de Medellín (SIVIGILA)"
+  organizacion: "Alcaldía de Medellín – Secretaría de Salud, Subsecretaría de Salud Pública"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/wp-content/uploads/2025/12/Informe-de-Periodo-08-2025-sem32.pdf"
+  que_ofrece: "Boletín periódico con los eventos de interés en salud pública notificados a través de SIVIGILA en el Distrito: tos ferina, parotiditis, varicela, meningitis, hepatitis A, infección respiratoria aguda, intento de suicidio, dengue, mortalidad materna, morbilidad materna extrema, sífilis gestacional y congénita, VIH y hepatitis B en gestantes, mortalidad en menores de 5 años y violencia de género e intrafamiliar, con gráficos de control, mapas de incidencia por comuna y comparativos entre años."
+  cobertura_temporal: "Ejemplar con corte al período epidemiológico VIII de 2025 (semanas 1 a 32, hasta el 9 de agosto de 2025); la serie de boletines está disponible desde años anteriores"
+  periodicidad: "Publicación por período epidemiológico (aproximadamente cada 4 semanas)"
+  formato: "Boletín en PDF descargable"
+  categorias: ["salud"]
+
+- id: ins-sivigila-vigilancia-rutinaria
+  nombre: "SIVIGILA — Sistema de Vigilancia en Salud Pública (vigilancia rutinaria)"
+  organizacion: "Instituto Nacional de Salud (INS)"
+  tipo: oficial
+  url: "https://www.ins.gov.co/Direcciones/Vigilancia/sivigila/Paginas/vigilancia-rutinaria.aspx"
+  que_ofrece: "Página oficial del sistema nacional de vigilancia epidemiológica SIVIGILA: explica la notificación rutinaria de eventos de interés en salud pública por parte de las entidades territoriales (incluida Medellín), remite a los Boletines Epidemiológicos Semanales (BES) del INS para el análisis de tendencias, y da acceso a series históricas de notificación básica 2007–2014 integradas en la bodega de datos de SISPRO."
+  cobertura_temporal: "Datos de notificación rutinaria 2014–2016 referenciados en la página; series históricas 2007–2014 en SISPRO"
+  periodicidad: "Notificación semanal; Boletín Epidemiológico Semanal (BES) de publicación semanal"
+  formato: "Página web institucional con documentos técnicos y enlaces a boletines en PDF"
+  categorias: ["salud"]
+
+- id: dane-estadisticas-vitales-nacimientos-defunciones
+  nombre: "Estadísticas Vitales — Nacimientos y Defunciones"
+  organizacion: "DANE"
+  tipo: oficial
+  url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/nacimientos-y-defunciones"
+  que_ofrece: "Registro estadístico nacional de nacimientos y defunciones (fetales y no fetales), construido a partir de los certificados del Registro Civil, con cifras principalmente departamentales y nacionales. Incluye un visor interactivo Power BI con secciones de estructura, geografía, causas naturales y no naturales de muerte y mortalidad materna/perinatal/neonatal, además de informes técnicos en PDF con cifras definitivas anuales hasta 2021 (los años más recientes solo se publican mediante el visor interactivo)."
+  cobertura_temporal: "Serie histórica 1979–2025(pr); cifras definitivas más recientes: 2024, publicadas el 6 de febrero de 2026"
+  periodicidad: "Publicación trimestral (cifras provisionales) y anual (cifras definitivas, doce meses después del cierre del año de referencia)"
+  formato: "Visor interactivo Power BI, informes técnicos en PDF y microdatos anonimizados"
+  categorias: ["salud"]
