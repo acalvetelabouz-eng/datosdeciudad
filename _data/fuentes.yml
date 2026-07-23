@@ -327,3 +327,47 @@
   periodicidad: "Publicación trimestral (cifras provisionales) y anual (cifras definitivas, doce meses después del cierre del año de referencia)"
   formato: "Visor interactivo Power BI, informes técnicos en PDF y microdatos anonimizados"
   categorias: ["salud"]
+
+- id: icfes-otros-resultados-saber11
+  nombre: "Otros resultados examen Saber 11°"
+  organizacion: "ICFES (Instituto Colombiano para la Evaluación de la Educación)"
+  tipo: oficial
+  url: "https://www.icfes.gov.co/evaluaciones-icfes/saber-11/otros-resultados-examen-saber-11/"
+  que_ofrece: "Página oficial del ICFES que sirve como puerta de entrada a los resultados agregados de las Pruebas Saber 11: enlaces a la Clasificación de Planteles, los Reportes de Resultados Agregados para Establecimientos Educativos, los Reportes de Resultados Agregados por Entidad Territorial (donde se pueden consultar los resultados de la Secretaría de Educación de Medellín) y las 'sábanas' de resultados agregados desde 2011 hasta 2025, además de accesos a resultados agrupados, IES-PIR, distinciones y certificaciones."
+  cobertura_temporal: "Resultados agregados disponibles desde 2011 hasta 2025; página actualizada el 22 de enero de 2026"
+  periodicidad: "Aplicación semestral de la prueba (calendarios A y B), con publicación de resultados agregados después de cada aplicación"
+  formato: "Página web con enlaces a reportes interactivos y archivos de resultados agregados"
+  categorias: ["educacion"]
+
+- id: medata-simat-matriculas
+  nombre: "Anexos Sistema de Matrículas — SIMAT"
+  organizacion: "Alcaldía de Medellín – MEData / Secretaría de Educación"
+  tipo: oficial
+  url: "https://medata.gov.co/node/16743"
+  que_ofrece: "Conjunto de datos abiertos de la Alcaldía de Medellín con los anexos del Sistema Integrado de Matrícula (SIMAT): archivos anuales en CSV con el registro de matrícula de instituciones educativas oficiales y no oficiales del Distrito entre 2013 y 2022, más un diccionario de datos en formato JSON."
+  cobertura_temporal: "Serie anual 2013–2022; conjunto de datos publicado el 22 de septiembre de 2022 y actualizado por última vez el 7 de febrero de 2024"
+  periodicidad: "Metadato de periodicidad de actualización mensual (R/P1M), aunque los archivos disponibles corresponden a cortes anuales"
+  formato: "Archivos CSV descargables y diccionario de datos en JSON"
+  categorias: ["educacion"]
+
+- id: mineducacion-simat-sistema
+  nombre: "SIMAT — Sistema Integrado de Matrícula"
+  organizacion: "Ministerio de Educación Nacional (MEN)"
+  tipo: oficial
+  url: "https://www.mineducacion.gov.co/1621/article-168883.html"
+  que_ofrece: "Página oficial del Ministerio de Educación que describe el Sistema Integrado de Matrícula (SIMAT), la herramienta con la que las Secretarías de Educación certificadas —incluida la de Medellín— organizan y controlan el proceso de matrícula de las instituciones oficiales: inscripción de alumnos nuevos, registro y actualización de datos existentes, consulta del estudiante por institución y traslados entre instituciones."
+  cobertura_temporal: "Descripción vigente del sistema, implementado desde 2008; página con fecha de actualización del 19 de agosto de 2008"
+  periodicidad: "Registro administrativo continuo por parte de las instituciones y Secretarías de Educación"
+  formato: "Página web institucional"
+  categorias: ["educacion"]
+
+- id: medellin-como-vamos-icv-2025-educacion
+  nombre: "Calidad de Vida y Percepción Ciudadana de Medellín, 2025 — capítulo de Educación"
+  organizacion: "Medellín Cómo Vamos"
+  tipo: veeduria
+  url: "https://www.medellincomovamos.org/wp-content/uploads/2025/12/20251209_ICVEPC-LARGA.pdf"
+  que_ofrece: "Presentación de 156 páginas de la veeduría ciudadana Medellín Cómo Vamos con un capítulo dedicado a educación (págs. 40-47) que documenta el rezago escolar y las tasas de repitencia, extraedad y deserción por nivel educativo (2019, 2023 y 2024); la caída de 11,1 % en la matrícula de secundaria entre 2018 y 2024 frente a una disminución de apenas 1 % en la población en edad de cursarla; la tasa de tránsito inmediato a educación superior comparada con otras ciudades principales (2019-2024); cifras de matrícula y certificación en Educación para el Trabajo y el Desarrollo Humano, técnica y tecnológica y universitaria (2023-2024); y una comparación entre Medellín, Barranquilla, Cali, Bogotá y Bucaramanga de la proporción de estudiantes que alcanzan los niveles de desempeño 3 y 4 del Icfes en lectura crítica y matemáticas (2024)."
+  cobertura_temporal: "Series con datos entre 2016 y 2025 según el indicador; edición 2025 del informe"
+  periodicidad: "Publicación anual, dentro de la serie de informes de calidad de vida que Medellín Cómo Vamos lleva realizando desde hace 19 años"
+  formato: "Presentación en PDF"
+  categorias: ["educacion"]
