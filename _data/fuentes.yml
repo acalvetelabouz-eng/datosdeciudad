@@ -345,7 +345,7 @@
   tipo: oficial
   url: "https://medata.gov.co/node/16743"
   que_ofrece: "Conjunto de datos abiertos de la Alcaldía de Medellín con los anexos del Sistema Integrado de Matrícula (SIMAT): archivos anuales en CSV con el registro de matrícula de instituciones educativas oficiales y no oficiales del Distrito entre 2013 y 2022, más un diccionario de datos en formato JSON."
-  cobertura_temporal: "Serie anual 2013–2022; conjunto de datos publicado el 22 de septiembre de 2022 y actualizado por última vez el 7 de febrero de 2024"
+  cobertura_temporal: "Serie anual 2013–2022; conjunto de datos publicado el 22 de septiembre de 2022 y actualizado por última vez el 2 de julio de 2024"
   periodicidad: "Metadato de periodicidad de actualización mensual (R/P1M), aunque los archivos disponibles corresponden a cortes anuales"
   formato: "Archivos CSV descargables y diccionario de datos en JSON"
   categorias: ["educacion"]
@@ -367,7 +367,7 @@
   tipo: veeduria
   url: "https://www.medellincomovamos.org/wp-content/uploads/2025/12/20251209_ICVEPC-LARGA.pdf"
   que_ofrece: "Presentación de 156 páginas de la veeduría ciudadana Medellín Cómo Vamos con un capítulo dedicado a educación (págs. 40-47) que documenta el rezago escolar y las tasas de repitencia, extraedad y deserción por nivel educativo (2019, 2023 y 2024); la caída de 11,1 % en la matrícula de secundaria entre 2018 y 2024 frente a una disminución de apenas 1 % en la población en edad de cursarla; la tasa de tránsito inmediato a educación superior comparada con otras ciudades principales (2019-2024); cifras de matrícula y certificación en Educación para el Trabajo y el Desarrollo Humano, técnica y tecnológica y universitaria (2023-2024); y una comparación entre Medellín, Barranquilla, Cali, Bogotá y Bucaramanga de la proporción de estudiantes que alcanzan los niveles de desempeño 3 y 4 del Icfes en lectura crítica y matemáticas (2024)."
-  cobertura_temporal: "Series con datos entre 2016 y 2025 según el indicador; edición 2025 del informe"
+  cobertura_temporal: "Series con datos entre 2013 y 2025 según el indicador; edición 2025 del informe"
   periodicidad: "Publicación anual, dentro de la serie de informes de calidad de vida que Medellín Cómo Vamos lleva realizando desde hace 19 años"
   formato: "Presentación en PDF"
   categorias: ["educacion"]
