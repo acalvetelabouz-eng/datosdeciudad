@@ -217,3 +217,58 @@
   periodicidad: "Publicación periódica ('cápsulas' de análisis)"
   formato: "Informe/artículo en página web"
   categorias: ["seguridad-convivencia"]
+
+- id: alcaldia-medellin-observatorio-movilidad
+  nombre: "Observatorio de Movilidad de Medellín"
+  organizacion: "Alcaldía de Medellín – Secretaría de Movilidad"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/secretaria-de-movilidad/observatorio-de-movilidad/"
+  que_ofrece: "Sistema oficial de seguimiento a la movilidad y la seguridad vial de la ciudad: registros históricos de siniestros viales y víctimas clasificados por gravedad, tipo de actor vial, ubicación, hora y clase de vía; datos de velocidad e intensidad vehicular del Sistema Inteligente de Movilidad de Medellín (SIMM); pasajeros movilizados en transporte público; y caracterización del uso de la bicicleta, entre otros tableros."
+  cobertura_temporal: "Series históricas de siniestralidad y datos de operación, con actualización reciente (corte 2025-2026)"
+  periodicidad: "Actualización y validación técnica continua; cifras de mortalidad sujetas a validación de Medicina Legal"
+  formato: "Tableros y reportes en página web institucional"
+  categorias: ["movilidad-transporte"]
+
+- id: amva-observatorio-encuesta-origen-destino
+  nombre: "Observatorio de Movilidad – visor histórico de la Encuesta Origen Destino"
+  organizacion: "Área Metropolitana del Valle de Aburrá (AMVA)"
+  tipo: oficial
+  url: "https://www.metropol.gov.co/observatorio/Paginas/encuestaorigendestino.aspx"
+  que_ofrece: "Visor gráfico de los resultados históricos de la Encuesta Origen-Destino organizados en siete ejes temáticos (estadísticas generales, motorización, distribución geográfica por macrozona, patrones de movilidad, caracterización de viajes, tenencia vehicular y caracterización socioeconómica), base técnica del Plan Maestro de Movilidad del Valle de Aburrá."
+  cobertura_temporal: "Rondas históricas de la encuesta (2005, 2017, 2025)"
+  periodicidad: "Plurianual"
+  formato: "Visor web con exportación a Excel/PDF"
+  categorias: ["movilidad-transporte"]
+
+- id: metro-medellin-memoria-sostenibilidad-2025
+  nombre: "Memoria de Sostenibilidad 2025"
+  organizacion: "Metro de Medellín"
+  tipo: oficial
+  url: "https://www.metrodemedellin.gov.co/memoria-de-sostenibilidad-2025"
+  que_ofrece: "Informe anual de gestión y sostenibilidad del Metro de Medellín, elaborado bajo los estándares europeos ESRS y la directiva CSRD, con cifras de pasajeros movilizados en las 2 líneas férreas, 6 líneas de Metrocable, 1 línea de tranvía y 3 líneas de buses (BRT), beneficios sociales, ambientales y económicos certificados, y proyectos de expansión del sistema."
+  cobertura_temporal: "Vigencia 2025, con comparativos año a año desde la reactivación pospandemia"
+  periodicidad: "Publicación anual"
+  formato: "Informe en página web institucional"
+  categorias: ["movilidad-transporte"]
+
+- id: medata-pasajeros-movilizados-metro
+  nombre: "Pasajeros movilizados mensual Metro de Medellín"
+  organizacion: "Alcaldía de Medellín (MEData, portal de datos abiertos)"
+  tipo: oficial
+  url: "https://medata.gov.co/dataset/pasajeros-movilizados-mensual-metro-de-medell%C3%ADn"
+  que_ofrece: "Conjunto de datos abiertos con el número mensual de pasajeros movilizados por el sistema Metro de Medellín, insumo base para reconstruir series históricas de demanda del sistema integrado de transporte."
+  cobertura_temporal: "Serie mensual histórica"
+  periodicidad: "Actualización periódica (mensual)"
+  formato: "Conjunto de datos descargable (CSV) en portal de datos abiertos (CKAN)"
+  categorias: ["movilidad-transporte"]
+
+- id: medellin-como-vamos-sostenibilidad-transporte-publico
+  nombre: "Sostenibilidad futura del Sistema de Transporte Público del Valle de Aburrá"
+  organizacion: "Medellín Cómo Vamos"
+  tipo: veeduria
+  url: "https://www.medellincomovamos.org/download/sostenibilidad-futura-del-sistema-de-transporte-publico-del-valle-de-aburra/"
+  que_ofrece: "Análisis ciudadano independiente sobre los riesgos financieros y operativos para la sostenibilidad futura del Sistema Integrado de Transporte del Valle de Aburrá (SITVA) tras la pandemia, incluyendo el cambio de hábitos de movilidad hacia modos privados, la dependencia del recaudo de la tarjeta Cívica y el crecimiento de motos y carros particulares."
+  cobertura_temporal: "Análisis pospandemia, publicado en 2025"
+  periodicidad: "Publicación de análisis periódicos sobre el sector de movilidad y espacio público"
+  formato: "Presentación/informe en PDF"
+  categorias: ["movilidad-transporte"]
