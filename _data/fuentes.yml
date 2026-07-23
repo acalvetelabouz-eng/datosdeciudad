@@ -41,3 +41,58 @@
   periodicidad: "Publicación anual"
   formato: "Informe en PDF descargable"
   categorias: ["demografia-poblacion"]
+
+- id: dane-geih-empleo-desempleo
+  nombre: "Empleo y desempleo (Gran Encuesta Integrada de Hogares - GEIH)"
+  organizacion: "DANE"
+  tipo: oficial
+  url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/mercado-laboral/empleo-y-desempleo"
+  que_ofrece: "Boletines técnicos mensuales y trimestrales con tasas de desempleo, ocupación, participación laboral e informalidad para las 23 ciudades y áreas metropolitanas del país, incluida Medellín A.M., con anexos en Excel y series desestacionalizadas."
+  cobertura_temporal: "Serie histórica desde 1958 hasta el mes/trimestre más reciente publicado"
+  periodicidad: "Publicación mensual (empleo/desempleo) y trimestral (informalidad)"
+  formato: "Boletines técnicos en PDF y anexos de datos en Excel (XLSX)"
+  categorias: ["economia-empleo"]
+
+- id: dane-cuentas-departamentales-pib
+  nombre: "Cuentas Nacionales Departamentales — PIB por departamento"
+  organizacion: "DANE"
+  tipo: oficial
+  url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/cuentas-nacionales/cuentas-nacionales-departamentales"
+  que_ofrece: "Producto Interno Bruto departamental por rama de actividad económica (incluye Antioquia) y valor agregado municipal (incluye Medellín) a través del componente de Valor Agregado por Municipio (VAM), con geovisor y descargables en Excel."
+  cobertura_temporal: "1980–2025 (preliminar) a nivel departamental; 2011–2024 para valor agregado municipal"
+  periodicidad: "Actualización anual, con cifras preliminares y luego definitivas"
+  formato: "Boletines técnicos en PDF, hojas de cálculo Excel y geovisor interactivo"
+  categorias: ["economia-empleo"]
+
+- id: alcaldia-medellin-estadisticas-mercado-laboral
+  nombre: "Estadísticas del Mercado Laboral de Medellín"
+  organizacion: "Alcaldía de Medellín – Observatorio de Desarrollo Económico / Departamento Administrativo de Planeación"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/centro-documental/estadisticas-mercado-laboral-medellin/"
+  que_ofrece: "Informes trimestrales y anuales sobre ocupación, desempleo, subempleo e inactividad en Medellín-A.M., desagregados hasta el nivel de las 16 comunas, calculados a partir de la GEIH mediante convenio con el DANE, con microdatos descargables."
+  cobertura_temporal: "2010–2025, con desagregación comunal"
+  periodicidad: "Publicación trimestral y anual"
+  formato: "Informes en PDF, microdatos en Excel/TXT y presentaciones"
+  categorias: ["economia-empleo"]
+
+- id: ccma-estudio-economico
+  nombre: "Estudio Económico de Medellín y Antioquia"
+  organizacion: "Cámara de Comercio de Medellín para Antioquia"
+  tipo: veeduria
+  url: "https://www.camaramedellin.com.co/Portals/0/Documentos/Transparencia/obligacion-reportes-entidad/ESTUDIO_ECONOMICO_2024_CCMA.pdf"
+  que_ofrece: "Análisis anual del comportamiento económico de Medellín y Antioquia: valor agregado por sector, dinámica empresarial y de creación de empresas, comercio exterior, turismo y empleo generado por el sector privado, con series de varios años por actividad económica."
+  cobertura_temporal: "Serie 2015–2024 según el sector analizado"
+  periodicidad: "Publicación anual"
+  formato: "Informe en PDF descargable"
+  categorias: ["economia-empleo"]
+
+- id: medellin-como-vamos-retos-2026-economia
+  nombre: "Retos de Medellín 2026 — economía y empleo"
+  organizacion: "Medellín Cómo Vamos"
+  tipo: veeduria
+  url: "https://www.medellincomovamos.org/download/retos-de-medellin-2026/"
+  que_ofrece: "Análisis ciudadano e independiente sobre la generación de empleo, la calidad del empleo (ingresos, informalidad) y la percepción ciudadana sobre las posibilidades de conseguir trabajo en Medellín, con series históricas y comparación con otras ciudades."
+  cobertura_temporal: "Serie 2021–2025, con foco en la agenda de 2026"
+  periodicidad: "Publicación anual"
+  formato: "Informe en PDF descargable"
+  categorias: ["economia-empleo"]
