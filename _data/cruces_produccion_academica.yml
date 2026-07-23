@@ -1,1 +1,11 @@
-{}
+demografia-poblacion: []
+economia-empleo: ["Empleo y Emprendimiento"]
+presupuesto-hacienda: ["Presupuesto Municipal", "Presupuesto Participativo", "Presupuesto Participativo 2"]
+seguridad-convivencia: ["Seguridad y Convivencia Ciudadana"]
+movilidad-transporte: ["Movilidad"]
+salud: []
+educacion: ["Educación"]
+medio-ambiente: ["Medio ambiente y sostenibilidad"]
+pot-ordenamiento-territorial: ["POT", "Planeación y Renovación Urbana"]
+servicios-publicos: ["Entes descentralizados"]
+vivienda: ["Vivienda y Hábitat"]

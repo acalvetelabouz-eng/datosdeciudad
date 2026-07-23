@@ -147,3 +147,11 @@ a { color: var(--color-teal); }
 }
 .site-footer .footer-logo { height: 32px; margin-bottom: 12px; opacity: .9; }
 .site-footer p { max-width: 640px; margin: 4px auto; font-size: .85rem; }
+
+.pa-categoria { margin-bottom: 32px; }
+.pa-categoria h2 { color: var(--color-navy); }
+.pa-count { color: #888; font-weight: 400; font-size: .9rem; }
+.pa-lista { list-style: none; padding: 0; }
+.pa-lista li { padding: 6px 0; border-bottom: 1px solid #eee; }
+.pa-anio { color: #888; font-size: .85rem; }
+.pa-estado { color: var(--color-naranja); font-size: .85rem; }
