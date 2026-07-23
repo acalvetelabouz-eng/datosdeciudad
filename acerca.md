@@ -4,9 +4,11 @@ title: Acerca del Observatorio
 ---
 <h1>Acerca del Observatorio Distrital</h1>
 
-<p>El Observatorio Distrital es el equipo técnico del Concejo de Medellín encargado de producir y
-facilitar información de ciudad para apoyar la labor de control político de los concejales y sus
-equipos. Este sitio reúne, en un solo lugar, dónde encontrar datos oficiales, académicos y
+<p>Según el Acuerdo 030 de 2025 (artículo 1), el Observatorio Distrital es "un espacio
+interinstitucional e interdisciplinario para la observación, análisis y debate de temas
+estratégicos de ciudad, dinámicas sociales y políticas públicas, así como para la generación de
+información que contribuya a la deliberación pública y al ejercicio de control político de los
+concejales." Este sitio reúne, en un solo lugar, dónde encontrar datos oficiales, académicos y
 ciudadanos sobre Medellín — históricos y actuales — y el archivo de la producción académica del
 antiguo Observatorio de Políticas Públicas, su predecesor.</p>
 
