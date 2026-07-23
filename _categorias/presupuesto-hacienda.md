@@ -2,7 +2,7 @@
 title: "Presupuesto y hacienda pública"
 slug: presupuesto-hacienda
 color: "#CEBA90"
-resumen: "De dónde vienen los recursos del Distrito y en qué se están invirtiendo."
+resumen: "¿De dónde vienen los recursos del Distrito y en qué se están invirtiendo?"
 orden: 3
 ---
 
