@@ -460,6 +460,17 @@
   formato: "Página web institucional con documentos PDF descargables"
   categorias: ["pot-ordenamiento-territorial"]
 
+- id: medellin-pot-actualiza-documentos-revision-2026
+  nombre: "Medellín actualiza los documentos que explican cada decisión de la revisión del POT"
+  organizacion: "Alcaldía de Medellín – Departamento Administrativo de Planeación (DAP)"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-actualiza-los-documentos-que-explican-cada-decision-de-la-revision-del-pot/"
+  que_ofrece: "Boletín de prensa de la Alcaldía de Medellín, publicado el 7 de julio de 2026, sobre la actualización de los documentos técnicos y jurídicos que sustentan la Revisión y Ajuste de Mediano Plazo del POT (Acuerdo 048 de 2014), disponibles para consulta pública en medellin.gov.co/pot. Precisa que los insumos técnicos están organizados en tres tomos —el sistema público y colectivo, el sistema de ocupación del suelo y los sistemas institucionales y de gestión— e incluyen estudios de la Universidad Pontificia Bolivariana, EAFIT (a través de URBAM) y la Universidad Nacional, además del aporte de Ruta N y la Empresa de Desarrollo Urbano (EDU)."
+  cobertura_temporal: "Boletín de prensa del 7 de julio de 2026 sobre el estado de los documentos de la Revisión y Ajuste de Mediano Plazo del POT"
+  periodicidad: "Boletines de prensa publicados de forma irregular según hitos del proceso de revisión del POT"
+  formato: "Noticia web"
+  categorias: ["pot-ordenamiento-territorial"]
+
 - id: medellin-ssepot-sistema-seguimiento-evaluacion-pot
   nombre: "Sistema de Seguimiento y Evaluación al Plan de Ordenamiento Territorial (SSEPOT)"
   organizacion: "Alcaldía de Medellín – Departamento Administrativo de Planeación (Subdirección de Prospectiva, Información y Evaluación Estratégica)"
