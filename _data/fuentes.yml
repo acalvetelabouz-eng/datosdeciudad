@@ -371,3 +371,69 @@
   periodicidad: "Publicación anual, dentro de la serie de informes de calidad de vida que Medellín Cómo Vamos lleva realizando desde hace 19 años"
   formato: "Presentación en PDF"
   categorias: ["educacion"]
+
+- id: siata-red-monitoreo-calidad-aire
+  nombre: "Red de Monitoreo de Calidad del Aire del Valle de Aburrá (SIATA)"
+  organizacion: "Área Metropolitana del Valle de Aburrá (AMVA) – Proyecto SIATA"
+  tipo: oficial
+  url: "https://www.metropol.gov.co/ambiental/siata/Paginas/Calidad-del-aire.aspx"
+  que_ofrece: "Página oficial del Área Metropolitana del Valle de Aburrá que describe la red oficial de monitoreo de calidad del aire operada por el proyecto SIATA: estaciones automáticas que reportan concentraciones horarias de ozono troposférico, óxidos de nitrógeno, monóxido de carbono, PM10 y PM2.5, y estaciones manuales con muestreo cada tres días validado en laboratorio acreditado. Distingue las estaciones según su objetivo de monitoreo (representatividad poblacional o de tráfico/industria) y remite al Geoportal Ciudadano SIATA y a la aplicación móvil SiataApp para consultar las concentraciones actuales."
+  cobertura_temporal: "Descripción vigente de la red; sin fecha de última actualización visible en la página"
+  periodicidad: "Lecturas automáticas horarias (estaciones automáticas) y muestreo manual cada 3 días"
+  formato: "Página web institucional con enlaces al geoportal interactivo y a la app móvil"
+  categorias: ["medio-ambiente"]
+
+- id: siata-informes-diarios-calidad-aire
+  nombre: "Informes diarios de calidad del aire — Red SIATA"
+  organizacion: "Área Metropolitana del Valle de Aburrá (AMVA) – Proyecto SIATA (ejecutado por la Universidad EAFIT)"
+  tipo: oficial
+  url: "https://siata.gov.co/CalidadAire/InformesDiarios/"
+  que_ofrece: "Directorio con los reportes diarios en PDF del estado de la calidad del aire en el Valle de Aburrá, con corte a las 5:00 a.m. de cada día. Cada informe presenta la concentración promedio de PM2.5 de las últimas 24 horas por estación de monitoreo con su categoría del Índice de Calidad del Aire (ICA), la contribución de black carbon por quema de biomasa y combustibles fósiles, un reporte satelital de puntos calientes/incendios de los últimos 7 días y los resultados de la red de Ciudadanos Científicos. Verificado el 22 de julio de 2026 con el informe de ese mismo día: doce estaciones poblacionales en ICA verde (3,0–12,0 µg/m³) y siete en ICA amarillo (13,0–20,0 µg/m³), sin estaciones por encima de la norma diaria nacional de 37 µg/m³."
+  cobertura_temporal: "Archivo de informes diarios desde el 29 de enero de 2025 hasta la fecha (verificado con reportes disponibles al 22 de julio de 2026)"
+  periodicidad: "Publicación diaria, con corte a las 5:00 a.m."
+  formato: "Directorio de archivos PDF"
+  categorias: ["medio-ambiente"]
+
+- id: amva-pigeca-plan-calidad-aire
+  nombre: "PIGECA — Plan Integral de Gestión de la Calidad del Aire del Valle de Aburrá"
+  organizacion: "Área Metropolitana del Valle de Aburrá (AMVA)"
+  tipo: oficial
+  url: "https://www.metropol.gov.co/ambiental/calidad-del-aire/paginas/gestion-integral/pigeca.aspx"
+  que_ofrece: "Página oficial que describe el PIGECA, adoptado en 2017 mediante el Acuerdo Metropolitano 16 y proyectado hasta 2030: lo presenta como el primer plan de su tipo en Colombia, estructurado en 10 ejes temáticos y 5 ejes transversales, con 69 indicadores y 40 acciones de seguimiento. Explica que el plan incluye el POECA (Protocolo/Plan Operacional para Enfrentar Episodios Críticos de Contaminación Atmosférica) y aclara que el PIGECA no está diseñado para aplicar sanciones, sino para articular recomendaciones entre los sectores público, privado, la academia y la ciudadanía."
+  cobertura_temporal: "Plan vigente 2017–2030"
+  periodicidad: "Documento de planeación de largo plazo, con seguimiento mediante indicadores"
+  formato: "Página web institucional"
+  categorias: ["medio-ambiente"]
+
+- id: contraloria-medellin-informe-recursos-naturales-2024
+  nombre: "Informe Estado de los Recursos Naturales y del Ambiente — Distrito de Medellín, Vigencia 2024"
+  organizacion: "Contraloría Distrital de Medellín"
+  tipo: oficial
+  url: "https://www.cdm.gov.co/cgm/Paginaweb/IP/Informe%20Ambiental%202024/Informe%20Estado%20de%20los%20Recursos%20Naturales%20y%20del%20Ambiente%20Distrito%20de%20Medell%C3%ADn.pdf"
+  que_ofrece: "Informe de 381 páginas de la Contraloría Distrital de Medellín con el diagnóstico anual del estado de los recursos naturales del Distrito: un capítulo de calidad del aire (numeral 1.6) con los resultados 2024 de la Red de Monitoreo de Calidad de Aire (REDMCA) por estación —concentraciones promedio anuales y máximos diarios de PM2.5 y PM10, número de excedencias a la norma, tendencias históricas y anomalías frente al promedio histórico de cada estación—, el recuento de los dos periodos de gestión de episodios de contaminación atmosférica declarados en 2024 bajo el POECA (con las resoluciones metropolitanas, fechas y medidas de pico y placa ambiental aplicadas), y capítulos adicionales sobre agua, flora, fauna, residuos y cambio climático."
+  cobertura_temporal: "Vigencia 2024, con series históricas de PM2.5/PM10 por estación desde 2012 según la estación; informe publicado en julio de 2025"
+  periodicidad: "Publicación anual"
+  formato: "Documento PDF"
+  categorias: ["medio-ambiente"]
+
+- id: medellin-corredores-verdes-arboles-sembrados-2025
+  nombre: "Corredores verdes y siembra de árboles en Medellín (2025)"
+  organizacion: "Alcaldía de Medellín – Secretaría de Medio Ambiente"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-fortalece-los-corredores-verdes-y-ya-sembro-106-700-arboles-para-que-se-respire-mejor/"
+  que_ofrece: "Boletín de prensa de la Alcaldía de Medellín, con declaraciones de la secretaria de Medio Ambiente Marcela Ruiz, que reporta —como cifras de la administración municipal 2024-2027— la siembra de 106.700 árboles, la conservación de más de 2 millones de metros cuadrados de áreas verdes, la creación de 211.741 metros cuadrados de espacio verde nuevo (equivalentes a 26 canchas de fútbol) y la protección de 294 árboles patrimoniales, en el marco de la estrategia de corredores ecológicos y renaturalización de la ciudad."
+  cobertura_temporal: "Cifras acumuladas de la administración municipal 2024-2027, con corte al 14 de octubre de 2025"
+  periodicidad: "Boletines de prensa publicados de forma irregular según hitos de gestión"
+  formato: "Noticia web"
+  categorias: ["medio-ambiente"]
+
+- id: medellin-ecociudad-areas-protegidas-2023
+  nombre: "Consolidación como Ecociudad: áreas protegidas y ecosistemas estratégicos (2023)"
+  organizacion: "Alcaldía de Medellín – Secretaría de Medio Ambiente"
+  tipo: oficial
+  url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/en-su-consolidacion-como-ecociudad-el-distrito-protege-y-conserva-2-862-hectareas-de-ecosistemas-estrategicos/"
+  que_ofrece: "Boletín de prensa de la Alcaldía de Medellín que reporta, como balance de la administración municipal 2020-2023, el paso de 13 a 16 reservas naturales y de 2.781 a 2.862 hectáreas de ecosistemas estratégicos protegidos y conservados por una red de 37 guardacuencas, además de la gestión de 17.677 hectáreas adicionales en los cerros tutelares (El Volador, La Asomadera, Nutibara, El Picacho, Pan de Azúcar, Tres Cruces y Santo Domingo) y en las reservas forestales protectoras de Río Nare y Regional Alto de San Miguel, y la siembra de 180.000 árboles en zonas urbanas y rurales."
+  cobertura_temporal: "Cifras acumuladas de la administración municipal 2020-2023, con corte al 5 de octubre de 2023"
+  periodicidad: "Boletines de prensa publicados de forma irregular según hitos de gestión"
+  formato: "Noticia web"
+  categorias: ["medio-ambiente"]
