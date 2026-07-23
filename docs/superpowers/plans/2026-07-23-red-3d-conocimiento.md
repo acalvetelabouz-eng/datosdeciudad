@@ -3,13 +3,13 @@
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Replace the existing 2D canvas "Red de Documentos" page with a 3D force-directed graph
-(`3d-force-graph`, CDN) connecting the 114 academic documents, the 61 cited data sources, and ~28
+(`3d-force-graph`, CDN) connecting the 114 academic documents, the 61 cited data sources, and ~29
 category "hub" nodes, all clickable and navigable.
 
 **Architecture:** A Jekyll `layout: null` page (`produccion-academica/red-datos.json`) assembles the graph's
 `nodes`/`links` JSON at build time via Liquid, reading directly from the existing `_data/fuentes.yml`,
 `_data/produccion_academica.yml`, `_data/cruces_produccion_academica.yml`, `site.categorias`, and one new
-small data file `_data/categorias_archivo.yml` (17 archive category names + colors, hand-authored). A
+small data file `_data/categorias_archivo.yml` (18 archive category names + colors, hand-authored). A
 second file, `produccion-academica/red/index.html`, is a self-contained page (own `<style>`/`<script>`,
 matching the previous version's pattern) that fetches that JSON and renders it with `3d-force-graph`.
 
@@ -40,7 +40,7 @@ for build-time JSON assembly.
 
 ```
 _data/
-  categorias_archivo.yml          NEW — 17 archive category names + colors (hand-authored)
+  categorias_archivo.yml          NEW — 18 archive category names + colors (hand-authored)
 produccion-academica/
   red-datos.json                  NEW — Jekyll page (layout: null), assembles the graph JSON
   red/
@@ -68,9 +68,16 @@ produccion-academica/
 - Create: `_data/categorias_archivo.yml`
 
 **Interfaces:**
-- Produces: 17 entries, each `{nombre, color}`, keyed by the exact `categoria_principal` strings used in
-  `_data/produccion_academica.yml`. Consumed by Task 2 to color document nodes and to emit archive
-  category hub nodes.
+- Produces: 18 entries, each `{nombre, color}`. **Correction found during Task 2 implementation:** the
+  archive category vocabulary is NOT just the 17 distinct `categoria_principal` values — it must also
+  cover every name that appears in any document's multi-tag `categorias` list, since Task 2's edges
+  iterate over that field, not `categoria_principal`. The multi-tag vocabulary is a strict superset with
+  exactly one extra name: `"Presupuesto Participativo 2"` (appears in 14 documents' `categorias` lists and
+  in `_data/cruces_produccion_academica.yml`, but never as anyone's `categoria_principal`). This entry
+  uses the same color as `"Presupuesto Participativo"` (`#CEBA90`), consistent with treating them as the
+  same underlying topic (per the original design's note that these are "el mismo tema duplicado"). 18
+  entries total, not 17. Consumed by Task 2 to color document nodes and to emit archive category hub
+  nodes.
 
 - [ ] **Step 1: Write `_data/categorias_archivo.yml`**
 
@@ -110,13 +117,20 @@ new tint from the institutional palette, distinct from all 11 site colors.
   color: "#CEBA90"
 - nombre: "Presupuesto Participativo"
   color: "#CEBA90"
+- nombre: "Presupuesto Participativo 2"
+  color: "#CEBA90"
 - nombre: "Seguridad y Convivencia Ciudadana"
   color: "#493289"
 - nombre: "Vivienda y Hábitat"
   color: "#C77B4A"
 ```
 
-- [ ] **Step 2: Verify the 17 names match exactly what's in the data**
+- [ ] **Step 2: Verify all 18 names match exactly what's in the data**
+
+This checks against the UNION of `categoria_principal` values AND every name in every document's
+multi-tag `categorias` list — not just `categoria_principal` alone — because Task 2 needs a color for
+every name that can appear as an edge target, and `"Presupuesto Participativo 2"` only appears in the
+multi-tag list, never as a `categoria_principal`.
 
 Run:
 
@@ -125,20 +139,23 @@ python -c "
 import yaml
 docs = yaml.safe_load(open('_data/produccion_academica.yml', encoding='utf-8'))
 archivo = yaml.safe_load(open('_data/categorias_archivo.yml', encoding='utf-8'))
-principals = set(d['categoria_principal'] for d in docs)
+needed = set(d['categoria_principal'] for d in docs)
+for d in docs:
+    for c in d['categorias']:
+        needed.add(c)
 archivo_names = set(a['nombre'] for a in archivo)
-missing = principals - archivo_names
-extra = archivo_names - principals
+missing = needed - archivo_names
+extra = archivo_names - needed
 assert not missing, f'missing colors for: {missing}'
-assert not extra, f'extra entries not used as categoria_principal: {extra}'
-assert len(archivo) == 17
-print('OK: all 17 categoria_principal values have exactly one color entry')
+assert not extra, f'extra entries not used anywhere: {extra}'
+assert len(archivo) == 18
+print(f'OK: all {len(needed)} archive category names (categoria_principal + multi-tag categorias) have exactly one color entry')
 "
 ```
 
-Expected: prints `OK: all 17 categoria_principal values have exactly one color entry`. If it fails on
-`missing`/`extra`, the exact strings (accents matter) don't match — fix the yaml, don't change the
-assertion.
+Expected: prints `OK: all 18 archive category names (categoria_principal + multi-tag categorias) have
+exactly one color entry`. If it fails on `missing`/`extra`, the exact strings (accents matter) don't
+match — fix the yaml, don't change the assertion.
 
 - [ ] **Step 3: Commit**
 
@@ -158,7 +175,7 @@ git commit -m "Add archive category color lookup for the 3D knowledge network"
 - Consumes: `site.data.produccion_academica` (114 docs, fields `id`, `titulo`, `categoria_principal`,
   `categorias` (list)), `site.data.fuentes` (61 entries, fields `id`, `nombre`, `categorias` (list)),
   `site.categorias` (11 entries, front matter `slug`, `title`, `color`), `site.data.categorias_archivo`
-  (Task 1, 17 entries `{nombre, color}`), `site.data.cruces_produccion_academica` (site slug → list of
+  (Task 1, 18 entries `{nombre, color}`), `site.data.cruces_produccion_academica` (site slug → list of
   archive category names).
 - Produces: `GET {baseurl}/produccion-academica/red-datos.json` → `{ "nodes": [...], "links": [...] }`.
   This exact shape (and the node id scheme from the File Structure section above) is what Task 3's
@@ -253,8 +270,8 @@ for n in nodes: by_type[n['type']] = by_type.get(n['type'], 0) + 1
 print('node counts by type:', by_type)
 assert by_type.get('documento') == 114, by_type
 assert by_type.get('fuente') == 61, by_type
-assert by_type.get('categoria') == 28, by_type
-assert len(nodes) == 203, len(nodes)
+assert by_type.get('categoria') == 29, by_type
+assert len(nodes) == 204, len(nodes)
 ids = [n['id'] for n in nodes]
 assert len(ids) == len(set(ids)), 'duplicate node ids found'
 node_ids = set(ids)
@@ -265,10 +282,10 @@ print(f'OK: {len(nodes)} nodes, {len(links)} links, no dangling references')
 "
 ```
 
-Expected: prints the node-count-by-type dict (`{'documento': 114, 'fuente': 61, 'categoria': 28}`), then
-`OK: 203 nodes, <N> links, no dangling references` with no assertion errors. If `categoria` isn't 28,
-count `_categorias/*.md` (should be 11) plus `_data/categorias_archivo.yml` entries (should be 17) —
-11 + 17 = 28.
+Expected: prints the node-count-by-type dict (`{'documento': 114, 'fuente': 61, 'categoria': 29}`), then
+`OK: 204 nodes, <N> links, no dangling references` with no assertion errors. If `categoria` isn't 29,
+count `_categorias/*.md` (should be 11) plus `_data/categorias_archivo.yml` entries (should be 18) —
+11 + 18 = 29.
 
 - [ ] **Step 3: Commit**
 
@@ -591,11 +608,11 @@ confirm, in this order:
    does NOT have the `show` class.
 2. `document.getElementById('stat-docs').textContent === '114'`,
    `document.getElementById('stat-fuentes').textContent === '61'`,
-   `document.getElementById('stat-cats').textContent === '28'`.
+   `document.getElementById('stat-cats').textContent === '29'`.
 3. The legend (`#legend-list`) has one entry per distinct non-category color found in the data (expect
    11, matching the 11 site category colors used for fuentes and re-used for docs where they overlap —
    count exactly what renders and sanity-check it's non-zero and non-absurd, not necessarily exactly 11,
-   since documents are colored by their 17 archive categories' colors, some of which intentionally match
+   since documents are colored by their 18 archive categories' colors, some of which intentionally match
    site colors).
 4. Programmatically simulate a node click (call the graph's `onNodeClick` handler directly with a known
    node object from the fetched data, e.g. the `doc-1` node) and confirm the side panel (`#panel`) gains
@@ -626,7 +643,7 @@ proceeding — do not report this task done with a known-broken interactive feat
   camera fly-to → Task 3 search handler; legend/stats/panel parity with the old 2D page → Task 3;
   WebGL fallback → Task 3 `hasWebGL()` check. No spec requirement is without a task.
 - **Placeholder scan:** no TODO/TBD; the `_data/categorias_archivo.yml` colors and the JSON
-  assertion counts (114/61/28/203) are concrete, real values computed from the actual current data files,
+  assertion counts (114/61/29/204) are concrete, real values computed from the actual current data files,
   not estimates.
 - **Type/interface consistency:** the node id scheme (`doc-`, `fuente-`, `cat-site-`, `cat-archivo-`
   prefixes) is defined once in the File Structure section and used identically in both Task 2 (producing
