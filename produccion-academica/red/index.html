@@ -134,7 +134,7 @@ permalink: /produccion-academica/red/
 </div>
 
 <script src="https://unpkg.com/3d-force-graph@1.73.3"></script>
-<script src="https://unpkg.com/force-graph"></script>
+<script src="https://unpkg.com/force-graph@1"></script>
 <script>
 (function () {
   function hasWebGL() {
@@ -213,6 +213,18 @@ permalink: /produccion-academica/red/
       data.nodes.forEach(function (n) {
         if (n.type !== 'categoria') legendColors[n.category_color] = true;
       });
+      // Dim state lives here (not just as a CSS class on the legend items) so
+      // it survives a 2D/3D mode switch, which rebuilds the graph instance
+      // from scratch and would otherwise silently reset every node back to
+      // full brightness while the legend still showed it as dimmed.
+      function applyNodeColors() {
+        if (!Graph) return;
+        var dimmedColors = Array.prototype.slice.call(legendList.querySelectorAll('.legend-item.dim')).map(function (el) { return el.dataset.color; });
+        Graph.nodeColor(function (n) {
+          return n.type !== 'categoria' && dimmedColors.indexOf(n.category_color) !== -1 ? 'rgba(150,150,150,0.15)' : n.color;
+        });
+      }
+
       Object.keys(legendColors).sort().forEach(function (color) {
         var count = data.nodes.filter(function (n) { return n.category_color === color && n.type !== 'categoria'; }).length;
         var labels = colorToLabels[color] || ['(sin categoría)'];
@@ -223,10 +235,7 @@ permalink: /produccion-academica/red/
         item.innerHTML = '<span class="dot" style="background:' + color + '"></span><span class="name">' + labels.join(' / ') + '</span><span class="count">' + count + '</span>';
         item.addEventListener('click', function () {
           item.classList.toggle('dim');
-          var dimmedColors = Array.prototype.slice.call(legendList.querySelectorAll('.legend-item.dim')).map(function (el) { return el.dataset.color; });
-          Graph.nodeColor(function (n) {
-            return n.type !== 'categoria' && dimmedColors.indexOf(n.category_color) !== -1 ? 'rgba(150,150,150,0.15)' : n.color;
-          });
+          applyNodeColors();
         });
         legendList.appendChild(item);
       });
@@ -259,6 +268,7 @@ permalink: /produccion-academica/red/
         }
         Graph = instance;
         currentMode = mode;
+        applyNodeColors();
       }
 
       buildGraph(startMode);
