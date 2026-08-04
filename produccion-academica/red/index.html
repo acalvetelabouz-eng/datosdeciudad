@@ -41,6 +41,10 @@ permalink: /produccion-academica/red/
   .pill-input input::placeholder { color: var(--text-2); }
   a.back-link { color: var(--text-1); font-size: 12.5px; text-decoration: none; border: 1px solid var(--panel-border); padding: 8px 14px; border-radius: 999px; background: #0e1430cc; }
   a.back-link:hover { color: var(--text-0); border-color: var(--gold); }
+  #view-toggle { display: flex; gap: 2px; background: #0e1430cc; border: 1px solid var(--panel-border); border-radius: 999px; padding: 4px; }
+  .toggle-btn { background: transparent; border: none; color: var(--text-1); font-size: 12px; font-weight: 700; padding: 6px 14px; border-radius: 999px; cursor: pointer; font-family: var(--font); }
+  .toggle-btn.active { background: var(--gold); color: var(--navy); }
+  .toggle-btn:not(.active):hover { color: var(--text-0); }
 
   #legend {
     position: fixed; left: 20px; bottom: 20px; z-index: 20; max-width: 230px; max-height: 46vh; overflow-y: auto;
@@ -97,6 +101,10 @@ permalink: /produccion-academica/red/
 <div id="topbar">
   <h1>Red de Conocimiento<div class="sub">Documentos, fuentes y categorías del Observatorio</div></h1>
   <a class="back-link" href="{{ '/produccion-academica/' | relative_url }}">← Producción Académica</a>
+  <div id="view-toggle">
+    <button type="button" class="toggle-btn active" data-mode="3d">3D</button>
+    <button type="button" class="toggle-btn" data-mode="2d">2D</button>
+  </div>
   <div class="pill-input">
     <input type="search" id="search" placeholder="Buscar documento, fuente o categoría…">
   </div>
@@ -116,7 +124,7 @@ permalink: /produccion-academica/red/
 </div>
 
 <div id="fallback">
-  <h2>Tu navegador no puede mostrar gráficos 3D</h2>
+  <h2>Tu navegador no puede mostrar esta visualización interactiva</h2>
   <p>Explora la información de otra forma:</p>
   <p>
     <a href="{{ '/directorio.html' | relative_url }}">Directorio de Fuentes</a>
@@ -126,6 +134,7 @@ permalink: /produccion-academica/red/
 </div>
 
 <script src="https://unpkg.com/3d-force-graph@1.73.3"></script>
+<script src="https://unpkg.com/force-graph@1"></script>
 <script>
 (function () {
   function hasWebGL() {
@@ -135,10 +144,20 @@ permalink: /produccion-academica/red/
     } catch (e) { return false; }
   }
 
-  if (!hasWebGL() || typeof ForceGraph3D === 'undefined') {
+  var webglOk = hasWebGL() && typeof ForceGraph3D !== 'undefined';
+  var canvas2dOk = typeof ForceGraph !== 'undefined';
+
+  if (!webglOk && !canvas2dOk) {
     document.getElementById('fallback').classList.add('show');
     return;
   }
+
+  // If only one mode is actually available, hide the toggle and lock to it
+  // rather than offering a button that would silently do nothing.
+  if (!webglOk || !canvas2dOk) {
+    document.getElementById('view-toggle').style.display = 'none';
+  }
+  var startMode = webglOk ? '3d' : '2d';
 
   var panel = document.getElementById('panel');
   var panelContent = document.getElementById('panel-content');
@@ -194,6 +213,18 @@ permalink: /produccion-academica/red/
       data.nodes.forEach(function (n) {
         if (n.type !== 'categoria') legendColors[n.category_color] = true;
       });
+      // Dim state lives here (not just as a CSS class on the legend items) so
+      // it survives a 2D/3D mode switch, which rebuilds the graph instance
+      // from scratch and would otherwise silently reset every node back to
+      // full brightness while the legend still showed it as dimmed.
+      function applyNodeColors() {
+        if (!Graph) return;
+        var dimmedColors = Array.prototype.slice.call(legendList.querySelectorAll('.legend-item.dim')).map(function (el) { return el.dataset.color; });
+        Graph.nodeColor(function (n) {
+          return n.type !== 'categoria' && dimmedColors.indexOf(n.category_color) !== -1 ? 'rgba(150,150,150,0.15)' : n.color;
+        });
+      }
+
       Object.keys(legendColors).sort().forEach(function (color) {
         var count = data.nodes.filter(function (n) { return n.category_color === color && n.type !== 'categoria'; }).length;
         var labels = colorToLabels[color] || ['(sin categoría)'];
@@ -204,28 +235,55 @@ permalink: /produccion-academica/red/
         item.innerHTML = '<span class="dot" style="background:' + color + '"></span><span class="name">' + labels.join(' / ') + '</span><span class="count">' + count + '</span>';
         item.addEventListener('click', function () {
           item.classList.toggle('dim');
-          var dimmedColors = Array.prototype.slice.call(legendList.querySelectorAll('.legend-item.dim')).map(function (el) { return el.dataset.color; });
-          Graph.nodeColor(function (n) {
-            return n.type !== 'categoria' && dimmedColors.indexOf(n.category_color) !== -1 ? 'rgba(150,150,150,0.15)' : n.color;
-          });
+          applyNodeColors();
         });
         legendList.appendChild(item);
       });
 
-      var Graph = ForceGraph3D()(document.getElementById('graph'))
-        .graphData(data)
-        .backgroundColor('#061F33')
-        .nodeLabel('label')
-        .nodeColor('color')
-        .nodeVal('val')
-        .nodeOpacity(0.9)
-        .linkColor(function () { return 'rgba(170,178,216,0.35)'; })
-        .linkDirectionalParticles(1)
-        .linkDirectionalParticleWidth(1.2)
-        .linkDirectionalParticleColor(function () { return '#FFCA39'; })
-        .onNodeClick(function (node) {
-          renderPanel(node);
+      var Graph = null;
+      var currentMode = null;
+      var graphEl = document.getElementById('graph');
+
+      function buildGraph(mode) {
+        if (Graph && typeof Graph._destructor === 'function') {
+          Graph._destructor();
+        }
+        graphEl.innerHTML = '';
+        var instance = mode === '2d' ? ForceGraph()(graphEl) : ForceGraph3D()(graphEl);
+        instance
+          .graphData(data)
+          .backgroundColor('#061F33')
+          .nodeLabel('label')
+          .nodeColor('color')
+          .nodeVal('val')
+          .linkColor(function () { return 'rgba(170,178,216,0.35)'; })
+          .linkDirectionalParticles(1)
+          .linkDirectionalParticleWidth(1.2)
+          .linkDirectionalParticleColor(function () { return '#FFCA39'; })
+          .onNodeClick(function (node) {
+            renderPanel(node);
+          });
+        if (mode !== '2d' && typeof instance.nodeOpacity === 'function') {
+          instance.nodeOpacity(0.9);
+        }
+        Graph = instance;
+        currentMode = mode;
+        applyNodeColors();
+      }
+
+      buildGraph(startMode);
+
+      document.querySelectorAll('.toggle-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.dataset.mode;
+          if (mode === currentMode) return;
+          if (mode === '3d' && !webglOk) return;
+          if (mode === '2d' && !canvas2dOk) return;
+          document.querySelectorAll('.toggle-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          buildGraph(mode);
         });
+      });
 
       var searchInput = document.getElementById('search');
       searchInput.addEventListener('input', function () {
@@ -233,13 +291,18 @@ permalink: /produccion-academica/red/
         if (!q) return;
         var match = data.nodes.find(function (n) { return n.label.toLowerCase().indexOf(q) !== -1; });
         if (match && typeof match.x === 'number') {
-          var distance = 120;
-          var distRatio = 1 + distance / Math.hypot(match.x, match.y, match.z);
-          Graph.cameraPosition(
-            { x: match.x * distRatio, y: match.y * distRatio, z: match.z * distRatio },
-            match,
-            1000
-          );
+          if (currentMode === '2d') {
+            Graph.centerAt(match.x, match.y, 1000);
+            Graph.zoom(4, 1000);
+          } else {
+            var distance = 120;
+            var distRatio = 1 + distance / Math.hypot(match.x, match.y, match.z || 0);
+            Graph.cameraPosition(
+              { x: match.x * distRatio, y: match.y * distRatio, z: (match.z || 0) * distRatio },
+              match,
+              1000
+            );
+          }
           renderPanel(match);
         }
       });
