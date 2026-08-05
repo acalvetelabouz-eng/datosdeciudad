@@ -12,6 +12,8 @@ from build_mockup import (
     render_fuentes,
     render_informe_cards,
     render_paragraphs,
+    render_paragraphs_with_toggle,
+    render_accordion,
     build_html,
 )
 
@@ -171,3 +173,35 @@ def test_build_html_includes_all_required_pieces():
     assert 'href="https://drive.google.com/test"' in html
     assert "data:image/png;base64,AAAA" in html
     assert html.count("<li") == 17
+
+
+def test_render_paragraphs_with_toggle_shows_first_two_and_hides_rest():
+    text = "Uno.\nDos.\nTres.\nCuatro."
+    html = render_paragraphs_with_toggle(text, visible_count=2)
+    assert "<p>Uno.</p>" in html
+    assert "<p>Dos.</p>" in html
+    assert '<div class="ver-mas-content" id="que-se-sabe-more">' in html
+    assert "<p>Tres.</p>" in html
+    assert "<p>Cuatro.</p>" in html
+    assert 'class="ver-mas-btn"' in html
+    assert 'data-target="que-se-sabe-more"' in html
+
+
+def test_render_paragraphs_with_toggle_no_button_when_within_limit():
+    text = "Uno.\nDos."
+    html = render_paragraphs_with_toggle(text, visible_count=2)
+    assert "<p>Uno.</p>" in html
+    assert "<p>Dos.</p>" in html
+    assert "ver-mas-btn" not in html
+    assert "ver-mas-content" not in html
+
+
+def test_render_accordion_produces_expected_structure():
+    html = render_accordion("mi-seccion", "Mi T&iacute;tulo", "<p>Contenido de prueba.</p>")
+    assert 'class="accordion-header"' in html
+    assert 'data-target="mi-seccion"' in html
+    assert 'aria-expanded="false"' in html
+    assert 'id="mi-seccion"' in html
+    assert "hidden" in html
+    assert "Mi T&iacute;tulo" in html
+    assert "<p>Contenido de prueba.</p>" in html

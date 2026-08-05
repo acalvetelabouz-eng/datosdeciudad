@@ -69,6 +69,36 @@ def render_paragraphs(text):
     return "\n".join(f"<p>{p}</p>" for p in paragraphs)
 
 
+def render_paragraphs_with_toggle(text, visible_count=2):
+    paragraphs = [p.strip() for p in text.split("\n") if p.strip()]
+    visible = paragraphs[:visible_count]
+    hidden = paragraphs[visible_count:]
+    visible_html = "\n".join(f"<p>{p}</p>" for p in visible)
+    if not hidden:
+        return visible_html
+    hidden_html = "\n".join(f"<p>{p}</p>" for p in hidden)
+    return (
+        f"{visible_html}\n"
+        f'<div class="ver-mas-content" id="que-se-sabe-more">\n{hidden_html}\n</div>\n'
+        '<button type="button" class="ver-mas-btn" data-target="que-se-sabe-more" '
+        'onclick="toggleVerMas(this)">Ver m&aacute;s &#9662;</button>'
+    )
+
+
+def render_accordion(section_id, title, content_html):
+    return (
+        '<div class="accordion">\n'
+        f'  <button type="button" class="accordion-header" aria-expanded="false" '
+        f'data-target="{section_id}" onclick="toggleAccordion(this)">\n'
+        f'    <span class="accordion-icon">&#9662;</span> {title}\n'
+        "  </button>\n"
+        f'  <div class="accordion-body" id="{section_id}" hidden>\n'
+        f"{content_html}\n"
+        "  </div>\n"
+        "</div>"
+    )
+
+
 def render_fuentes(fuentes):
     cards = []
     for f in fuentes:
