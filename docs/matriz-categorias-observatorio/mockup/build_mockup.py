@@ -282,6 +282,151 @@ body {
 """
 
 
+INTERACTIVE_CSS = """
+.narrative-section p, .fuente-card p { text-align: justify; }
+.ver-mas-content { display: none; }
+.ver-mas-content.open { display: block; }
+.ver-mas-btn {
+  background: none;
+  border: none;
+  color: #009A9B;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 4px 0;
+  margin-bottom: 12px;
+}
+.ver-mas-btn:hover { text-decoration: underline; }
+.accordion { margin-top: 20px; border-top: 1px solid #eee; padding-top: 12px; }
+.accordion-header {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #009A9B;
+  padding: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.accordion-icon { display: inline-block; transition: transform 0.2s ease; }
+.accordion-icon.rotated { transform: rotate(180deg); }
+.accordion-body { padding: 12px 0 4px 0; }
+.accordion-body[hidden] { display: none; }
+"""
+
+INTERACTIVE_JS = """
+function toggleVerMas(btn) {
+  var target = document.getElementById(btn.dataset.target);
+  var isOpen = target.classList.toggle('open');
+  btn.innerHTML = isOpen ? 'Ver menos &#9652;' : 'Ver m&aacute;s &#9662;';
+}
+function toggleAccordion(btn) {
+  var target = document.getElementById(btn.dataset.target);
+  var isOpen = btn.getAttribute('aria-expanded') === 'true';
+  btn.setAttribute('aria-expanded', String(!isOpen));
+  if (isOpen) {
+    target.setAttribute('hidden', '');
+  } else {
+    target.removeAttribute('hidden');
+  }
+  btn.querySelector('.accordion-icon').classList.toggle('rotated');
+}
+"""
+
+
+def build_html_interactive(categoria_data, informes, images):
+    sidebar_html = render_sidebar(categoria_data["categoria"])
+    fuentes_html = render_fuentes(categoria_data.get("fuentes", []))
+    informes_html = render_informe_cards(informes, "#FF8442")
+    que_se_sabe_html = render_paragraphs_with_toggle(categoria_data["que_se_sabe"], visible_count=2)
+    como_se_mide_accordion = render_accordion(
+        "como-se-mide", "C&oacute;mo se mide", render_paragraphs(categoria_data["como_se_mide"])
+    )
+    fuentes_accordion = render_accordion(
+        "fuentes-datos",
+        "Fuentes de datos",
+        f'<div class="fuentes-grid">\n{fuentes_html}\n      </div>',
+    )
+    informes_accordion = render_accordion(
+        "informes-relacionados",
+        "Informes relacionados",
+        f'<div class="posts-grid">\n{informes_html}\n    </div>',
+    )
+
+    footer_logo_keys = [
+        "logo_footer",
+        "logo_contraloria",
+        "logo_personeria",
+        "logo_icontec",
+        "logo_iqnet",
+        "logo_presidencia",
+        "logo_archivo_nacion",
+        "logo_compra_eficiente",
+        "logo_gobierno_digital",
+    ]
+    footer_logos_html = "\n".join(
+        f'<img src="{images[key]}" alt="">' for key in footer_logo_keys if key in images
+    )
+
+    body = f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Economía y Empleo — Concejo de Medellín (mockup interactivo)</title>
+<style>{PAGE_CSS}
+{INTERACTIVE_CSS}</style>
+</head>
+<body>
+<div class="gov-bar">
+  <img src="{images.get('logo_gov', '')}" alt="GOV.CO" style="height:16px;vertical-align:middle;"> GOV.CO
+</div>
+<header class="site-header">
+  <img src="{images.get('logo_concejo', '')}" alt="Concejo de Medellín">
+  <nav class="site-nav">
+    <a href="#">Inicio</a>
+    <a href="#">Corporación</a>
+    <a href="#">Transparencia</a>
+    <a href="#">Atención y servicios a la ciudadanía</a>
+    <a href="#">Participa</a>
+  </nav>
+</header>
+<div class="category-banner">
+  <h1>{categoria_data["categoria"]}</h1>
+</div>
+<div class="page-layout">
+  <aside class="sidebar">
+    <h4>Categorías</h4>
+    <ul>
+{sidebar_html}
+    </ul>
+  </aside>
+  <main class="main-content">
+    <section class="narrative-section">
+      <p class="pregunta-guia">{categoria_data["pregunta_guia"]}</p>
+      <h3>Qué se sabe</h3>
+      {que_se_sabe_html}
+      {como_se_mide_accordion}
+      {fuentes_accordion}
+    </section>
+    {informes_accordion}
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="footer-logos">
+{footer_logos_html}
+  </div>
+  <p>Observatorio Distrital — Concejo de Medellín (mockup de dise&ntilde;o, no es el sitio oficial)</p>
+</footer>
+<script>{INTERACTIVE_JS}</script>
+</body>
+</html>"""
+    return body
+
+
 def build_html(categoria_data, informes, images):
     sidebar_html = render_sidebar(categoria_data["categoria"])
     fuentes_html = render_fuentes(categoria_data.get("fuentes", []))
@@ -396,6 +541,11 @@ def main():
     out_path = base / "mockup-economia-empleo.html"
     out_path.write_text(html, encoding="utf-8")
     print(f"Escrito: {out_path} ({len(html)} caracteres, {len(informes)} informes, {len(categoria_data.get('fuentes', []))} fuentes)")
+
+    html_interactive = build_html_interactive(categoria_data, informes, images)
+    out_path_interactive = base / "mockup-economia-empleo-interactivo.html"
+    out_path_interactive.write_text(html_interactive, encoding="utf-8")
+    print(f"Escrito: {out_path_interactive} ({len(html_interactive)} caracteres)")
 
 
 if __name__ == "__main__":

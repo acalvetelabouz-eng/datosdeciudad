@@ -205,3 +205,48 @@ def test_render_accordion_produces_expected_structure():
     assert "hidden" in html
     assert "Mi T&iacute;tulo" in html
     assert "<p>Contenido de prueba.</p>" in html
+
+
+from build_mockup import build_html_interactive
+
+
+def test_build_html_interactive_includes_all_required_pieces():
+    categoria_data = {
+        "categoria": "Economía y Empleo",
+        "pregunta_guia": "¿Pregunta de prueba?",
+        "que_se_sabe": "Uno.\nDos.\nTres.\nCuatro.",
+        "como_se_mide": "Texto de cómo se mide.",
+        "fuentes": [
+            {
+                "nombre": "Fuente X",
+                "organizacion": "Org X",
+                "url": "https://example.com/x",
+                "que_ofrece": "Ofrece X",
+                "periodicidad": "Anual",
+            }
+        ],
+    }
+    informes = [
+        {
+            "categoria": "Economía y Empleo",
+            "titulo": "Informe de prueba",
+            "descripcion": "Descripción de prueba",
+            "enlace": "https://drive.google.com/test",
+        }
+    ]
+    images = {"logo_concejo": "data:image/png;base64,AAAA"}
+
+    html = build_html_interactive(categoria_data, informes, images)
+
+    assert html.startswith("<!DOCTYPE html>")
+    assert "<p>Uno.</p>" in html
+    assert "<p>Dos.</p>" in html
+    assert '<div class="ver-mas-content"' in html
+    assert 'class="ver-mas-btn"' in html
+    assert 'data-target="como-se-mide"' in html
+    assert 'data-target="fuentes-datos"' in html
+    assert 'data-target="informes-relacionados"' in html
+    assert "toggleVerMas" in html
+    assert "toggleAccordion" in html
+    assert "text-align: justify" in html
+    assert html.count("<li") == 17
