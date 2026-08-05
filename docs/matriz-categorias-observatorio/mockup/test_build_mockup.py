@@ -124,3 +124,47 @@ def test_render_informe_cards_produces_one_card_per_informe():
     assert "Informe A" in html
     assert 'href="https://drive.google.com/a"' in html
     assert "background-color:#FF8442" in html
+
+
+from build_mockup import build_html
+
+
+def test_build_html_includes_all_required_pieces():
+    categoria_data = {
+        "categoria": "Economía y Empleo",
+        "pregunta_guia": "¿Pregunta de prueba?",
+        "que_se_sabe": "Texto de qué se sabe.",
+        "como_se_mide": "Texto de cómo se mide.",
+        "fuentes": [
+            {
+                "nombre": "Fuente X",
+                "organizacion": "Org X",
+                "url": "https://example.com/x",
+                "que_ofrece": "Ofrece X",
+                "periodicidad": "Anual",
+            }
+        ],
+    }
+    informes = [
+        {
+            "categoria": "Economía y Empleo",
+            "titulo": "Informe de prueba",
+            "descripcion": "Descripción de prueba",
+            "enlace": "https://drive.google.com/test",
+        }
+    ]
+    images = {"logo_concejo": "data:image/png;base64,AAAA"}
+
+    html = build_html(categoria_data, informes, images)
+
+    assert html.startswith("<!DOCTYPE html>")
+    assert "<html" in html and "</html>" in html
+    assert "Economía y Empleo" in html
+    assert "¿Pregunta de prueba?" in html
+    assert "Texto de qué se sabe." in html
+    assert "Texto de cómo se mide." in html
+    assert "Fuente X" in html
+    assert "Informe de prueba" in html
+    assert 'href="https://drive.google.com/test"' in html
+    assert "data:image/png;base64,AAAA" in html
+    assert html.count("<li") == 17

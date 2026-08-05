@@ -92,3 +92,252 @@ def render_informe_cards(informes, color):
             "</article>"
         )
     return "\n".join(cards)
+
+
+PAGE_CSS = """
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  color: #252525;
+  background: #F5F5F5;
+}
+.gov-bar {
+  background: #003B70;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 4px 24px;
+}
+.site-header {
+  background: #fff;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e0e0e0;
+}
+.site-header img { height: 48px; }
+.category-banner {
+  background: #009A9B;
+  color: #fff;
+  text-align: center;
+  padding: 28px 16px;
+}
+.category-banner h1 { margin: 0; font-size: 1.75rem; font-weight: 700; }
+.page-layout {
+  display: flex;
+  gap: 32px;
+  max-width: 1200px;
+  margin: 32px auto;
+  padding: 0 24px;
+  align-items: flex-start;
+}
+.sidebar {
+  flex: 0 0 260px;
+  background: #fff;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.sidebar h4 {
+  color: #284469;
+  border-bottom: 2px solid #FFCB39;
+  padding-bottom: 8px;
+  margin-top: 0;
+}
+.sidebar ul { list-style: none; margin: 0; padding: 0; }
+.sidebar li { border-bottom: 1px solid #eee; }
+.sidebar li a {
+  display: block;
+  padding: 10px 4px;
+  color: #2A3D7F;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.sidebar li.active a { color: #009A9B; font-weight: 700; }
+.sidebar li a:hover { color: #009A9B; }
+.main-content { flex: 1 1 auto; min-width: 0; }
+.narrative-section {
+  background: #fff;
+  border-radius: 6px;
+  padding: 28px;
+  margin-bottom: 32px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.pregunta-guia {
+  color: #284469;
+  font-size: 1.3rem;
+  font-weight: 700;
+  border-left: 4px solid #FFCB39;
+  padding-left: 16px;
+  margin-top: 0;
+}
+.narrative-section h3 { color: #009A9B; margin-top: 28px; }
+.fuentes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+.fuente-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 14px;
+  background: #FAFAFA;
+}
+.fuente-card h4 { margin: 0 0 4px 0; color: #2A3D7F; font-size: 0.95rem; }
+.fuente-card .fuente-org { color: #666; font-size: 0.8rem; margin: 0 0 6px 0; }
+.fuente-card p { font-size: 0.85rem; margin: 4px 0; }
+.fuente-card .fuente-meta { font-size: 0.78rem; color: #888; }
+.fuente-card a { color: #009A9B; }
+.posts-heading { color: #284469; margin-bottom: 8px; }
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+.post-card {
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.post-thumb {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  padding: 12px;
+}
+.post-body { padding: 16px; }
+.post-body h3 { font-size: 1rem; margin: 0 0 8px 0; color: #252525; }
+.post-body p { font-size: 0.85rem; color: #555; margin: 0 0 12px 0; }
+.read-more { color: #009A9B; font-weight: 700; text-decoration: none; font-size: 0.85rem; }
+.site-footer {
+  background: #284469;
+  color: #fff;
+  padding: 32px 24px;
+  text-align: center;
+}
+.footer-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+.footer-logos img { height: 40px; background: #fff; padding: 4px; border-radius: 4px; }
+"""
+
+
+def build_html(categoria_data, informes, images):
+    sidebar_html = render_sidebar(categoria_data["categoria"])
+    fuentes_html = render_fuentes(categoria_data.get("fuentes", []))
+    informes_html = render_informe_cards(informes, "#FF8442")
+
+    footer_logo_keys = [
+        "logo_footer",
+        "logo_contraloria",
+        "logo_personeria",
+        "logo_icontec",
+        "logo_iqnet",
+        "logo_presidencia",
+        "logo_archivo_nacion",
+        "logo_compra_eficiente",
+        "logo_gobierno_digital",
+    ]
+    footer_logos_html = "\n".join(
+        f'<img src="{images[key]}" alt="">' for key in footer_logo_keys if key in images
+    )
+
+    body = f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Economía y Empleo — Concejo de Medellín (mockup)</title>
+<style>{PAGE_CSS}</style>
+</head>
+<body>
+<div class="gov-bar">
+  <img src="{images.get('logo_gov', '')}" alt="GOV.CO" style="height:16px;vertical-align:middle;"> GOV.CO
+</div>
+<header class="site-header">
+  <img src="{images.get('logo_concejo', '')}" alt="Concejo de Medellín">
+</header>
+<div class="category-banner">
+  <h1>{categoria_data["categoria"]}</h1>
+</div>
+<div class="page-layout">
+  <aside class="sidebar">
+    <h4>Categorías</h4>
+    <ul>
+{sidebar_html}
+    </ul>
+  </aside>
+  <main class="main-content">
+    <section class="narrative-section">
+      <p class="pregunta-guia">{categoria_data["pregunta_guia"]}</p>
+      <h3>Qué se sabe</h3>
+      <p>{categoria_data["que_se_sabe"]}</p>
+      <h3>Cómo se mide</h3>
+      <p>{categoria_data["como_se_mide"]}</p>
+      <h3>Fuentes de datos</h3>
+      <div class="fuentes-grid">
+{fuentes_html}
+      </div>
+    </section>
+    <h2 class="posts-heading">Informes relacionados</h2>
+    <div class="posts-grid">
+{informes_html}
+    </div>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="footer-logos">
+{footer_logos_html}
+  </div>
+  <p>Observatorio Distrital — Concejo de Medellín (mockup de dise&ntilde;o, no es el sitio oficial)</p>
+</footer>
+</body>
+</html>"""
+    return body
+
+
+def main():
+    base = Path(__file__).parent
+    data_dir = base.parent
+    categorias = load_yaml(data_dir / "reused_categorias.yml")
+    informes_all = load_yaml(data_dir / "informes_relacionados.yml")
+
+    categoria_data = find_categoria(categorias, "Economía y Empleo")
+    informes = filter_informes(informes_all, "Economía y Empleo")
+
+    assets_dir = Path(
+        r"C:\Users\user\Desktop\Pagina del Observatorio\Empleo y Emprendimiento - Concejo de Medellín_files"
+    )
+    image_files = {
+        "logo_concejo": "CONCEJO-horizontal.png",
+        "logo_gov": "image-2.png",
+        "logo_footer": "logo-blanco.png",
+        "logo_contraloria": "logo-contraloria.png",
+        "logo_personeria": "logo-personeria.png",
+        "logo_icontec": "logo-icontec-1new.png",
+        "logo_iqnet": "logo-iqnet-1-1.png",
+        "logo_presidencia": "logo-presidencia-republica.png",
+        "logo_archivo_nacion": "logo-archivo-nacion-1.png",
+        "logo_compra_eficiente": "logo-compra-eficiente.png",
+        "logo_gobierno_digital": "logo-gobierno-digital.png",
+    }
+    images = {
+        key: encode_image_as_data_uri(assets_dir / filename)
+        for key, filename in image_files.items()
+    }
+
+    html = build_html(categoria_data, informes, images)
+    out_path = base / "mockup-economia-empleo.html"
+    out_path.write_text(html, encoding="utf-8")
+    print(f"Escrito: {out_path} ({len(html)} caracteres, {len(informes)} informes, {len(categoria_data.get('fuentes', []))} fuentes)")
+
+
+if __name__ == "__main__":
+    main()
