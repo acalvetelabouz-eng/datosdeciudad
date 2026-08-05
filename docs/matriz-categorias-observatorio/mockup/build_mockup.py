@@ -411,8 +411,8 @@ def build_html_interactive(categoria_data, informes, images):
       {que_se_sabe_html}
       {como_se_mide_accordion}
       {fuentes_accordion}
+      {informes_accordion}
     </section>
-    {informes_accordion}
   </main>
 </div>
 <footer class="site-footer">
