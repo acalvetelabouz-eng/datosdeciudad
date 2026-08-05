@@ -250,3 +250,79 @@ def test_build_html_interactive_includes_all_required_pieces():
     assert "toggleAccordion" in html
     assert "text-align: justify" in html
     assert html.count("<li") == 17
+
+
+from build_mockup import (
+    CATEGORY_SLUGS,
+    CATEGORY_COLORS,
+    render_sidebar_linked,
+    build_category_page,
+)
+
+
+def test_category_slugs_has_17_unique_entries_matching_category_order():
+    assert set(CATEGORY_SLUGS.keys()) == set(CATEGORY_ORDER)
+    assert len(set(CATEGORY_SLUGS.values())) == 17
+
+
+def test_category_colors_has_17_entries_matching_category_order():
+    assert set(CATEGORY_COLORS.keys()) == set(CATEGORY_ORDER)
+
+
+def test_render_sidebar_linked_produces_hrefs_and_active_class():
+    html = render_sidebar_linked("Salud", CATEGORY_SLUGS)
+    assert html.count("<li") == 17
+    assert '<li class="active"><a href="salud.html">Salud</a></li>' in html
+    assert '<li><a href="economia-empleo.html">Economía y Empleo</a></li>' in html
+
+
+def test_build_category_page_handles_empty_fuentes_and_informes():
+    categoria_data = {
+        "categoria": "Otros",
+        "pregunta_guia": "¿Pregunta de prueba?",
+        "que_se_sabe": "Uno.\nDos.",
+        "como_se_mide": "Texto de cómo se mide.",
+        "fuentes": [],
+    }
+    images = {"logo_concejo": "data:image/png;base64,AAAA"}
+
+    html = build_category_page(categoria_data, [], images, CATEGORY_SLUGS)
+
+    assert html.startswith("<!DOCTYPE html>")
+    assert "No hay fuentes de datos" in html
+    assert "No hay informes hist" in html
+    assert html.count("<li") == 17
+
+
+def test_build_category_page_renders_real_content_when_present():
+    categoria_data = {
+        "categoria": "Salud",
+        "pregunta_guia": "¿Pregunta de prueba?",
+        "que_se_sabe": "Uno.\nDos.",
+        "como_se_mide": "Texto de cómo se mide.",
+        "fuentes": [
+            {
+                "nombre": "Fuente X",
+                "organizacion": "Org X",
+                "url": "https://example.com/x",
+                "que_ofrece": "Ofrece X",
+                "periodicidad": "Anual",
+            }
+        ],
+    }
+    informes = [
+        {
+            "categoria": "Salud",
+            "titulo": "Informe de prueba",
+            "descripcion": "Descripción de prueba",
+            "enlace": "https://drive.google.com/test",
+        }
+    ]
+    images = {"logo_concejo": "data:image/png;base64,AAAA"}
+
+    html = build_category_page(categoria_data, informes, images, CATEGORY_SLUGS)
+
+    assert "Fuente X" in html
+    assert "Informe de prueba" in html
+    assert "No hay fuentes de datos" not in html
+    assert "No hay informes hist" not in html

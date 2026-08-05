@@ -64,6 +64,63 @@ def render_sidebar(active_category):
     return "\n".join(items)
 
 
+CATEGORY_SLUGS = {
+    "Demografía y Población": "demografia-poblacion",
+    "Economía y Empleo": "economia-empleo",
+    "Presupuesto y Hacienda Pública": "presupuesto-hacienda",
+    "Cultura Ciudadana": "cultura-ciudadana",
+    "Educación": "educacion",
+    "Infancia y Adolescencia": "infancia-adolescencia",
+    "Juventud": "juventud",
+    "Medio Ambiente y Sostenibilidad": "medio-ambiente",
+    "Movilidad y Transporte": "movilidad-transporte",
+    "Mujer y Género": "mujer-genero",
+    "Planeación y Ordenamiento Territorial": "planeacion-ordenamiento",
+    "Salud": "salud",
+    "Seguridad y Convivencia Ciudadana": "seguridad-convivencia",
+    "Servicios Públicos": "servicios-publicos",
+    "Entes Descentralizados": "entes-descentralizados",
+    "Vivienda y Hábitat": "vivienda",
+    "Otros": "otros",
+}
+
+CATEGORY_COLORS = {
+    "Demografía y Población": "#305B75",
+    "Economía y Empleo": "#FF8442",
+    "Presupuesto y Hacienda Pública": "#CEBA90",
+    "Cultura Ciudadana": "#8C7CB8",
+    "Educación": "#8B8B84",
+    "Infancia y Adolescencia": "#F2A65A",
+    "Juventud": "#66A8B3",
+    "Medio Ambiente y Sostenibilidad": "#4F9B7A",
+    "Movilidad y Transporte": "#006679",
+    "Mujer y Género": "#B8869E",
+    "Planeación y Ordenamiento Territorial": "#595859",
+    "Salud": "#00B57C",
+    "Seguridad y Convivencia Ciudadana": "#493289",
+    "Servicios Públicos": "#6E8FA3",
+    "Entes Descentralizados": "#872AB4",
+    "Vivienda y Hábitat": "#C77B4A",
+    "Otros": "#A8A8A0",
+}
+
+
+def render_sidebar_linked(active_category, category_slugs):
+    items = []
+    for name in CATEGORY_ORDER:
+        css_class = ' class="active"' if name == active_category else ""
+        slug = category_slugs[name]
+        items.append(f'<li{css_class}><a href="{slug}.html">{name}</a></li>')
+    return "\n".join(items)
+
+
+def load_all_categorias(data_dir):
+    reused = load_yaml(data_dir / "reused_categorias.yml")
+    research_dir = data_dir / "research"
+    researched = [load_yaml(p) for p in sorted(research_dir.glob("*.yml"))]
+    return reused + researched
+
+
 def render_paragraphs(text):
     paragraphs = [p.strip() for p in text.split("\n") if p.strip()]
     return "\n".join(f"<p>{p}</p>" for p in paragraphs)
@@ -429,6 +486,99 @@ def build_html_interactive(categoria_data, informes, images):
     return body
 
 
+def build_category_page(categoria_data, informes, images, category_slugs):
+    categoria = categoria_data["categoria"]
+    color = CATEGORY_COLORS.get(categoria, "#284469")
+    sidebar_html = render_sidebar_linked(categoria, category_slugs)
+
+    fuentes = categoria_data.get("fuentes", [])
+    if fuentes:
+        fuentes_content = f'<div class="fuentes-grid">\n{render_fuentes(fuentes)}\n      </div>'
+    else:
+        fuentes_content = "<p>No hay fuentes de datos espec&iacute;ficas registradas para esta categor&iacute;a.</p>"
+    fuentes_accordion = render_accordion("fuentes-datos", "Fuentes de datos", fuentes_content)
+
+    if informes:
+        informes_content = f'<div class="posts-grid">\n{render_informe_cards(informes, color)}\n    </div>'
+    else:
+        informes_content = "<p>No hay informes hist&oacute;ricos vinculados a esta categor&iacute;a.</p>"
+    informes_accordion = render_accordion("informes-relacionados", "Informes relacionados", informes_content)
+
+    que_se_sabe_html = render_paragraphs_with_toggle(categoria_data["que_se_sabe"], visible_count=2)
+    como_se_mide_accordion = render_accordion(
+        "como-se-mide", "C&oacute;mo se mide", render_paragraphs(categoria_data["como_se_mide"])
+    )
+
+    footer_logo_keys = [
+        "logo_footer",
+        "logo_contraloria",
+        "logo_personeria",
+        "logo_icontec",
+        "logo_iqnet",
+        "logo_presidencia",
+        "logo_archivo_nacion",
+        "logo_compra_eficiente",
+        "logo_gobierno_digital",
+    ]
+    footer_logos_html = "\n".join(
+        f'<img src="{images[key]}" alt="">' for key in footer_logo_keys if key in images
+    )
+
+    body = f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>{categoria} — Concejo de Medellín (mockup interactivo)</title>
+<style>{PAGE_CSS}
+{INTERACTIVE_CSS}</style>
+</head>
+<body>
+<div class="gov-bar">
+  <img src="{images.get('logo_gov', '')}" alt="GOV.CO" style="height:16px;vertical-align:middle;"> GOV.CO
+</div>
+<header class="site-header">
+  <img src="{images.get('logo_concejo', '')}" alt="Concejo de Medellín">
+  <nav class="site-nav">
+    <a href="#">Inicio</a>
+    <a href="#">Corporación</a>
+    <a href="#">Transparencia</a>
+    <a href="#">Atención y servicios a la ciudadanía</a>
+    <a href="#">Participa</a>
+  </nav>
+</header>
+<div class="category-banner">
+  <h1>{categoria}</h1>
+</div>
+<div class="page-layout">
+  <aside class="sidebar">
+    <h4>Categorías</h4>
+    <ul>
+{sidebar_html}
+    </ul>
+  </aside>
+  <main class="main-content">
+    <section class="narrative-section">
+      <p class="pregunta-guia">{categoria_data["pregunta_guia"]}</p>
+      <h3>Qué se sabe</h3>
+      {que_se_sabe_html}
+      {como_se_mide_accordion}
+      {fuentes_accordion}
+      {informes_accordion}
+    </section>
+  </main>
+</div>
+<footer class="site-footer">
+  <div class="footer-logos">
+{footer_logos_html}
+  </div>
+  <p>Observatorio Distrital — Concejo de Medellín (mockup de dise&ntilde;o, no es el sitio oficial)</p>
+</footer>
+<script>{INTERACTIVE_JS}</script>
+</body>
+</html>"""
+    return body
+
+
 def build_html(categoria_data, informes, images):
     sidebar_html = render_sidebar(categoria_data["categoria"])
     fuentes_html = render_fuentes(categoria_data.get("fuentes", []))
@@ -548,6 +698,17 @@ def main():
     out_path_interactive = base / "mockup-economia-empleo-interactivo.html"
     out_path_interactive.write_text(html_interactive, encoding="utf-8")
     print(f"Escrito: {out_path_interactive} ({len(html_interactive)} caracteres)")
+
+    all_categorias = load_all_categorias(data_dir)
+    pages_dir = base / "paginas"
+    pages_dir.mkdir(exist_ok=True)
+    for name in CATEGORY_ORDER:
+        cat_data = find_categoria(all_categorias, name)
+        cat_informes = filter_informes(informes_all, name)
+        html_page = build_category_page(cat_data, cat_informes, images, CATEGORY_SLUGS)
+        out_page = pages_dir / f"{CATEGORY_SLUGS[name]}.html"
+        out_page.write_text(html_page, encoding="utf-8")
+    print(f"Escritas {len(CATEGORY_ORDER)} páginas de categoría en {pages_dir}")
 
 
 if __name__ == "__main__":
