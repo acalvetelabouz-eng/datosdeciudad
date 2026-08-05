@@ -283,7 +283,9 @@ body {
 
 
 INTERACTIVE_CSS = """
-.narrative-section p, .fuente-card p { text-align: justify; }
+.narrative-section p { text-align: justify; }
+.fuente-card p { text-align: left; }
+.posts-grid { grid-template-columns: repeat(3, 1fr); }
 .ver-mas-content { display: none; }
 .ver-mas-content.open { display: block; }
 .ver-mas-btn {
