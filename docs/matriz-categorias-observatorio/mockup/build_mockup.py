@@ -64,6 +64,11 @@ def render_sidebar(active_category):
     return "\n".join(items)
 
 
+def render_paragraphs(text):
+    paragraphs = [p.strip() for p in text.split("\n") if p.strip()]
+    return "\n".join(f"<p>{p}</p>" for p in paragraphs)
+
+
 def render_fuentes(fuentes):
     cards = []
     for f in fuentes:
@@ -112,8 +117,25 @@ body {
   background: #fff;
   padding: 16px 24px;
   border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 .site-header img { height: 48px; }
+.site-nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.site-nav a {
+  color: #284469;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.site-nav a:hover { color: #009A9B; }
 .category-banner {
   background: #009A9B;
   color: #fff;
@@ -263,6 +285,13 @@ def build_html(categoria_data, informes, images):
 </div>
 <header class="site-header">
   <img src="{images.get('logo_concejo', '')}" alt="Concejo de Medellín">
+  <nav class="site-nav">
+    <a href="#">Inicio</a>
+    <a href="#">Corporación</a>
+    <a href="#">Transparencia</a>
+    <a href="#">Atención y servicios a la ciudadanía</a>
+    <a href="#">Participa</a>
+  </nav>
 </header>
 <div class="category-banner">
   <h1>{categoria_data["categoria"]}</h1>
@@ -278,9 +307,9 @@ def build_html(categoria_data, informes, images):
     <section class="narrative-section">
       <p class="pregunta-guia">{categoria_data["pregunta_guia"]}</p>
       <h3>Qué se sabe</h3>
-      <p>{categoria_data["que_se_sabe"]}</p>
+      {render_paragraphs(categoria_data["que_se_sabe"])}
       <h3>Cómo se mide</h3>
-      <p>{categoria_data["como_se_mide"]}</p>
+      {render_paragraphs(categoria_data["como_se_mide"])}
       <h3>Fuentes de datos</h3>
       <div class="fuentes-grid">
 {fuentes_html}

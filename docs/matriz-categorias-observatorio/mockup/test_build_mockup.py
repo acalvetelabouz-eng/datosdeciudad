@@ -1,8 +1,6 @@
 import base64
-from pathlib import Path
 
 import pytest
-import yaml
 
 from build_mockup import (
     encode_image_as_data_uri,
@@ -13,6 +11,8 @@ from build_mockup import (
     render_sidebar,
     render_fuentes,
     render_informe_cards,
+    render_paragraphs,
+    build_html,
 )
 
 
@@ -126,7 +126,10 @@ def test_render_informe_cards_produces_one_card_per_informe():
     assert "background-color:#FF8442" in html
 
 
-from build_mockup import build_html
+def test_render_paragraphs_splits_on_newlines():
+    text = "Primer párrafo.\nSegundo párrafo.\n\nTercer párrafo."
+    html = render_paragraphs(text)
+    assert html == "<p>Primer párrafo.</p>\n<p>Segundo párrafo.</p>\n<p>Tercer párrafo.</p>"
 
 
 def test_build_html_includes_all_required_pieces():
