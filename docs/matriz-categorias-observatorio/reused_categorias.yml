@@ -1,0 +1,896 @@
+- categoria: "Demografía y Población"
+  pregunta_guia: "¿Cuántos somos, cómo crece y envejece la población de Medellín, y cómo se distribuye por comuna?"
+  que_se_sabe: >-
+    Según el Censo Nacional de Población y Vivienda (CNPV) 2018 del DANE, Medellín contaba con
+    2.376.337 habitantes, un crecimiento cercano al 7 % frente a los 2.223.078 habitantes
+    registrados en el Censo General de 2005. A partir de ese censo, el DANE calcula
+    proyecciones anuales de población municipal: para 2024 estimó 2.524.747 habitantes en
+    Medellín (1.331.874 mujeres, 52,8 %, y 1.192.873 hombres, 47,2 %). La tendencia de las
+    tres mediciones —2005, 2018 y 2024— muestra una ciudad que sigue creciendo, pero a un
+    ritmo cada vez más lento que en décadas anteriores.
+
+    Ese freno en el crecimiento está ligado a un cambio profundo en la estructura de edades.
+    De acuerdo con el informe "Retos de Medellín 2025" de Medellín Cómo Vamos, hace dos
+    décadas los menores de 15 años representaban el 25 % de la población de la ciudad y los
+    mayores de 60 años apenas el 10 %; para 2025 esa relación se invirtió parcialmente: los
+    menores de 15 años bajaron a 17 % y los mayores de 60 subieron a 18 %. El mismo informe
+    documenta que la tasa de natalidad se redujo a la mitad en dos décadas, al pasar de 16,2
+    nacidos vivos por cada mil habitantes en 2006 a una cifra preliminar de 7,6 en 2023. Con
+    esa trayectoria, Medellín Cómo Vamos proyecta que hacia 2035 los mayores de 60 años (22 %
+    de la población) superarán en número a los menores de 15 años (14 %), consolidando a
+    Medellín como una de las ciudades principales del país que más rápido envejece.
+
+    La distribución territorial de la población también se sigue de cerca a escala local: el
+    Departamento Administrativo de Planeación de la Alcaldía de Medellín publica proyecciones
+    de población, vivienda y hogares desagregadas para las 16 comunas y los 5 corregimientos
+    de la ciudad, con series por sexo y edad, esperanza de vida y razón de dependencia, entre
+    otros indicadores. Esta desagregación comunal es la que permite, por ejemplo, que
+    investigaciones posteriores identifiquen en qué zonas de la ciudad se concentra el
+    envejecimiento o el crecimiento poblacional, más allá de la cifra agregada de ciudad.
+
+    En conjunto, las fuentes oficiales (DANE y Planeación Municipal) y la veeduría ciudadana
+    (Medellín Cómo Vamos) coinciden en dos hechos centrales sobre la población de Medellín en
+    la actualidad: la ciudad ya no crece al ritmo del siglo pasado, y su estructura de edad
+    está envejeciendo de forma acelerada, con implicaciones directas para la demanda de
+    salud, cuidado y vivienda en los próximos años.
+  como_se_mide: >-
+    El DANE distingue entre censo y proyecciones: el censo (el más reciente es el de 2018) es
+    un conteo directo de la población en un momento dado, mientras que las proyecciones son
+    estimaciones año a año calculadas a partir de ese censo, combinando supuestos de
+    natalidad, mortalidad y migración. Por eso las cifras de proyección para años posteriores
+    a 2018 (como la de 2024) no son un nuevo conteo, sino un cálculo, y pueden ajustarse
+    cuando el DANE actualiza su metodología. A esto se suman las encuestas de percepción y
+    calidad de vida, como las que usa Medellín Cómo Vamos, que no cuentan a toda la población
+    sino que trabajan con muestras representativas para describir tendencias (como el
+    envejecimiento o la composición de los hogares) entre un censo y otro. Esta diferencia
+    metodológica explica por qué las cifras de distintas fuentes sobre un mismo año pueden no
+    coincidir exactamente entre sí.
+  fuentes:
+    - nombre: "Proyecciones de población municipal (incluye Medellín)"
+      organizacion: "DANE"
+      url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion"
+      que_ofrece: "Series de proyecciones y retroproyecciones de población para los municipios de Colombia, incluida Medellín, desagregadas por área (urbano/rural), sexo y edad, calculadas a partir del Censo Nacional de Población y Vivienda 2018."
+      periodicidad: "Actualización periódica (última actualización: agosto de 2025)"
+    - nombre: "Censo Nacional de Población y Vivienda (CNPV) 2018"
+      organizacion: "DANE"
+      url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/censo-nacional-de-poblacion-y-vivenda-2018"
+      que_ofrece: "Resultados oficiales del censo 2018: población total, estructura por edad y sexo, pertenencia étnica y condiciones de vivienda, con desagregación municipal para Medellín y comparación con el Censo General 2005."
+      periodicidad: "Censo decenal (última versión disponible: 2018)"
+    - nombre: "Proyecciones de Población, Viviendas y Hogares por comuna y corregimiento"
+      organizacion: "Alcaldía de Medellín – Departamento Administrativo de Planeación"
+      url: "https://www.medellin.gov.co/es/centro-documental/proyecciones-poblacion-viviendas-y-hogares/"
+      que_ofrece: "Proyecciones de población, vivienda y hogares desagregadas por las 16 comunas y 5 corregimientos de Medellín, con desagregación por sexo y edad, esperanza de vida, razón de dependencia y otros indicadores demográficos."
+      periodicidad: "Actualización periódica (última actualización: julio de 2025)"
+    - nombre: "Retos de Medellín 2025 — cambio demográfico"
+      organizacion: "Medellín Cómo Vamos"
+      url: "https://www.medellincomovamos.org/download/retos-de-medellin-2025/"
+      que_ofrece: "Análisis ciudadano e independiente sobre el envejecimiento poblacional, la caída sostenida de la natalidad y el cambio en la composición de los hogares en Medellín, con series históricas y proyecciones a 2035."
+      periodicidad: "Publicación anual"
+
+- categoria: "Economía y Empleo"
+  pregunta_guia: "¿Qué tan grande es la economía de la ciudad, cuánto empleo genera y qué tan formal es?"
+  que_se_sabe: >-
+    Medellín es el motor de la economía de Antioquia, que en 2025 se consolidó como la
+    segunda economía departamental del país. Según las Cuentas Nacionales Departamentales del
+    DANE (cifra preliminar publicada en julio de 2026), el PIB de Antioquia alcanzó 277,1
+    billones de pesos en 2025, con un crecimiento del 3,0 %, por encima del promedio nacional
+    (2,6 %), y una participación cercana al 15 % de la economía colombiana, solo detrás de
+    Bogotá. El DANE también desagrega esta información a nivel municipal a través del
+    componente de Valor Agregado por Municipio, lo que permite dimensionar el peso específico
+    de Medellín dentro de ese total departamental.
+
+    En el mercado laboral, Medellín y su área metropolitana (Valle de Aburrá) vienen
+    mostrando, desde 2022, las tasas de desempleo más bajas entre las principales ciudades
+    del país, algo que no ocurría en casi cinco décadas. De acuerdo con los informes
+    trimestrales de mercado laboral del Observatorio de Desarrollo Económico de la Alcaldía
+    de Medellín (con base en la GEIH del DANE), la desocupación en Medellín-A.M. fue de 7,3 %
+    en el trimestre junio-septiembre de 2025 y bajó a 6,9 % en el trimestre
+    agosto-octubre de 2025, cifra que en ese momento fue la más baja entre las ciudades y
+    áreas metropolitanas del país, según reportó Infobae citando esos datos. Sin embargo, la
+    cifra es volátil de un trimestre a otro: medios locales reportaron que la desocupación
+    subió de nuevo a 9,8 % en el trimestre febrero-abril de 2026, por encima del promedio
+    nacional en ese momento. Esta oscilación no es un error de medición sino un reflejo de
+    que la tasa trimestral de la GEIH recoge estacionalidades (por ejemplo, empleo temporal
+    de fin de año) y por eso conviene mirarla en series de varios trimestres y no en una sola
+    cifra aislada.
+
+    El informe "Retos de Medellín 2026" de Medellín Cómo Vamos añade una lectura de calidad
+    del empleo y de percepción ciudadana que complementa la tasa de desempleo: entre 2022 y
+    2025, el grupo de trabajadores que gana entre uno y dos salarios mínimos creció del 35 %
+    al 41 %, lo que la veeduría describe como una consolidación del "peldaño intermedio" del
+    mercado laboral. La percepción ciudadana sobre la facilidad para conseguir empleo también
+    mejoró de forma sostenida pero desigual: pasó de 13 % en 2021 a 32 % en 2022, cayó a 26 %
+    en 2023, y volvió a subir a 33 % en 2024 y 35 % en 2025. El mismo informe destaca la
+    diversificación productiva de la ciudad: el sector cultural pasó de emplear a unas 60.000
+    personas en 2021 a más de 90.000 en 2025.
+
+    Del lado empresarial, el "Estudio Económico" de la Cámara de Comercio de Medellín para
+    Antioquia —que agrupa cerca de 159.000 empresas registradas, de las cuales 97,1 % son
+    microempresas— documenta que sectores como el comercio, el turismo y las exportaciones
+    fueron los de mejor desempeño reciente, mientras que la industria y la construcción se
+    rezagaron. La Cámara también advierte, en línea con reportes de prensa reciente, que la
+    mejora del desempleo convive con una tensión persistente: el empleo formal generado por
+    sectores tradicionales de la economía no siempre crece al mismo ritmo que las cifras
+    agregadas de desocupación sugieren, lo que hace necesario mirar también los datos de
+    informalidad laboral que publica el DANE para tener un panorama completo.
+  como_se_mide: >-
+    La fuente primaria de las cifras de empleo y desempleo en Colombia es la Gran Encuesta
+    Integrada de Hogares (GEIH) del DANE, una encuesta por muestreo aplicada a hogares que
+    sigue los estándares de la Organización Internacional del Trabajo (OIT) y que produce,
+    mes a mes, las tasas de ocupación, desempleo, subempleo e informalidad para 23 ciudades y
+    áreas metropolitanas, entre ellas Medellín-A.M. Estas tasas son estimaciones muestrales,
+    no un conteo total de la población económicamente activa, y por eso vienen acompañadas
+    de márgenes de error y de ajustes estacionales.
+
+    A partir de esa misma encuesta, y mediante un convenio entre la Alcaldía de Medellín y el
+    DANE, el Observatorio de Desarrollo Económico produce registros administrativos y
+    reportes locales que desagregan los indicadores laborales hasta el nivel de comuna, algo
+    que el boletín nacional del DANE no ofrece. Estos informes trimestrales de "Mercado
+    laboral Medellín-A.M." usan la misma metodología GEIH, pero con un enfoque geográfico más
+    fino.
+
+    Finalmente, organizaciones como Medellín Cómo Vamos y la Cámara de Comercio de Medellín
+    complementan esas cifras oficiales con análisis de percepción ciudadana (encuestas
+    propias sobre qué tan fácil es conseguir empleo, cómo se percibe la calidad del trabajo)
+    y con indicadores de valor agregado y dinámica empresarial construidos a partir de
+    registros de cámaras de comercio y cuentas nacionales. La diferencia es clave: la GEIH
+    mide desempleo abierto mediante una encuesta de hogares; las cuentas departamentales del
+    DANE miden el tamaño de la economía (PIB y valor agregado) a partir de registros de
+    producción y ventas; y las encuestas de percepción miden cómo experimentan los
+    ciudadanos ese mercado laboral, lo cual no siempre se mueve al mismo ritmo que la tasa de
+    desempleo oficial.
+  fuentes:
+    - nombre: "Empleo y desempleo (Gran Encuesta Integrada de Hogares - GEIH)"
+      organizacion: "DANE"
+      url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/mercado-laboral/empleo-y-desempleo"
+      que_ofrece: "Boletines técnicos mensuales y trimestrales con tasas de desempleo, ocupación, participación laboral e informalidad para las 23 ciudades y áreas metropolitanas del país, incluida Medellín A.M., con anexos en Excel y series desestacionalizadas."
+      periodicidad: "Publicación mensual (empleo/desempleo) y trimestral (informalidad)"
+    - nombre: "Cuentas Nacionales Departamentales — PIB por departamento"
+      organizacion: "DANE"
+      url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/cuentas-nacionales/cuentas-nacionales-departamentales"
+      que_ofrece: "Producto Interno Bruto departamental por rama de actividad económica (incluye Antioquia) y valor agregado municipal (incluye Medellín) a través del componente de Valor Agregado por Municipio (VAM), con geovisor y descargables en Excel."
+      periodicidad: "Actualización anual, con cifras preliminares y luego definitivas"
+    - nombre: "Estadísticas del Mercado Laboral de Medellín"
+      organizacion: "Alcaldía de Medellín – Observatorio de Desarrollo Económico / Departamento Administrativo de Planeación"
+      url: "https://www.medellin.gov.co/es/centro-documental/estadisticas-mercado-laboral-medellin/"
+      que_ofrece: "Informes trimestrales y anuales sobre ocupación, desempleo, subempleo e inactividad en Medellín-A.M., desagregados hasta el nivel de las 16 comunas, calculados a partir de la GEIH mediante convenio con el DANE, con microdatos descargables."
+      periodicidad: "Publicación trimestral y anual"
+    - nombre: "Estudio Económico de Medellín y Antioquia"
+      organizacion: "Cámara de Comercio de Medellín para Antioquia"
+      url: "https://www.camaramedellin.com.co/Portals/0/Documentos/Transparencia/obligacion-reportes-entidad/ESTUDIO_ECONOMICO_2024_CCMA.pdf"
+      que_ofrece: "Análisis anual del comportamiento económico de Medellín y Antioquia: valor agregado por sector, dinámica empresarial y de creación de empresas, comercio exterior, turismo y empleo generado por el sector privado, con series de varios años por actividad económica."
+      periodicidad: "Publicación anual"
+    - nombre: "Retos de Medellín 2026 — economía y empleo"
+      organizacion: "Medellín Cómo Vamos"
+      url: "https://www.medellincomovamos.org/download/retos-de-medellin-2026/"
+      que_ofrece: "Análisis ciudadano e independiente sobre la generación de empleo, la calidad del empleo (ingresos, informalidad) y la percepción ciudadana sobre las posibilidades de conseguir trabajo en Medellín, con series históricas y comparación con otras ciudades."
+      periodicidad: "Publicación anual"
+
+- categoria: "Educación"
+  pregunta_guia: "¿Cómo es la cobertura educativa, la calidad medida por las pruebas Saber y la deserción escolar en Medellín?"
+  que_se_sabe: >-
+    En 2024, la Secretaría de Educación de Medellín contaba con 228 instituciones educativas
+    oficiales y una capacidad de atención de 309.551 estudiantes, distribuida en 24 núcleos
+    educativos a lo largo de las 16 comunas y los 5 corregimientos del Distrito. Sin embargo,
+    la cobertura no es estable en el tiempo: según la presentación "Calidad de Vida y
+    Percepción Ciudadana de Medellín, 2025" de Medellín Cómo Vamos, la matrícula en
+    secundaria cayó 11,1 % entre 2018 y 2024, mientras que la población en edad de cursar ese
+    nivel disminuyó apenas 1 % en el mismo período, y desde 2021 la cobertura bruta de
+    secundaria se ubica por debajo de la de primaria. El registro base de quién está
+    matriculado y en qué institución —oficial o no oficial— se hace a través del Sistema
+    Integrado de Matrícula (SIMAT); la Alcaldía, mediante su portal de datos abiertos
+    MEData, ha publicado los anexos de este sistema en archivos CSV para el período
+    2013-2022.
+
+    En las pruebas Saber 11, la trayectoria de Medellín ha sido desigual. Según el informe
+    "Medellín está perdiendo el año en educación" de Medellín Cómo Vamos (mayo de 2023), la
+    ciudad obtuvo un puntaje promedio global de 251,2 en la aplicación más reciente para ese
+    momento, por debajo de Barranquilla, Cali, Bogotá y Bucaramanga —con una brecha de 30
+    puntos frente a esta última—, mientras que la propia Alcaldía reportó un promedio de 248
+    solo para las instituciones oficiales en 2022, que ubicaba a la ciudad en un tercer lugar
+    compartido con Cali. La tendencia mejoró después: de acuerdo con El Tiempo (2 de
+    diciembre de 2024), citando a la Alcaldía y su estrategia "SaberEs", el promedio general
+    de la ciudad pasó de 261 puntos en 2023 a 265 en 2024, con el 66 % de los colegios
+    oficiales (146 instituciones) mejorando su puntaje frente al año anterior. Ese 265 de
+    2024 superó el promedio nacional de ese mismo año (256,1 puntos sobre 500, según cifras
+    del Icfes citadas por El Tiempo el 19 de mayo de 2026), aunque entre las seis Secretarías
+    de Educación con mejores resultados del país en 2025 —encabezadas por Envigado, Chía y
+    Floridablanca— no figuró Medellín. La comparación entre ciudades también revela una
+    brecha de calidad: para 2024, solo el 66 % de los estudiantes de Medellín alcanzó los
+    niveles de desempeño 3 y 4 del Icfes en lectura crítica y matemáticas, la proporción más
+    baja entre Barranquilla (67 %), Cali (70 %), Bogotá (76 %) y Bucaramanga (78 %), según el
+    mismo informe de Medellín Cómo Vamos.
+
+    La deserción escolar es otro punto crítico. El informe de mayo de 2023 de Medellín Cómo
+    Vamos documentó que, en 2022, la tasa de deserción de Medellín fue la más alta en 11
+    años, con 5,9 % en secundaria y 4,4 % en primero; y que en 2021 la ciudad tuvo la tasa de
+    repitencia más alta entre seis ciudades principales de Colombia, con 9,7 % en secundaria
+    frente al 6,8 % de Cali, la segunda más alta. El mismo informe, citando datos del SIMAT,
+    señaló que solo 19 de cada 100 niños que entran a Transición llegan al grado once, y
+    apenas 9 de cada 100 logran un tránsito inmediato a la educación superior. Frente a ese
+    panorama, la Alcaldía reporta avances recientes en retención: la estrategia "En el
+    Colegio Contamos con Vos" recuperó 6.352 estudiantes en 2024 y 4.916 en 2025 —más de
+    11.000 en total, un 107,3 % de la meta cuatrienal—, con una reducción del 27,5 % en los
+    retiros escolares frente a 2024, según la Alcaldía de Medellín (enero de 2026).
+
+    Más allá del colegio, la transición a la educación superior también muestra tensiones:
+    según Medellín Cómo Vamos, solo la mitad de quienes terminan el bachillerato pasan de
+    inmediato a la educación superior, y desde 2021 esa tasa de tránsito en Medellín es
+    inferior a la de otras ciudades principales comparables. En la oferta de educación
+    superior, la Educación para el Trabajo y el Desarrollo Humano (ETDH) tuvo 78.456
+    matriculados en 2023, de los cuales solo el 38 % (29.814) contaba con certificación; el
+    nivel Técnico y Tecnológico perdió cerca de 15.000 estudiantes entre 2019 y 2024, y su
+    peso en la matrícula de educación superior cayó de 35 % (2014) a 25 % (2024); mientras
+    que la matrícula universitaria, que concentra el 70 % de la educación superior en 2024,
+    prácticamente no creció en los últimos cinco años (cerca de 2.000 estudiantes
+    adicionales sobre un total de aproximadamente 240.000).
+  como_se_mide: >-
+    El Sistema Integrado de Matrícula (SIMAT), operado desde 2008 por el Ministerio de
+    Educación Nacional en conjunto con cada Secretaría de Educación certificada —en este
+    caso, la de Medellín—, es un registro administrativo continuo: cada institución oficial
+    reporta la inscripción de estudiantes nuevos, las actualizaciones de datos, los traslados
+    y los retiros a medida que ocurren. Esto permite calcular indicadores de cobertura (bruta
+    y neta) y de trayectoria escolar, como la proporción de niños que avanzan de Transición a
+    grado once, pero su calidad depende de que cada institución y núcleo educativo mantenga
+    la información al día; el propio Distrito cuenta con un equipo de tutores dedicados a
+    verificar que los registros del SIMAT coincidan con la realidad de cada colegio. La
+    Alcaldía publica anexos de este sistema como datos abiertos a través de MEData, aunque
+    los archivos disponibles públicamente llegan hasta 2022.
+
+    Las Pruebas Saber 11, en cambio, son una evaluación estandarizada que aplica el Icfes dos
+    veces al año (calendarios A y B) a los estudiantes de grado once en todo el país, y que
+    mide aprendizajes —no matrícula— en cinco competencias: lectura crítica, matemáticas,
+    ciencias naturales, ciencias sociales y ciudadanas, e inglés. Sus resultados se publican
+    por estudiante, por establecimiento y de forma agregada por entidad territorial (incluida
+    la Secretaría de Educación de Medellín) en el portal del Icfes, con series históricas de
+    resultados agregados disponibles desde 2011. A diferencia del SIMAT, que registra a todos
+    los estudiantes matriculados, el Saber 11 solo mide a quienes llegan a grado once y
+    presentan la prueba; por eso analistas como la Fundación Empresarios por la Educación
+    advierten que un alza en el puntaje promedio nacional o municipal puede reflejar, en
+    parte, que los estudiantes de los niveles socioeconómicos más bajos —que suelen obtener
+    puntajes menores— dejan de presentarse en mayor proporción, y no necesariamente una
+    mejora generalizada en los aprendizajes.
+  fuentes:
+    - nombre: "Otros resultados examen Saber 11°"
+      organizacion: "ICFES (Instituto Colombiano para la Evaluación de la Educación)"
+      url: "https://www.icfes.gov.co/evaluaciones-icfes/saber-11/otros-resultados-examen-saber-11/"
+      que_ofrece: "Página oficial del ICFES que sirve como puerta de entrada a los resultados agregados de las Pruebas Saber 11: enlaces a la Clasificación de Planteles, los Reportes de Resultados Agregados para Establecimientos Educativos, los Reportes de Resultados Agregados por Entidad Territorial (donde se pueden consultar los resultados de la Secretaría de Educación de Medellín) y las 'sábanas' de resultados agregados desde 2011 hasta 2025."
+      periodicidad: "Aplicación semestral de la prueba (calendarios A y B), con publicación de resultados agregados después de cada aplicación"
+    - nombre: "Anexos Sistema de Matrículas — SIMAT"
+      organizacion: "Alcaldía de Medellín – MEData / Secretaría de Educación"
+      url: "https://medata.gov.co/node/16743"
+      que_ofrece: "Conjunto de datos abiertos de la Alcaldía de Medellín con los anexos del Sistema Integrado de Matrícula (SIMAT): archivos anuales en CSV con el registro de matrícula de instituciones educativas oficiales y no oficiales del Distrito entre 2013 y 2022, más un diccionario de datos en formato JSON."
+      periodicidad: "Metadato de periodicidad de actualización mensual (R/P1M), aunque los archivos disponibles corresponden a cortes anuales"
+    - nombre: "SIMAT — Sistema Integrado de Matrícula"
+      organizacion: "Ministerio de Educación Nacional (MEN)"
+      url: "https://www.mineducacion.gov.co/1621/article-168883.html"
+      que_ofrece: "Página oficial del Ministerio de Educación que describe el Sistema Integrado de Matrícula (SIMAT), la herramienta con la que las Secretarías de Educación certificadas —incluida la de Medellín— organizan y controlan el proceso de matrícula de las instituciones oficiales."
+      periodicidad: "Registro administrativo continuo por parte de las instituciones y Secretarías de Educación"
+    - nombre: "Calidad de Vida y Percepción Ciudadana de Medellín, 2025 — capítulo de Educación"
+      organizacion: "Medellín Cómo Vamos"
+      url: "https://www.medellincomovamos.org/wp-content/uploads/2025/12/20251209_ICVEPC-LARGA.pdf"
+      que_ofrece: "Presentación de 156 páginas de la veeduría ciudadana Medellín Cómo Vamos con un capítulo dedicado a educación que documenta el rezago escolar, las tasas de repitencia, extraedad y deserción por nivel educativo, la caída de la matrícula de secundaria, la tasa de tránsito inmediato a educación superior y la comparación entre ciudades de los niveles de desempeño del Icfes."
+      periodicidad: "Publicación anual, dentro de la serie de informes de calidad de vida que Medellín Cómo Vamos lleva realizando desde hace 19 años"
+
+- categoria: "Medio Ambiente y Sostenibilidad"
+  pregunta_guia: "¿Cómo son la calidad del aire, la cobertura arbórea y la gestión ambiental metropolitana en Medellín?"
+  que_se_sabe: >-
+    El reporte diario de calidad del aire de SIATA, con corte a las 5:00 a.m., muestra
+    variaciones diarias en la exposición de la ciudad: por ejemplo, el 22 de julio de 2026
+    mostró que doce de las diecinueve estaciones poblacionales de la Red de
+    Monitoreo de Calidad del Aire del Valle de Aburrá (REDMCA) registraron en las últimas 24
+    horas concentraciones promedio de PM2.5 en categoría verde (buena, entre 3,0 y 12,0
+    µg/m³), mientras que las siete restantes estuvieron en categoría amarilla (moderada,
+    entre 13,0 y 20,0 µg/m³); ninguna estación superó la norma diaria nacional de 37 µg/m³
+    (Resolución 2254 de 2017). Con una mirada de más largo plazo, el Informe Estado de los
+    Recursos Naturales y del Ambiente del Distrito de Medellín (vigencia 2024) de la
+    Contraloría Distrital de Medellín documenta que la estación con peores registros de la
+    ciudad en 2024 fue CEN-TRAF, en el parqueadero del Museo Casa Botero, en La Candelaria,
+    con un promedio anual de 28,4 µg/m³ y un máximo diario de 59,5 µg/m³ —superando tanto la
+    norma anual (25 µg/m³) como la diaria—, seguida de las estaciones de Altavista (23,2
+    µg/m³) y Belén Las Mercedes (21,3 µg/m³), que no superaron la norma anual. En el 93 % de
+    las catorce estaciones del Distrito (13 de 14) se registró al menos una excedencia de la
+    norma diaria durante 2024; la única sin excedencias fue la de la Universidad CES, en El
+    Poblado. El mismo informe señala que, en la estación CEN-TRAF, el promedio anual venía
+    bajando de 39,4 µg/m³ en 2015 a 23,8 µg/m³ en 2023, pero repuntó a 28,4 µg/m³ en 2024,
+    revirtiendo parcialmente esa mejora; en conjunto, el 72,7 % de las estaciones de Medellín
+    con series comparables mostraron un aumento del promedio anual frente a 2023.
+
+    En materia de episodios críticos, 2024 tuvo dos periodos de gestión de contaminación
+    atmosférica declarados por el Área Metropolitana del Valle de Aburrá (AMVA) bajo el Plan
+    Operacional para Enfrentar Episodios Críticos de Contaminación Atmosférica (POECA). El
+    primero, declarado mediante la Resolución Metropolitana 000209 del 13 de febrero de 2024,
+    cubrió el lapso entre el 12 de febrero y el 27 de marzo, y escaló al Nivel II de
+    Prevención (Resolución Metropolitana 039 del 1 de marzo de 2024, vigente desde el 4 de
+    marzo) después de que todas las estaciones poblacionales —incluidas las de fondo en Santa
+    Elena y San Cristóbal— registraran concentraciones de PM2.5 por encima de 30 µg/m³; ese
+    nivel activó pico y placa ambiental para dos dígitos entre las 5:00 a.m. y las 8:00 p.m.,
+    restricciones a fuentes móviles e industriales, y 12 operativos de control sobre 32
+    empresas con fuentes fijas de alta emisión. El informe de la Contraloría atribuye ese
+    episodio, en parte, a incendios de cobertura vegetal asociados al fenómeno de El Niño. El
+    segundo periodo de 2024 fue declarado mediante la Resolución Metropolitana 2125 del 10 de
+    octubre de 2024, para el lapso entre el 15 de octubre y el 2 de noviembre. En contraste,
+    un boletín de la Alcaldía de Medellín del 20 de febrero de 2026 destaca que durante todo
+    2025 no fue necesario declarar ningún nivel de prevención, pese a que la región atravesó
+    los periodos de gestión habituales de febrero-abril y octubre-noviembre.
+
+    En cobertura verde, la Secretaría de Medio Ambiente de Medellín reportó, en un boletín
+    del 14 de octubre de 2025 —bajo la administración municipal 2024-2027—, la siembra de
+    106.700 árboles desde el inicio de esa administración, la conservación de más de 2
+    millones de metros cuadrados de áreas verdes, la creación de 211.741 metros cuadrados de
+    espacio verde nuevo (equivalentes a 26 canchas de fútbol) y la protección de 294 árboles
+    patrimoniales, en el marco de la estrategia de corredores ecológicos de la ciudad. Sobre
+    áreas protegidas, dos boletines anteriores de la Alcaldía documentan la evolución dentro
+    de la administración 2020-2023: uno del 30 de agosto de 2023, sobre la adquisición de
+    tres nuevas reservas naturales, reportó que el Distrito pasó de 13 a 16 reservas
+    naturales y de 2.781 a 2.847 hectáreas de áreas protegidas; otro posterior, del 5 de
+    octubre de 2023 y correspondiente al balance general de esa administración, mantuvo el
+    conteo de 16 reservas naturales y señaló que la conservación había avanzado a 2.862
+    hectáreas de ecosistemas estratégicos, protegidos por una red de 37 guardacuencas,
+    además de gestionar 17.677 hectáreas adicionales en los cerros tutelares (El Volador, La
+    Asomadera, Nutibara, El Picacho, Pan de Azúcar, Tres Cruces y Santo Domingo) y en las
+    reservas forestales protectoras de Río Nare y Regional Alto de San Miguel. Al tratarse de
+    cifras acumuladas reportadas por administraciones municipales distintas y sucesivas, no
+    son directamente sumables entre sí.
+  como_se_mide: >-
+    Conviven aquí dos lógicas de medición muy distintas. La red SIATA opera de forma
+    prácticamente continua: sus estaciones automáticas —acreditadas por el IDEAM (Resoluciones
+    0159 de 2019, 373 de 2022 y 1341 de 2023) y operadas por la Universidad EAFIT mediante
+    contrato con el AMVA— reportan concentraciones horarias
+    de PM2.5, PM10, ozono, óxidos de nitrógeno y monóxido de carbono, que se resumen en un
+    informe en PDF publicado todos los días con corte a las 5:00 a.m. Esa cadencia diaria es
+    la que permite activar en tiempo casi real el POECA y declarar niveles de prevención,
+    alerta o emergencia cuando la calidad del aire se deteriora, como ocurrió en marzo de
+    2024.
+
+    El Informe Estado de los Recursos Naturales y del Ambiente del Distrito de Medellín, en
+    cambio, es un ejercicio anual de auditoría ambiental de la Contraloría Distrital de
+    Medellín que solo se publica varios meses después de cerrado el año de referencia —el
+    informe de la vigencia 2024 se publicó en julio de 2025—, porque exige que cada estación
+    cuente con al menos el 75 % de datos válidos del año (274 días) antes de calcular su
+    promedio anual, y compara ese promedio contra el histórico de la estación para
+    identificar anomalías. Por eso, mientras SIATA permite reaccionar día a día ante un
+    episodio puntual de contaminación, el informe de la Contraloría —construido a partir de
+    la misma red de monitoreo, pero validado y consolidado con mucho mayor rezago— es el que
+    permite establecer si, en el balance del año completo, la calidad del aire de la ciudad
+    mejoró o empeoró frente a años anteriores, y hacerle seguimiento de mediano plazo a
+    instrumentos de planeación de largo aliento como el PIGECA, vigente hasta 2030 y con 69
+    indicadores de gestión.
+  fuentes:
+    - nombre: "Red de Monitoreo de Calidad del Aire del Valle de Aburrá (SIATA)"
+      organizacion: "Área Metropolitana del Valle de Aburrá (AMVA) – Proyecto SIATA"
+      url: "https://siata.gov.co/sitio_web/index.php/calidad_aire"
+      que_ofrece: "Página oficial del proyecto SIATA (operado por el AMVA) que describe la red de monitoreo de calidad del aire: estaciones automáticas que reportan mediciones horarias de ozono, dióxido de nitrógeno, monóxido de carbono, PM10 y PM2.5, y estaciones manuales con cambio de filtro entre 1 y 3 días según el tipo de equipo, validadas bajo la norma NTC-ISO/IEC 17025."
+      periodicidad: "Lecturas automáticas horarias (estaciones automáticas) y muestreo manual cada 3 días"
+    - nombre: "Informes diarios de calidad del aire — Red SIATA"
+      organizacion: "Área Metropolitana del Valle de Aburrá (AMVA) – Proyecto SIATA (ejecutado por la Universidad EAFIT)"
+      url: "https://siata.gov.co/CalidadAire/InformesDiarios/"
+      que_ofrece: "Directorio con los reportes diarios en PDF del estado de la calidad del aire en el Valle de Aburrá, con corte a las 5:00 a.m. de cada día, incluida la concentración promedio de PM2.5 por estación, su categoría del Índice de Calidad del Aire (ICA), reporte satelital de puntos calientes/incendios y resultados de la red de Ciudadanos Científicos."
+      periodicidad: "Publicación diaria, con corte a las 5:00 a.m."
+    - nombre: "PIGECA — Plan Integral de Gestión de la Calidad del Aire del Valle de Aburrá"
+      organizacion: "Área Metropolitana del Valle de Aburrá (AMVA)"
+      url: "https://alphasig.metropol.gov.co/normograma/compilacion/docs/a_amva_0016_2017.htm"
+      que_ofrece: "Acuerdo Metropolitano 16 de 2017, publicado por el AMVA en su Gaceta Oficial, mediante el cual se adopta el PIGECA hasta 2030: describe sus ejes temáticos y transversales, las metas de reducción de PM2.5, PM10 y ozono con hitos a 2019, 2023, 2027 y 2030, y su articulación con el POECA (Plan Operacional para Enfrentar Episodios Críticos de Contaminación Atmosférica)."
+      periodicidad: "Documento de planeación de largo plazo, con seguimiento mediante indicadores"
+    - nombre: "Informe Estado de los Recursos Naturales y del Ambiente — Distrito de Medellín, Vigencia 2024"
+      organizacion: "Contraloría Distrital de Medellín"
+      url: "https://www.cdm.gov.co/cgm/Paginaweb/IP/Informe%20Ambiental%202024/Informe%20Estado%20de%20los%20Recursos%20Naturales%20y%20del%20Ambiente%20Distrito%20de%20Medell%C3%ADn.pdf"
+      que_ofrece: "Informe de 381 páginas de la Contraloría Distrital de Medellín con el diagnóstico anual del estado de los recursos naturales del Distrito: calidad del aire por estación, episodios de contaminación declarados bajo el POECA, y capítulos adicionales sobre agua, flora, fauna, residuos y cambio climático."
+      periodicidad: "Publicación anual"
+    - nombre: "Corredores verdes y siembra de árboles en Medellín (2025)"
+      organizacion: "Alcaldía de Medellín – Secretaría de Medio Ambiente"
+      url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-fortalece-los-corredores-verdes-y-ya-sembro-106-700-arboles-para-que-se-respire-mejor/"
+      que_ofrece: "Boletín de prensa de la Alcaldía de Medellín que reporta, como cifras de la administración municipal 2024-2027, la siembra de 106.700 árboles, la conservación de áreas verdes, la creación de espacio verde nuevo y la protección de árboles patrimoniales."
+      periodicidad: "Boletines de prensa publicados de forma irregular según hitos de gestión"
+    - nombre: "Consolidación como Ecociudad: áreas protegidas y ecosistemas estratégicos (2023)"
+      organizacion: "Alcaldía de Medellín – Secretaría de Medio Ambiente"
+      url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/en-su-consolidacion-como-ecociudad-el-distrito-protege-y-conserva-2-862-hectareas-de-ecosistemas-estrategicos/"
+      que_ofrece: "Boletín de prensa que reporta, como balance de la administración municipal 2020-2023, el paso de 13 a 16 reservas naturales y la conservación de 2.862 hectáreas de ecosistemas estratégicos, protegidos por una red de 37 guardacuencas."
+      periodicidad: "Boletines de prensa publicados de forma irregular según hitos de gestión"
+    - nombre: "Con tres nuevas reservas naturales, el Distrito reitera su compromiso con la mitigación del cambio climático (2023)"
+      organizacion: "Alcaldía de Medellín – Secretaría de Medio Ambiente"
+      url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/con-tres-nuevas-reservas-naturales-el-distrito-reitera-su-compromiso-con-la-mitigacion-de-los-efectos-del-cambio-climatico/"
+      que_ofrece: "Boletín de prensa, publicado el 30 de agosto de 2023, que anuncia la adquisición de tres nuevas reservas naturales y reporta que, con ellas, el Distrito pasó de 13 a 16 reservas naturales y de 2.781 a 2.847 hectáreas de áreas protegidas."
+      periodicidad: "Boletines de prensa publicados de forma irregular según hitos de gestión"
+
+- categoria: "Movilidad y Transporte"
+  pregunta_guia: "¿Cómo se mueve la ciudad: cómo funciona el sistema integrado de transporte, la accidentalidad vial y la malla vial?"
+  que_se_sabe: >-
+    La fuente más completa sobre cómo se mueven los habitantes del Valle de Aburrá es la
+    Encuesta Origen-Destino que aplica el Área Metropolitana del Valle de Aburrá (AMVA) cada
+    varios años. Según los resultados de la ronda 2025 —recogidos en más de 15.000 encuestas
+    en 66 zonas de los diez municipios, con un nivel de confianza del 95 % y comparados
+    contra la ronda de 2017 para evitar la distorsión de la pandemia—, el reparto modal de
+    los viajes diarios quedó así: caminar es el modo más usado (32,7 %), seguido del Metro y
+    el sistema masivo (16,4 %), el transporte público colectivo (14,9 %), la moto (14,6 %) y
+    el vehículo particular (11,7 %). Frente a 2017, el transporte público cayó 14 % y el
+    transporte privado creció 22,3 %, con la tenencia de motos disparándose 48 % (120 motos
+    por cada 1.000 habitantes). La proporción de personas que se desplazan a diario también
+    bajó, de 74 % en 2017 a 68 % en 2025, y el tiempo promedio de un viaje pasó de 25 minutos
+    en 2005 a 39 minutos en 2025 (56,5 minutos si el viaje es en transporte público), de
+    acuerdo con la nota de El Colombiano del 2 de mayo de 2026 sobre los resultados de la
+    encuesta.
+
+    Sobre el sistema integrado de transporte, el Metro de Medellín reportó en su Memoria de
+    Sostenibilidad 2025 un total de 310,2 millones de viajes en el año, en su red de 2 líneas
+    férreas, 6 líneas de Metrocable, 1 línea de tranvía y 3 líneas de buses (BRT). Esa cifra
+    es apenas 0,6 % superior a los 308,8 millones de viajes de 2024 y todavía queda por
+    debajo de los 312,5 millones movilizados en 2023, según reconstruyó El Colombiano en una
+    nota del 13 de mayo de 2026, que atribuye el estancamiento al cambio de hábitos de
+    movilidad hacia el vehículo privado documentado en la misma Encuesta Origen-Destino. La
+    serie histórica del sistema muestra el golpe de la pandemia con claridad: de 318,5
+    millones de pasajeros en 2019, el Metro cayó a 219,8 millones en 2021 y solo hasta 2022
+    comenzó su recuperación, con 300,6 millones de viajes (un incremento del 36,75 % frente a
+    2021), según la propia entidad en una nota de balance de ese año.
+
+    En accidentalidad vial, el Observatorio de Movilidad de la Secretaría de Movilidad de
+    Medellín —citado por El Colombiano en una nota del 9 de enero de 2026— registró 276
+    muertes en siniestros de tránsito en 2025, una reducción del 11,8 % frente a 2024. De
+    esas 276 víctimas, 162 eran motociclistas y 100 peatones, es decir, cerca del 95 % del
+    total de fallecidos. Un comunicado previo de la Alcaldía de Medellín, del 6 de octubre de
+    2025, ya mostraba la misma tendencia a mitad de año: 210 muertes entre enero y esa fecha,
+    frente a 239 en el mismo período de 2024 (-12,1 %), con la mayor caída relativa entre los
+    ciclistas (-58,3 %) y reducciones también entre motociclistas y peatones, atribuidas en
+    parte a la estrategia "Te Queremos Vivo" de pedagogía vial.
+
+    Estos tres hallazgos están conectados: ya en 2022, en plena recuperación pospandemia,
+    Medellín Cómo Vamos advirtió en su análisis "Sostenibilidad futura del Sistema de
+    Transporte Público del Valle de Aburrá" que el cambio de hábitos de movilidad hacia modos
+    privados y la dependencia del recaudo de la tarjeta Cívica eran riesgos concretos para la
+    sostenibilidad financiera del Sistema Integrado de Transporte (SITVA) del Valle de
+    Aburrá; tres años después, ese mismo fenómeno de traslado de viajes del transporte
+    público al privado quedó confirmado por la Encuesta Origen-Destino 2025.
+  como_se_mide: >-
+    Conviene distinguir entre dos tipos de medición con lógicas muy distintas. La Encuesta
+    Origen-Destino del AMVA es un estudio de jerarquía superior que combina encuestas de
+    hogares con datos de geolocalización de celulares ("big data"); no se aplica todos los
+    años sino de forma plurianual —las rondas comparables son las de 2005, 2017 y 2025— y por
+    eso sirve para ver tendencias de fondo del reparto modal, la motorización de los hogares
+    y los tiempos de viaje, pero no para el seguimiento mes a mes de la ciudad.
+
+    Los registros operativos del Metro de Medellín y del Observatorio de Movilidad, en
+    cambio, se producen de forma continua: el Metro cuenta pasajeros validados en sus
+    torniquetes y valida esa cifra en su informe de gestión/sostenibilidad anual, mientras
+    que el Observatorio de Movilidad de la Secretaría de Movilidad recopila a diario los
+    siniestros viales, clasificados por gravedad, tipo de actor vial, ubicación y hora, y
+    aclara en su propia página que "las cifras publicadas están en constante validación y
+    actualización técnica" —las de mortalidad, en particular, quedan sujetas a la validación
+    de Medicina Legal—. Esto explica por qué un balance de mitad de año y el balance de
+    cierre pueden diferir levemente en sus totales: el segundo ya incorpora casos validados
+    que no estaban cerrados en el primer corte.
+  fuentes:
+    - nombre: "Observatorio de Movilidad de Medellín"
+      organizacion: "Alcaldía de Medellín – Secretaría de Movilidad"
+      url: "https://www.medellin.gov.co/es/secretaria-de-movilidad/observatorio-de-movilidad/"
+      que_ofrece: "Sistema oficial de seguimiento a la movilidad y la seguridad vial de la ciudad: registros históricos de siniestros viales y víctimas clasificados por gravedad, tipo de actor vial, ubicación, hora y clase de vía; datos de velocidad e intensidad vehicular; pasajeros movilizados en transporte público; y caracterización del uso de la bicicleta."
+      periodicidad: "Actualización y validación técnica continua; cifras de mortalidad sujetas a validación de Medicina Legal"
+    - nombre: "Observatorio de Movilidad – visor interactivo de la Encuesta Origen-Destino 2025"
+      organizacion: "Área Metropolitana del Valle de Aburrá (AMVA)"
+      url: "https://eod2025.metropol.gov.co/"
+      que_ofrece: "Visor web interactivo con los resultados de la ronda 2025 de la Encuesta Origen-Destino del Valle de Aburrá: reparto modal de los viajes, tiempo y distancia promedio, mapas de flujo de viajes por macrozona y desagregación por hora del día, género, motivo del viaje, ocupación, estrato, edad y escolaridad."
+      periodicidad: "Plurianual (la encuesta se repite cada varios años; este visor corresponde a la ronda más reciente, 2025)"
+    - nombre: "Memoria de Sostenibilidad 2025"
+      organizacion: "Metro de Medellín"
+      url: "https://www.metrodemedellin.gov.co/memoria-de-sostenibilidad-2025"
+      que_ofrece: "Informe anual de gestión y sostenibilidad del Metro de Medellín, con cifras de pasajeros movilizados en las 2 líneas férreas, 6 líneas de Metrocable, 1 línea de tranvía y 3 líneas de buses (BRT), beneficios sociales, ambientales y económicos certificados, y proyectos de expansión del sistema."
+      periodicidad: "Publicación anual"
+    - nombre: "Pasajeros movilizados mensual Metro de Medellín"
+      organizacion: "Alcaldía de Medellín (MEData, portal de datos abiertos)"
+      url: "https://medata.gov.co/dataset/pasajeros-movilizados-mensual-metro-de-medell%C3%ADn"
+      que_ofrece: "Conjunto de datos abiertos con el número mensual de pasajeros movilizados por el sistema Metro de Medellín, insumo base para reconstruir series históricas de demanda del sistema integrado de transporte."
+      periodicidad: "Actualización periódica (mensual)"
+    - nombre: "Sostenibilidad futura del Sistema de Transporte Público del Valle de Aburrá"
+      organizacion: "Medellín Cómo Vamos"
+      url: "https://www.medellincomovamos.org/download/sostenibilidad-futura-del-sistema-de-transporte-publico-del-valle-de-aburra/"
+      que_ofrece: "Análisis ciudadano independiente sobre los riesgos financieros y operativos para la sostenibilidad futura del Sistema Integrado de Transporte del Valle de Aburrá (SITVA) tras la pandemia, incluyendo el cambio de hábitos de movilidad hacia modos privados y la dependencia del recaudo de la tarjeta Cívica."
+      periodicidad: "Publicación de análisis periódicos sobre el sector de movilidad y espacio público"
+
+- categoria: "Salud"
+  pregunta_guia: "¿Cómo es la cobertura en salud, cuáles son las enfermedades de reporte obligatorio y cómo se comporta la mortalidad en Medellín?"
+  que_se_sabe: >-
+    En materia de aseguramiento, Medellín tenía en 2023 una cobertura del 111 % de la
+    población proyectada por el DANE afiliada al Sistema General de Seguridad Social en
+    Salud (SGSSS), con 2.908.693 personas registradas, según el Análisis de Situación de
+    Salud (ASIS) 2024 de la Secretaría de Salud de Medellín. La cobertura supera el 100 %
+    porque la proyección poblacional del DANE para ese año resultó inferior al número real de
+    personas afiliadas en la ciudad. Del total, el 81 % (2.107.058 personas) estaba afiliado
+    al régimen contributivo y el resto se distribuía entre el régimen subsidiado y el régimen
+    de excepción, con un aumento cercano a 200.000 afiliados al régimen contributivo entre
+    2021 y 2023. SURA fue la EPS con más afiliados en 2024, seguida de Savia Salud, Salud
+    Total y Nueva EPS.
+
+    Sobre mortalidad, el mismo ASIS 2024 documenta un cambio de tendencia relevante: por
+    primera vez en los nueve años analizados (2014-2023), las enfermedades del sistema
+    circulatorio dejaron de ser la primera causa de muerte en el Distrito, cediendo el primer
+    lugar a "las demás causas" (una categoría residual que venía en aumento desde 2020), la
+    cual alcanzó en 2023 una tasa de 129,5 muertes por cada 100.000 habitantes. Las
+    neoplasias se mantuvieron como tercera causa, con una tasa de 107,3 por 100.000
+    habitantes. El patrón difiere por sexo: en los hombres, las enfermedades del sistema
+    circulatorio siguieron siendo la primera causa de muerte en 2023 (155,4 por cada 100.000
+    hombres, aunque en descenso frente a 194,9 en 2022), mientras que en las mujeres "las
+    demás causas" ya ocupaba el primer lugar y las neoplasias el tercero (95,8 por cada
+    100.000 mujeres).
+
+    Entre los eventos de reporte obligatorio vigilados por SIVIGILA, el Boletín de Período
+    Epidemiológico de la Secretaría de Salud de Medellín (corte al período VIII de 2025,
+    semanas 1 a 32) registró 1.050 casos de dengue en el Distrito —65,3 % sin signos de
+    alarma, 33,5 % con signos de alarma, 0,9 % dengue grave— y 3 muertes asociadas, con una
+    reducción del 59,2 % frente al mismo período de 2024. El mismo boletín reportó, para
+    violencia de género e intrafamiliar y ataques con agentes químicos, una tasa de 456 casos
+    sospechosos por cada 100.000 mujeres frente a 108 por cada 100.000 hombres, con las
+    mujeres como la población más afectada en todos los grupos de edad.
+
+    Un indicador de seguimiento ciudadano que vale la pena resaltar: según el Informe de
+    Calidad de Vida 2025 de Medellín Cómo Vamos, citado por la Alcaldía de Medellín, entre
+    2024 y 2025 se registraron cero muertes por desnutrición en la ciudad, frente a cinco
+    muertes en el período 2022-2023, y la desnutrición aguda infantil bajó de 1,1 % en 2023 a
+    0,4 % en 2025.
+  como_se_mide: >-
+    En Colombia conviven dos lógicas de medición distintas para los eventos de salud
+    pública. El Sistema de Vigilancia en Salud Pública (SIVIGILA), operado por el Instituto
+    Nacional de Salud (INS) en conjunto con las entidades territoriales —en Medellín, la
+    Subsecretaría de Salud Pública—, recoge la notificación rutinaria y semanal de eventos de
+    interés en salud pública (enfermedades transmisibles como dengue y tos ferina, mortalidad
+    materna e infantil, violencia de género, intentos de suicidio, entre otros). Esta
+    notificación es rápida pero preliminar: los casos se clasifican inicialmente como
+    "probables" o "confirmados por laboratorio o nexo epidemiológico", y las cifras pueden
+    ajustarse en boletines posteriores a medida que avanzan las investigaciones de campo. La
+    Secretaría de Salud de Medellín publica sus propios boletines por período epidemiológico
+    (aproximadamente cada 4 semanas), y el INS consolida el Boletín Epidemiológico Semanal
+    (BES) a nivel nacional.
+
+    Las estadísticas vitales del DANE (nacimientos y defunciones), en cambio, se construyen a
+    partir del registro permanente de los certificados de nacido vivo y de defunción
+    expedidos por personal de salud autorizado y por las autoridades del Registro Civil. Su
+    publicación tiene un rezago mucho mayor que el de SIVIGILA: las cifras se difunden
+    primero como provisionales con corte trimestral y luego como definitivas, doce meses
+    después del cierre del año de referencia (por ejemplo, las cifras definitivas de 2024 se
+    publicaron en febrero de 2026). A cambio de ese rezago, ofrecen un conteo más completo y
+    depurado de la mortalidad general y por causas específicas, que es la base que usa la
+    Secretaría de Salud de Medellín para calcular las tasas de mortalidad ajustada que
+    alimentan el Análisis de Situación de Salud (ASIS) de la ciudad. En síntesis: SIVIGILA
+    permite una alerta temprana semana a semana sobre eventos puntuales, mientras que las
+    estadísticas vitales del DANE ofrecen, con más demora, el panorama definitivo y
+    comparable año a año de nacimientos y muertes.
+  fuentes:
+    - nombre: "Observatorio de Salud de Medellín"
+      organizacion: "Alcaldía de Medellín – Secretaría de Salud"
+      url: "https://www.medellin.gov.co/es/secretaria-de-salud/que-hacemos/observatorio-de-salud/observatorio-de-salud-de-medellin/"
+      que_ofrece: "Portal de difusión de indicadores, análisis y monitoreo en salud del Distrito: documentos de Análisis de Situación de Salud (ASIS) para las 16 comunas y 5 corregimientos, libros anuales de 'Indicadores Básicos en Salud', la Revista de Salud Pública de Medellín y boletines especializados."
+      periodicidad: "Publicación periódica (anual para los libros de indicadores; variable para boletines especializados)"
+    - nombre: "Análisis de Situación de Salud (ASIS) — Medellín 2024"
+      organizacion: "Alcaldía de Medellín – Secretaría de Salud"
+      url: "https://dssa.gov.co/asis/documentos2024/asis2024/VALLE_DE_ABURRA/Medell%C3%ADn%202024.pdf"
+      que_ofrece: "Documento oficial de 119 páginas con el diagnóstico de salud del Distrito: caracterización del aseguramiento en salud, tasas de mortalidad general ajustada por grandes causas entre 2014 y 2023 desagregadas por sexo, años de vida potencialmente perdidos (AVPP), mortalidad materno-infantil y en la niñez, y priorización participativa de problemas de salud por comuna y corregimiento."
+      periodicidad: "Publicación periódica (ediciones previas en 2020 y 2022)"
+    - nombre: "Boletín de Período Epidemiológico de Medellín (SIVIGILA)"
+      organizacion: "Alcaldía de Medellín – Secretaría de Salud, Subsecretaría de Salud Pública"
+      url: "https://www.medellin.gov.co/es/wp-content/uploads/2025/12/Informe-de-Periodo-08-2025-sem32.pdf"
+      que_ofrece: "Boletín periódico con los eventos de interés en salud pública notificados a través de SIVIGILA en el Distrito: tos ferina, dengue, mortalidad materna, morbilidad materna extrema, VIH, mortalidad en menores de 5 años y violencia de género e intrafamiliar, con gráficos de control y mapas de incidencia por comuna."
+      periodicidad: "Publicación por período epidemiológico (aproximadamente cada 4 semanas)"
+    - nombre: "SIVIGILA — Sistema de Vigilancia en Salud Pública (vigilancia rutinaria)"
+      organizacion: "Instituto Nacional de Salud (INS)"
+      url: "https://www.ins.gov.co/Direcciones/Vigilancia/sivigila/Paginas/vigilancia-rutinaria.aspx"
+      que_ofrece: "Página oficial del sistema nacional de vigilancia epidemiológica SIVIGILA: explica la notificación rutinaria de eventos de interés en salud pública por parte de las entidades territoriales (incluida Medellín) y remite a los Boletines Epidemiológicos Semanales (BES) del INS."
+      periodicidad: "Notificación semanal; Boletín Epidemiológico Semanal (BES) de publicación semanal"
+    - nombre: "Estadísticas Vitales — Nacimientos y Defunciones"
+      organizacion: "DANE"
+      url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/nacimientos-y-defunciones"
+      que_ofrece: "Registro estadístico nacional de nacimientos y defunciones (fetales y no fetales), construido a partir de los certificados del Registro Civil, con visor interactivo Power BI y microdatos anonimizados sobre causas de muerte y mortalidad materna/perinatal/neonatal."
+      periodicidad: "Publicación trimestral (cifras provisionales) y anual (cifras definitivas, doce meses después del cierre del año de referencia)"
+
+- categoria: "Servicios Públicos"
+  pregunta_guia: "¿Cómo son la cobertura y las tarifas de los servicios de energía, acueducto, gas y aseo en Medellín?"
+  que_se_sabe: >-
+    En Medellín, los servicios públicos domiciliarios de acueducto, alcantarillado, energía y
+    gas los presta directamente Empresas Públicas de Medellín (EPM), empresa industrial y
+    comercial del Estado propiedad del Municipio. Según un boletín de prensa de EPM del 21 de
+    marzo de 2025, la empresa registraba una cobertura de 98,18 % en acueducto (1.452.874
+    clientes) y 96,37 % en alcantarillado (1.438.223 clientes) en los diez municipios donde
+    presta directamente estos servicios —Medellín y, en el Valle de Aburrá, Barbosa,
+    Copacabana, Girardota, Bello, Envigado, Itagüí, Sabaneta, La Estrella y Caldas, además de
+    Rionegro, en el Oriente antioqueño—. El mismo boletín reporta que en 2024 EPM conectó
+    8.605 viviendas nuevas a acueducto y alcantarillado, a las que se suman otras 917
+    conectadas por el Distrito de Medellín (9.522 familias en total), y que entre 2024 y 2027
+    proyecta invertir 330.000 millones de pesos para beneficiar a 59.000 hogares adicionales
+    bajo su meta de universalización, mientras el Distrito desarrolla conexiones para otras
+    13.000 viviendas. Una página distinta de la sección de transparencia de EPM, con corte a
+    diciembre de 2021 y sin evidencia de haberse actualizado desde entonces, reporta cifras
+    de cobertura para todo el territorio donde opera la empresa en Colombia —no específicas
+    de Medellín—: 97,17 % en energía eléctrica, 97,63 % en acueducto, 94,45 % en
+    alcantarillado, más de 99,29 % en aseo y 85,94 % en gas.
+
+    A nivel municipal, la Subsecretaría de Servicios Públicos de la Alcaldía de Medellín —que
+    gestiona la política pública del sector de forma distinta a la prestación directa a cargo
+    de EPM— impulsa el programa "Unidos por el Agua", con una meta declarada de 50.000
+    hogares beneficiarios en alianza con EPM para ampliar la cobertura de acueducto en zonas
+    con crecimiento urbano no controlado, y el programa "Unidos por el Gas", con una meta de
+    25.230 hogares beneficiados con conexión al servicio de gas natural. La Subsecretaría
+    administra además subsidios a los estratos 1, 2 y 3 a través del Fondo de Solidaridad y
+    Redistribución de Ingresos y del programa Mínimo Vital de Agua Potable, y coordina el
+    Plan de Gestión Integral de Residuos Sólidos (PGIRS) para el servicio de aseo.
+
+    Sobre la evolución de las tarifas, el informe "Tarifas de los servicios públicos de
+    Empresas Públicas de Medellín", elaborado por el Observatorio de Políticas Públicas del
+    Concejo de Medellín (OPPCM) a partir de los reportes tarifarios que EPM publica en su
+    página web, documenta el comportamiento mensual, entre 2016 y 2020, de los cargos fijo y
+    variable de gas, acueducto y alcantarillado, y del costo unitario de energía eléctrica,
+    para el estrato 4. Entre sus hallazgos: el cargo variable de acueducto no registró
+    ninguna disminución en todo el periodo 2016-2020 (su mayor alza fue de cerca de 24 % en
+    agosto de 2016), el cargo fijo de acueducto tuvo su caída más pronunciada en noviembre de
+    2018 (cerca de 30 %), y el cargo variable de alcantarillado tuvo su mayor incremento en
+    febrero de 2019 (cerca de 18 %). El informe atribuye la menor variación tarifaria
+    observada en 2020 —particularmente entre marzo y noviembre para energía, acueducto y
+    alcantarillado— a la suspensión temporal de incrementos por costos económicos de
+    referencia que dispuso la Comisión de Regulación de Agua Potable y Saneamiento Básico
+    (CRA) mediante la Resolución 936 de 2020, como medida de alivio durante la contingencia
+    por COVID-19.
+
+    En conjunto, las fuentes disponibles muestran una ciudad con coberturas de servicios
+    públicos domiciliarios que EPM describe como cercanas a la universalización en su área de
+    operación directa, pero con metas de conexión de miles de hogares aún pendientes —sobre
+    todo en gas y en zonas de crecimiento urbano no controlado—, y una evolución tarifaria
+    que, según el análisis del propio Concejo, ha sido inestable mes a mes y sensible a
+    decisiones regulatorias externas como las adoptadas durante la pandemia.
+  como_se_mide: >-
+    En este sector conviven dos lógicas de reporte distintas. EPM, como prestador directo,
+    publica sus propias cifras de cobertura, clientes e inversión a través de boletines de
+    prensa e informes de gestión, y reporta también, mes a mes, las tarifas vigentes por
+    servicio y estrato en su página web —la fuente primaria que usó el OPPCM para
+    reconstruir la serie 2016-2020—. Se trata de cifras de la propia empresa prestadora,
+    útiles para dimensionar su operación y sus metas de universalización, pero que no
+    siempre distinguen con precisión el territorio exacto al que corresponden: el boletín de
+    marzo de 2025 sí especifica los diez municipios cubiertos, mientras que la página de
+    transparencia con corte a 2021 reporta cifras agregadas para "Colombia" sin desagregar
+    cuánto corresponde específicamente a Medellín.
+
+    La Superintendencia de Servicios Públicos Domiciliarios (Superservicios), en cambio,
+    ejerce inspección, vigilancia y control externo sobre los prestadores a partir de la
+    información que estos —incluida EPM— están obligados a reportar al Sistema Único de
+    Información (SUI): con esos reportes evalúa la gestión técnica, financiera, contable,
+    comercial y administrativa de cada empresa, la clasifica según niveles de riesgo, y
+    elabora estudios sectoriales. El propio portal del SUI publica además, en cumplimiento de
+    las políticas de Gobierno Digital y de apertura de datos, conjuntos de datos abiertos
+    sobre acueducto, alcantarillado, aseo, energía y gas en el portal nacional datos.gov.co,
+    reportados por las empresas prestadoras de todo el país. Así, mientras los
+    boletines e informes de EPM ofrecen la lectura más inmediata y detallada de su propia
+    operación en el territorio que atiende directamente, el SUI de la Superservicios es la
+    instancia pensada para verificar, comparar y auditar externamente esa información frente
+    al resto del sector regulado en Colombia.
+  fuentes:
+    - nombre: "EPM tiene una cobertura del 98,18 % en acueducto y 96,37 % en alcantarillado en las zonas donde opera en el Valle de Aburrá y Rionegro"
+      organizacion: "Empresas Públicas de Medellín (EPM)"
+      url: "https://www.epm.com.co/institucional/sala-de-prensa/noticias-y-novedades/epm-cobertura-acueducto-alcantarillado/"
+      que_ofrece: "Boletín de prensa de EPM con cifras de cobertura de acueducto y alcantarillado en los diez municipios donde la empresa presta directamente estos servicios, balance de conexiones de vivienda en 2024 y proyección de inversión 2024-2027 hacia su meta de universalización."
+      periodicidad: "Boletines de prensa sobre cobertura publicados de forma irregular por EPM"
+    - nombre: "Cobertura servicios públicos — Apertura informativa en época electoral"
+      organizacion: "Empresas Públicas de Medellín (EPM)"
+      url: "https://www.epm.com.co/institucional/transparencia/apertura-informativa-en-epoca-electoral/cobertura-servicios-publicos/"
+      que_ofrece: "Página de transparencia de EPM con cobertura y número de clientes por servicio (energía eléctrica, acueducto, alcantarillado, aseo y gas) a nivel de todo el territorio donde opera la empresa en Colombia, con corte a diciembre de 2021."
+      periodicidad: "Página de transparencia sin periodicidad de actualización explícita; corresponde a un requisito de apertura informativa en época electoral"
+    - nombre: "Tarifas de los servicios públicos de Empresas Públicas de Medellín — Observatorio de Políticas Públicas del Concejo (OPPCM)"
+      organizacion: "Concejo de Medellín – Observatorio de Políticas Públicas del Concejo de Medellín (OPPCM)"
+      url: "https://www.concejodemedellin.gov.co/wp-content/uploads/files/Tarifas%20de%20los%20servicios%20pu%CC%81blicos%20de%20EPM.pdf"
+      que_ofrece: "Informe de 62 páginas del OPPCM que estudia el comportamiento mensual, entre 2016 y 2020, de las tarifas de gas natural, energía eléctrica, acueducto y alcantarillado prestados directamente por EPM en el Municipio de Medellín, para el estrato 4."
+      periodicidad: "Informe de análisis elaborado por el OPPCM de forma no periódica"
+    - nombre: "Datos abiertos — Portal SUI"
+      organizacion: "Superintendencia de Servicios Públicos Domiciliarios (Superservicios)"
+      url: "https://sui.superservicios.gov.co/Datos-abiertos"
+      que_ofrece: "Página del Portal del Sistema Único de Información (SUI) que explica que la Superservicios registra en el portal nacional datos.gov.co información de acueducto, alcantarillado, aseo, energía y gas, reportada por las empresas prestadoras al SUI."
+      periodicidad: "Actualización continua del portal, según la periodicidad de reporte de cada conjunto de datos"
+    - nombre: "Acueducto y alcantarillado — Superintendencia de Servicios Públicos Domiciliarios"
+      organizacion: "Superintendencia de Servicios Públicos Domiciliarios (Superservicios)"
+      url: "https://www.superservicios.gov.co/Empresas-vigiladas/Acueducto-alcantarillado-y-aseo/Acueducto-y-alcantarillado"
+      que_ofrece: "Página institucional que describe la función de inspección, vigilancia y control de la Superservicios sobre la prestación de acueducto y alcantarillado, con acceso a listados de empresas vigiladas, evaluaciones de desempeño, niveles de riesgo e información tarifaria."
+      periodicidad: "Página institucional actualizada según los ciclos de vigilancia y reporte del sector"
+    - nombre: "Subsecretaría de Servicios Públicos de Medellín"
+      organizacion: "Alcaldía de Medellín – Secretaría de Gestión y Control Territorial (Subsecretaría de Servicios Públicos)"
+      url: "https://www.medellin.gov.co/es/secretaria-gestion-y-control-territorial/subsecretaria-de-servicios-publicos/"
+      que_ofrece: "Página institucional de la Subsecretaría de Servicios Públicos con los programas 'Unidos por el Agua' y 'Unidos por el Gas', el Plan de Gestión Integral de Residuos Sólidos (PGIRS), la modernización del alumbrado público con tecnología LED y los subsidios a estratos 1, 2 y 3."
+      periodicidad: "Página institucional actualizada según el avance de los programas municipales de servicios públicos"
+
+- categoria: "Vivienda y Hábitat"
+  pregunta_guia: "¿Cómo son el déficit habitacional, la oferta de vivienda de interés social y el mercado inmobiliario en Medellín?"
+  que_se_sabe: >-
+    Según información entregada por la Administración Distrital y publicada por la veeduría
+    ciudadana Todos por Medellín, la ciudad tenía en 2024 un déficit habitacional del 19,1 %
+    de los hogares (192.475 hogares), del cual 3,8 % correspondía a déficit cuantitativo
+    (38.206 unidades —hogares que necesitan una vivienda nueva porque la que ocupan tiene
+    carencias estructurales o de espacio—) y 15,3 % a déficit cualitativo (154.269 unidades
+    —viviendas que requieren mejoras para alcanzar condiciones adecuadas de habitabilidad—).
+    La misma fuente reporta que en 2023 el déficit cuantitativo era de 3,9 % y el cualitativo
+    de 16,6 %, y que en 2022 eran de 1,8 % y 13,5 % respectivamente, y desagrega el déficit de
+    2024 por comuna: en déficit cuantitativo, Robledo (6.533 hogares), Manrique (4.949) y
+    Villa Hermosa (3.687) encabezan el listado; en déficit cualitativo, San Javier (15.000),
+    Popular (13.104) y Manrique (13.101) son las comunas con cifras más altas.
+
+    A nivel nacional —sin desagregación específica para Medellín en el cuerpo de la página—,
+    el DANE reportó, con base en la Encuesta Nacional de Calidad de Vida (ECV) 2021, un
+    déficit habitacional total de 31,0 % de los hogares (7,5 % cuantitativo y 23,5 %
+    cualitativo), cifra calculada a partir de una metodología actualizada en 2020 con apoyo
+    de ONU-Hábitat sobre la base del Censo Nacional de Población y Vivienda (CNPV) 2018. El
+    Geoportal del DANE ofrece además, desde 2019, un geovisor que permite consultar ese
+    déficit cuantitativo y cualitativo por departamento y municipio —incluido Medellín— con
+    los datos del Censo 2018, aunque no muestra la cifra municipal en su vista por defecto.
+
+    Sobre la oferta pública de vivienda, el Instituto Social de Vivienda y Hábitat de
+    Medellín (Isvimed) reportó, en un balance de gestión de la Alcaldía de Medellín publicado
+    el 21 de diciembre de 2025, la entrega de 588 viviendas nuevas en 2025 en los proyectos La
+    Playita, La Colinita, Ventto y El Triunfo (inversión superior a 98.000 millones de
+    pesos), con una proyección de 1.383 viviendas adicionales para los años siguientes. En
+    mejoramiento de vivienda —el frente que ataca directamente el déficit cualitativo—
+    Isvimed distribuyó en 2025 7.200 subsidios, con 3.700 viviendas ya intervenidas y 3.500
+    en proceso, con una inversión de 124.000 millones de pesos. En la Feria Distrital de la
+    Vivienda Social se ofrecieron 1.199 viviendas VIS y VIP, con 16.164 millones de pesos
+    adjudicados en cierres financieros, y en 2025 se habilitaron 935 inmuebles de Vivienda de
+    Interés Prioritario (VIP) en Antioquia, frente a solo 64 habilitados en todo 2024.
+
+    El mercado inmobiliario privado, medido por Camacol Antioquia, mostró en 2025 una
+    recuperación después de tres años de caídas: entre enero y junio se vendieron cerca de
+    11.000 viviendas nuevas en el departamento (30,1 % más que en el mismo período de 2024,
+    con 28,8 % de crecimiento en VIS y 31,3 % en vivienda no VIS), y el año completo cerró con
+    23.762 unidades vendidas, un crecimiento de 31,7 % frente a 2024 —cerca del triple del
+    12,4 % nacional—, 17.187 viviendas iniciadas y licencias de construcción aprobadas para
+    3.707.840 m² (19 % del área licenciada en el país), cifras que Camacol Antioquia asocia
+    con 491.000 empleos directos e indirectos generados por la actividad edificadora.
+  como_se_mide: >-
+    En este sector conviven al menos tres lógicas de medición distintas, que no son
+    intercambiables entre sí. El déficit habitacional del DANE es una estimación estadística
+    de brecha: se calcula a partir de encuestas de hogares (la Encuesta Nacional de Calidad de
+    Vida, con rondas periódicas) y del Censo Nacional de Población y Vivienda, contando
+    cuántos hogares del stock existente carecen de una vivienda adecuada —ya sea porque falta
+    una unidad nueva (déficit cuantitativo) o porque la que tienen necesita mejoras (déficit
+    cualitativo)—. Es una fotografía de la necesidad habitacional de la población en un
+    momento dado, con metodología nacional homogénea, pero cuya versión más reciente y
+    detallada a nivel de Medellín —la de Todos por Medellín para 2024— proviene de
+    información entregada por la propia Administración Distrital, sin que la veeduría
+    identifique un instrumento técnico específico como fuente.
+
+    Los reportes de gestión de Isvimed, en cambio, no miden una brecha poblacional sino un
+    flujo de producción institucional: cuántas viviendas entregó, cuántos subsidios de
+    mejoramiento asignó o ejecutó, cuánto invirtió y en qué proyectos, en un período de
+    gestión determinado. Estas cifras son útiles para dimensionar el esfuerzo público frente
+    al déficit, pero no equivalen a una medición directa de cuánto se redujo el déficit
+    cuantitativo o cualitativo de la ciudad: una vivienda entregada o mejorada en 2025 no
+    queda automáticamente reflejada, con la misma métrica y el mismo corte temporal, en la
+    próxima cifra de déficit que publique la Administración Distrital o el DANE.
+
+    A esto se suma una tercera lógica, la del mercado inmobiliario privado que reporta
+    Camacol Antioquia: ventas, iniciaciones, lanzamientos y licencias de construcción de
+    vivienda nueva, con y sin subsidio, en todo el departamento de Antioquia (no solo
+    Medellín). Estas cifras reflejan la dinámica de la oferta y la demanda solvente del
+    sector constructor —por ejemplo, del área total con licencias de construcción aprobadas
+    en Antioquia en 2025, Camacol Antioquia reportó que el 80 % correspondió a uso
+    residencial y el 20 % a usos no residenciales—, pero tampoco miden el déficit
+    habitacional ni la gestión pública de Isvimed: son el pulso del negocio de la
+    construcción, no de la carencia de vivienda adecuada ni de la respuesta institucional a
+    esa carencia.
+  fuentes:
+    - nombre: "Isvimed proyecta la construcción de 1.383 viviendas más en Medellín"
+      organizacion: "Alcaldía de Medellín / Instituto Social de Vivienda y Hábitat de Medellín (Isvimed)"
+      url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/tras-su-recuperacion-financiera-e-institucional-isvimed-proyecta-la-construccion-de-1-383-viviendas-mas-en-medellin/"
+      que_ofrece: "Noticia de la sala de prensa de la Alcaldía de Medellín que reporta las viviendas nuevas entregadas por Isvimed en 2025, los subsidios de mejoramiento distribuidos, los resultados de la Feria Distrital de la Vivienda Social y la habilitación de Vivienda de Interés Prioritario (VIP) en Antioquia."
+      periodicidad: "Noticias de gestión de Isvimed publicadas de forma irregular por la sala de prensa de la Alcaldía de Medellín"
+    - nombre: "Vivienda — Todos por Medellín"
+      organizacion: "Todos por Medellín (veeduría ciudadana)"
+      url: "https://todospormedellin.org/vivienda/"
+      que_ofrece: "Página temática sobre vivienda de la veeduría ciudadana Todos por Medellín, con el déficit habitacional cuantitativo y cualitativo de la ciudad para 2022, 2023 y 2024, con desglose por comuna para 2024, según datos atribuidos a la Administración Distrital."
+      periodicidad: "Página de análisis actualizada de forma no periódica por la organización"
+    - nombre: "Déficit habitacional — DANE"
+      organizacion: "DANE"
+      url: "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/deficit-habitacional"
+      que_ofrece: "Página temática de estadísticas del DANE sobre déficit habitacional cuantitativo y cualitativo a nivel nacional, con base en la Encuesta Nacional de Calidad de Vida (ECV) y la metodología actualizada con apoyo de ONU-Hábitat sobre el Censo Nacional de Población y Vivienda (CNPV) 2018."
+      periodicidad: "Actualización según cada ronda de la Encuesta Nacional de Calidad de Vida (ECV), aproximadamente anual"
+    - nombre: "Geovisor Déficit Habitacional CNPV 2018 — DANE"
+      organizacion: "DANE"
+      url: "https://geoportal.dane.gov.co/geovisores/sociedad/deficit-habitacional/"
+      que_ofrece: "Geovisor del Geoportal del DANE que permite consultar el déficit habitacional cuantitativo y cualitativo —y sus componentes— con base en el Censo Nacional de Población y Vivienda (CNPV) 2018, filtrando por departamento, municipio, clase (urbano/rural) y centro poblado."
+      periodicidad: "Herramienta basada en el CNPV 2018, sin evidencia de actualización periódica posterior a partir de nuevas rondas censales"
+    - nombre: "Ventas de vivienda en Antioquia crecen el 30,1 % en el primer semestre 2025"
+      organizacion: "Camacol Antioquia (Cámara Colombiana de la Construcción, Regional Antioquia)"
+      url: "https://www.camacolantioquia.org.co/2025/08/28/ventas-de-vivienda-en-antioquia-crecen-el-301-en-el-primer-semestre-2025-continua-la-recuperacion-del-sector-de-la-construccion-en-la-region-2/"
+      que_ofrece: "Boletín de prensa de Camacol Antioquia sobre las ventas de vivienda nueva en el departamento entre enero y junio de 2025, con desagregación por vivienda de interés social (VIS) y no VIS, proyectos activos en oferta y proyección de inicios de obra."
+      periodicidad: "Boletines de coyuntura inmobiliaria publicados periódicamente por Camacol Antioquia"
+    - nombre: "Antioquia muestra dinámica diferencial en edificaciones jalonadas por la vivienda — balance 2025"
+      organizacion: "Camacol Antioquia (Cámara Colombiana de la Construcción, Regional Antioquia)"
+      url: "https://www.camacolantioquia.org.co/2026/02/12/expoinmobiliaria-2026-rompe-record-con-una-oferta-de-518-proyectos-nuevos/"
+      que_ofrece: "Boletín de prensa de Camacol Antioquia con el balance del sector de la construcción de vivienda en Antioquia para el año 2025 completo: unidades vendidas, viviendas iniciadas, unidades lanzadas y licencias de construcción aprobadas."
+      periodicidad: "Boletines de coyuntura inmobiliaria publicados periódicamente por Camacol Antioquia"
+
+- categoria: "Seguridad y Convivencia Ciudadana"
+  pregunta_guia: "¿Cómo son los homicidios y los hurtos, cuál es la percepción de seguridad y cómo se mide la convivencia en la ciudad?"
+  que_se_sabe: >-
+    Medellín cerró 2024 con 319 homicidios, una reducción del 16 % frente a los 375 casos de
+    2023 y una tasa de 11,7 por cada 100.000 habitantes, el nivel más bajo de violencia
+    homicida en cuatro décadas, según el análisis de homicidios de Casa de las Estrategias
+    (con el Instituto de Estudios Políticos de la Universidad de Antioquia) sobre los
+    registros del SISC. Esa tendencia a la baja se sostuvo por varios años consecutivos —391
+    homicidios en 2022 y 375 en 2023 (4,1 % menos que el año anterior), según cifras del SISC
+    citadas por El Colombiano— tras un pasado muy distinto: en 1991, en el punto más crítico
+    del conflicto urbano, la ciudad llegó a registrar 6.809 homicidios en un solo año, la
+    cifra más alta de su historia reciente. Sin embargo, 2025 mostró una reversión parcial de
+    esa tendencia: Medellín Cómo Vamos reportó 326 homicidios al cierre del año, un leve
+    aumento frente a 2024, y a mitad de año el propio SISC ya registraba 186 homicidios entre
+    el 1 de enero y el 15 de julio de 2025, un 27 % más que los 147 casos del mismo período de
+    2024, de acuerdo con cifras citadas por El Tiempo.
+
+    Entre los delitos de impacto distintos al homicidio, el hurto es el que más preocupa a la
+    ciudadanía y el que ha mostrado las variaciones más marcadas. La Secretaría de Seguridad y
+    Convivencia reportó que, entre enero y febrero de 2025, el hurto a personas cayó 51 %
+    frente a igual período de 2024 (de 5.318 a 2.580 casos), con reducciones similares en
+    hurto a comercios (72 %), motocicletas (47 %), automotores (49 %) y residencias (46 %). En
+    el mismo sentido, El Tiempo reportó, con cifras del SISC, que las lesiones personales
+    bajaron 20 % en la primera mitad de 2025 (de 2.313 a 1.856 casos entre enero y junio),
+    aunque con un repunte en homicidios derivados de conflictos de convivencia, que crecieron
+    27 % entre 2024 y 2025 según Medellín Cómo Vamos.
+
+    La percepción ciudadana de seguridad no ha seguido el mismo camino que las cifras de
+    homicidios. Según la Encuesta de Percepción Ciudadana de Medellín Cómo Vamos, el
+    porcentaje de habitantes que se sentía seguro en la ciudad bajó de 61 % en 2006 a 51 % en
+    2025, pese a que el número de homicidios cayó de forma sostenida en ese mismo período. Al
+    preguntar qué es lo que más preocupa en materia de seguridad, los encuestados mencionan
+    en primer lugar el hurto (29 %), seguido de la drogadicción (20 %) y el tráfico de drogas
+    (6 %), lo que sugiere que la experiencia cotidiana de inseguridad está más ligada al
+    delito de calle que al homicidio.
+
+    En conjunto, las fuentes disponibles muestran una ciudad que logró una reducción histórica
+    de la violencia homicida asociada al conflicto armado y al crimen organizado, pero que
+    enfrenta un desafío distinto: delitos de impacto cotidiano (hurto, lesiones) y una
+    violencia interpersonal ligada a conflictos de convivencia que no siempre se refleja en la
+    misma proporción en la tasa agregada de homicidios, y que explica por qué la percepción
+    ciudadana de seguridad no mejora al mismo ritmo que las cifras oficiales.
+  como_se_mide: >-
+    En Medellín conviven dos grandes fuentes de cifras de homicidios que no siempre coinciden
+    exactamente: los registros administrativos de la Policía y el SISC (Sistema de
+    Información para la Seguridad y la Convivencia de la Alcaldía) y los dictámenes forenses
+    de Medicina Legal. El SISC consolida, semana a semana, los casos que la Policía
+    Metropolitana y la Fiscalía clasifican como homicidios en el momento del hecho o poco
+    después, con desagregación por comuna y corregimiento; es la fuente que suele citarse en
+    los balances oficiales de fin de año y en los reportes semanales ("dateo"). Medicina
+    Legal, por su parte, produce cifras a partir de las necropsias que realiza a nivel
+    nacional (consolidadas en el informe anual Forensis y en bases de datos de "presuntos
+    homicidios"), clasificando la manera de muerte según criterios médico-forenses.
+
+    Estas dos fuentes pueden diferir por razones metodológicas concretas: el momento del
+    registro (un caso puede ocurrir en diciembre y confirmarse como homicidio semanas
+    después, cayendo en el conteo de un año distinto en cada sistema), el criterio de
+    clasificación (Medicina Legal usa la categoría "presunto homicidio" hasta que una
+    investigación judicial determine lo contrario, mientras la Policía puede reclasificar un
+    caso como accidental, suicidio o legítima defensa), y el criterio geográfico (el hecho
+    puede ocurrir en Medellín pero la víctima residir en otro municipio, o viceversa). La
+    Policía Nacional, a su vez, mantiene su propio sistema estadístico delictivo (antes
+    SIEDCO) con cobertura de doce tipos de delito a nivel municipal, que sirve como tercer
+    punto de comparación para verificar la consistencia de las cifras locales.
+
+    A esto se suma una fuente distinta en naturaleza: las encuestas de percepción, como la que
+    aplica Medellín Cómo Vamos desde 2006. Estas no cuentan hechos delictivos sino que miden,
+    mediante muestras representativas, cómo se sienten los ciudadanos frente a la seguridad y
+    qué delitos les preocupan más, una dimensión que no necesariamente se mueve en la misma
+    dirección que los registros administrativos o forenses, como lo muestra la caída
+    sostenida en la sensación de seguridad pese a la baja histórica en homicidios.
+  fuentes:
+    - nombre: "Sistema de Información para la Seguridad y la Convivencia (SISC)"
+      organizacion: "Alcaldía de Medellín – Secretaría de Seguridad y Convivencia"
+      url: "https://www.medellin.gov.co/es/secretaria-seguridad/sisc/"
+      que_ofrece: "Sistema oficial que centraliza los registros administrativos de seguridad y convivencia de la ciudad: serie histórica de homicidios desde 1919 en un tablero interactivo Power BI, boletines semanales ('dateo') de hurtos, extorsión, capturas y violencia intrafamiliar para Medellín y sus 16 comunas y 5 corregimientos, además de encuestas propias de percepción y victimización."
+      periodicidad: "Boletines semanales; tablero interactivo con actualización continua"
+    - nombre: "Presuntos Homicidios. Colombia, 2015 a 2024 (cifras definitivas)"
+      organizacion: "Instituto Nacional de Medicina Legal y Ciencias Forenses"
+      url: "https://www.datos.gov.co/Justicia-y-Derecho/Presuntos-Homicidios-Colombia-2015-a-2024-Cifras-d/vtub-3de2"
+      que_ofrece: "Microdatos de todos los presuntos homicidios investigados por Medicina Legal en Colombia, con variables como año, mes, día y hora del hecho, municipio y departamento, sexo y edad de la víctima, mecanismo causal y escenario del hecho, lo que permite aislar y analizar los casos ocurridos en Medellín."
+      periodicidad: "Publicación con corte anual, dentro de la serie de cifras definitivas del informe Forensis"
+    - nombre: "20 años: menos homicidios, más miedos"
+      organizacion: "Medellín Cómo Vamos"
+      url: "https://www.medellincomovamos.org/20-anos-menos-homicidios/"
+      que_ofrece: "Análisis ciudadano e independiente que contrasta dos décadas de cifras de homicidios en Medellín con la evolución de la percepción ciudadana de seguridad, a partir de la Encuesta de Percepción Ciudadana que la organización aplica desde 2006."
+      periodicidad: "Publicación anual de la encuesta, con análisis especiales por aniversario"
+    - nombre: "Estadística delictiva (delitos contra la seguridad y convivencia ciudadana)"
+      organizacion: "Policía Nacional de Colombia"
+      url: "https://www.policia.gov.co/estadistica-delictiva"
+      que_ofrece: "Cifras oficiales de 12 categorías de delitos —homicidios, lesiones personales, violencia intrafamiliar, delitos sexuales, extorsión, amenazas, hurto, secuestro y terrorismo, entre otros— con desagregación departamental y municipal (incluida Medellín)."
+      periodicidad: "Publicación mensual (los datos de cada mes se extraen el día 16 del mes siguiente)"
+    - nombre: "Cápsula de Análisis de Homicidios en Medellín"
+      organizacion: "Casa de las Estrategias, con el Instituto de Estudios Políticos de la Universidad de Antioquia"
+      url: "https://casadelasestrategias.com/capsula-analisis-de-homicidios-2024-ii/"
+      que_ofrece: "Análisis académico periódico de los homicidios en Medellín a partir de los registros administrativos del SISC, con desagregación por sexo y edad de las víctimas, arma empleada, presunto móvil y comuna, incluyendo el conteo de presuntos feminicidios dentro del total de homicidios."
+      periodicidad: "Publicación periódica ('cápsulas' de análisis)"

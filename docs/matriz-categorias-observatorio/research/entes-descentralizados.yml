@@ -1,0 +1,81 @@
+categoria: "Entes Descentralizados"
+pregunta_guia: "¿Qué entidades públicas del Distrito operan por fuera de la Alcaldía central —como EPM, el Metro de Medellín, Plaza Mayor, Metroparques o ISVIMED—, quién las dirige y cómo rinden cuentas a la ciudadanía y al Concejo de Medellín?"
+que_se_sabe: >
+  Un "ente descentralizado" es una entidad pública creada por el Municipio (hoy Distrito)
+  para prestar servicios, cumplir funciones administrativas o desarrollar actividades
+  económicas con personería jurídica propia y autonomía administrativa, financiera y
+  patrimonial distinta de la administración central, según el régimen general de
+  descentralización por servicios establecido en la Ley 489 de 1998. En Medellín estas
+  entidades —junto con la Alcaldía central— conforman lo que la administración distrital
+  denomina el "Conglomerado Público de Medellín", integrado por 30 entidades agrupadas en
+  tres categorías según su vínculo con el Municipio: 9 entidades vinculadas (EPM, Plaza
+  Mayor, EDU, Metroparques, Terminales Medellín, Metroplús, Metro de Medellín, Savia Salud
+  y ESU), 12 entidades adscritas (entre ellas ISVIMED, Metrosalud, Inder, Sapiencia, el
+  Hospital General de Medellín, la Institución Universitaria Pascual Bravo, el Colegio
+  Mayor de Antioquia, la Biblioteca Pública Piloto, Fonvalmed y el Museo Casa de la
+  Memoria) y 9 entidades indirectas (como Ruta N, Parque Explora, ACI Medellín, Parque
+  Arví, Cuenca Verde y Telemedellín), según la caracterización publicada por la Secretaría
+  Privada de la Alcaldía. (La página fuente de la Alcaldía es internamente inconsistente
+  sobre la cifra total: el título indica "29 entidades" y el cuerpo del texto, "34
+  entidades". Este documento usa 30, la suma verificable del desglose por categoría que la
+  propia página publica.)
+
+  Cada ente descentralizado tiene su propia junta o consejo directivo, gerente o director
+  general, presupuesto y régimen de contratación (público, privado o mixto según su
+  naturaleza jurídica —establecimiento público, empresa industrial y comercial del Estado,
+  empresa de servicios públicos o sociedad de economía mixta), pero está sujeto a las
+  políticas generales que fija el Alcalde como cabeza del sector central y a la vigilancia
+  fiscal de la Contraloría Distrital de Medellín. Desde 2021 estas entidades operan además
+  bajo el nuevo régimen político y administrativo del Distrito Especial de Ciencia,
+  Tecnología e Innovación de Medellín, creado por el Acto Legislativo 01 de 2021 (reforma
+  constitucional) y desarrollado por la Ley 2286 de 2023, que dotó al Distrito de
+  competencias e instrumentos adicionales para organizar su régimen político, administrativo
+  y fiscal, incluido el de sus entidades descentralizadas.
+como_se_mide: >
+  No existe un único indicador que resuma el desempeño de los entes descentralizados: cada
+  entidad publica su propio informe de gestión y rendición de cuentas anual (resultados
+  operativos, financieros y de cumplimiento de metas), generalmente en la sección de
+  "Transparencia y acceso a la información pública" de su sitio web, en cumplimiento de la
+  Ley 1712 de 2014 y sus resoluciones reglamentarias del entonces MinTIC (hoy MinTIC/función
+  pública). A esto se suma la vigilancia externa de la Contraloría Distrital de Medellín,
+  que audita cada año a todas las entidades del Municipio y sus descentralizadas mediante
+  auditorías financieras y de gestión, de cumplimiento y de desempeño, publicadas por
+  entidad, vigencia y modalidad en su portal de informes de auditoría; las entidades
+  reportan además su información fiscal a la Contraloría a través de la herramienta
+  tecnológica "Rendición de la Cuenta en Línea". El Concejo de Medellín, por su parte,
+  ejerce control político sobre los entes descentralizados mediante citaciones a debate,
+  informes de empalme y el seguimiento presupuestal que hace a través de su Secretaría
+  General y del Observatorio de Políticas Públicas del Concejo (OPPCM). No hay todavía un
+  tablero único y consolidado —a nivel distrital— que compare en un solo lugar los
+  indicadores de gestión de las 30 entidades del Conglomerado Público.
+fuentes:
+  - nombre: "Las entidades del Conglomerado Público de Medellín"
+    organizacion: "Alcaldía de Medellín – Secretaría Privada"
+    url: "https://www.medellin.gov.co/es/secretaria-privada/conglomerado-publico/entidades-del-conglomerado/"
+    que_ofrece: "Listado y caracterización oficial de las entidades del Conglomerado Público de Medellín (la página cita cifras inconsistentes: 29 en el título, 34 en el cuerpo, y 30 al sumar el desglose por categoría), clasificadas en vinculadas, adscritas e indirectas, con enlaces a cada entidad (EPM, Metro de Medellín, Plaza Mayor, Metroparques, ISVIMED, entre otras)."
+    periodicidad: "Actualización continua"
+  - nombre: "Informes de Auditoría"
+    organizacion: "Contraloría Distrital de Medellín"
+    url: "https://www.cdm.gov.co/cgm/Paginaweb/IP/Paginas/Informes-de-Auditor%C3%ADa.aspx"
+    que_ofrece: "Informes de auditoría financiera y de gestión, de cumplimiento y de desempeño practicados al Distrito de Medellín y a sus entidades descentralizadas (incluidas EPM, Metro de Medellín, ISVIMED y demás), filtrables por entidad, vigencia y tipo de auditoría, en desarrollo del Plan de Vigilancia y Control Fiscal."
+    periodicidad: "Publicación continua según el ciclo anual del Plan de Vigilancia y Control Fiscal"
+  - nombre: "Rendición de la Cuenta en Línea"
+    organizacion: "Contraloría Distrital de Medellín"
+    url: "https://www.cdm.gov.co/cgm/Paginaweb/RC/"
+    que_ofrece: "Herramienta tecnológica mediante la cual el Municipio de Medellín y sus entidades descentralizadas rinden cuenta fiscal e informan periódicamente a la Contraloría, base de las auditorías posteriores a cada ente."
+    periodicidad: "Reportes periódicos de las entidades (mensuales, trimestrales y anuales según el formato)"
+  - nombre: "Rendición de cuentas"
+    organizacion: "EPM (Empresas Públicas de Medellín E.S.P.)"
+    url: "https://www.epm.com.co/institucional/transparencia/rendicion-de-cuentas.html"
+    que_ofrece: "Informes anuales de rendición de cuentas de EPM (2017–2025), con informe de gestión, informe de sostenibilidad y gobierno corporativo, y evidencia del diálogo con grupos de interés."
+    periodicidad: "Publicación anual"
+  - nombre: "Transparencia"
+    organizacion: "Metro de Medellín Ltda."
+    url: "https://www.metrodemedellin.gov.co/quienes-somos/transparencia/"
+    que_ofrece: "Informes de gestión, evaluación y auditoría, informe de rendición de cuentas a la ciudadanía, ejecución presupuestal e información contractual del Metro de Medellín, organizados según las 10 categorías de la Ley 1712 de 2014."
+    periodicidad: "Actualización continua, con rendición de cuentas anual"
+  - nombre: "Transparencia y Acceso a la Información Pública"
+    organizacion: "ISVIMED (Instituto Social de Vivienda y Hábitat de Medellín)"
+    url: "https://isvimed.gov.co/transparencia/"
+    que_ofrece: "Rendición de cuentas, informes de gestión de los directivos, planeación, presupuesto e informes de auditoría interna de ISVIMED, el ente descentralizado responsable de la política de vivienda social del Distrito."
+    periodicidad: "Actualización continua, con rendición de cuentas anual"

@@ -1,0 +1,102 @@
+categoria: "Presupuesto y Hacienda Pública"
+pregunta_guia: "¿De dónde vienen los recursos del Distrito, en qué se están invirtiendo y cuánta de esa decisión queda en manos directas de la ciudadanía a través del Presupuesto Participativo?"
+que_se_sabe: >
+  El Concejo de Medellín aprobó el presupuesto general del Distrito para la vigencia 2026
+  por $12,06 billones de pesos, un 10 % más que el de 2025, según el comunicado oficial de
+  la Alcaldía de Medellín del 29 de noviembre de 2025. De ese total, el 80,8 % ($9,75
+  billones) se destina a inversión, mientras que el 19,2 % restante se reparte entre
+  funcionamiento (10,3 %) y servicio de la deuda (5,6 %). El presupuesto no ha sido
+  estático: pasó de $7,575 billones en 2023 (fijado por decreto ante la falta de quórum
+  del Concejo para su debate final) a $8,75 billones en 2024, a $10,9 billones en 2025 y a
+  los $12,06 billones de 2026, según comunicados sucesivos de la Alcaldía y el Concejo de
+  Medellín. Durante el año el presupuesto inicial se modifica: en 2026 el Concejo aprobó
+  una adición de más de $399.000 millones, financiada en buena parte con el superávit
+  fiscal de 2025 ($263.299 millones). Sobre la calidad de la ejecución, la Contraloría
+  Distrital de Medellín ha documentado hallazgos de auditoría fiscal (por ejemplo, un
+  presunto detrimento patrimonial de $123 millones en un contrato de la Secretaría de
+  Salud de 2022 reseñado por El Colombiano), y el Índice de Desempeño Fiscal del
+  Departamento Nacional de Planeación (DNP) ubicó a Medellín en 69,7 puntos para 2024-2025,
+  uno de los mejores resultados de desempeño fiscal entre las grandes capitales del país.
+
+  Una porción específica de ese presupuesto de inversión —no menos del 5 %— se decide
+  directamente por la ciudadanía a través del Presupuesto Participativo (PP), un mecanismo
+  creado por el Acuerdo Municipal 43 de 2007, actualizado por el Acuerdo 28 de 2017 (que
+  reformó el Sistema Municipal de Planeación) y regulado desde 2024 por el Decreto 0473 de
+  2024, que buscó corregir irregularidades detectadas en la priorización y ejecución del PP
+  durante los cuatro años anteriores. El PP opera en las 16 comunas y 5 corregimientos de
+  Medellín mediante cuatro fases —conocer, planear, priorizar y hacer seguimiento— en las
+  que las comunidades proponen y votan proyectos de inversión en educación, salud, cultura,
+  infraestructura y medio ambiente, articulados con los Planes de Desarrollo Local.
+
+  Según la Secretaría de Participación Ciudadana, con corte al 31 de diciembre de 2025 la
+  ejecución de los proyectos priorizados por PP alcanzó 86,8 % en términos financieros y
+  80,5 % en términos físicos; y en 2025 la Convocatoria de Estímulos de Presupuesto
+  Participativo entregó más de $3.112 millones a organizaciones comunitarias. El
+  Observatorio de Políticas Públicas del Concejo de Medellín (OPPCM) —un programa técnico
+  del Concejo creado por el Acuerdo 22 de 2002 y operado con las universidades de Antioquia
+  y EAFIT— publica análisis independientes del PP; su informe de febrero de 2025 sobre la
+  vigencia 2024 revisa la trayectoria histórica del mecanismo, los cambios normativos, el
+  estado de los proyectos seleccionados y la percepción de los actores involucrados,
+  documentando parte de los problemas que motivaron el Decreto 0473 de 2024.
+como_se_mide: >
+  El seguimiento del presupuesto general del Distrito distingue tres momentos: el
+  presupuesto aprobado (o decretado, en años sin acuerdo del Concejo), fijado al
+  inicio de la vigencia y publicado como decreto de liquidación por la Secretaría de
+  Hacienda; el presupuesto modificado, ajustado durante el año mediante adiciones y
+  traslados entre rubros que el Concejo documenta mes a mes en su portal de transparencia;
+  y el presupuesto ejecutado, lo que realmente se comprometió y pagó, reportado en los
+  mismos informes mensuales y auditado después por la Contraloría Distrital de Medellín. El
+  Índice de Desempeño Fiscal del DNP añade una forma de comparar la salud fiscal de
+  Medellín con la de otros municipios del país, más allá del tamaño nominal de su
+  presupuesto.
+
+  El Presupuesto Participativo se mide con su propio ciclo, independiente del calendario
+  presupuestal general: cada año pasa por las fases de conocer, planear, priorizar y hacer
+  seguimiento, y su avance se reporta en ejecución física (obras y proyectos entregados) y
+  ejecución financiera (recursos efectivamente girados), ambas publicadas por la Secretaría
+  de Participación Ciudadana en tableros interactivos (Power BI) y en rendiciones públicas
+  de cuentas por comuna y corregimiento. A esa medición oficial se suma la del OPPCM del
+  Concejo de Medellín, que evalúa de forma independiente la trayectoria, la normativa y los
+  resultados del mecanismo, ofreciendo un contraste entre lo que reporta la administración
+  y lo que observan los analistas del propio Concejo.
+fuentes:
+  - nombre: "Presupuesto General y Modificaciones Presupuestales"
+    organizacion: "Alcaldía de Medellín – Secretaría de Hacienda"
+    url: "https://www.medellin.gov.co/es/centro-documental/presupuesto-general-y-modificaciones-presupuestales/"
+    que_ofrece: "Decretos de liquidación del presupuesto general del Distrito, acuerdos del Concejo que lo establecen y los informes de modificaciones presupuestales de ingresos y gastos exigidos por la Ley 1474 de 2011, organizados por vigencia fiscal."
+    periodicidad: "Publicación anual (presupuesto) y según ocurran las modificaciones"
+  - nombre: "Presupuesto y ejecución presupuestal"
+    organizacion: "Concejo de Medellín – Portal de Transparencia"
+    url: "https://www.concejodemedellin.gov.co/transparencia/planeacion-presupuesto-e-informes/presupuesto-y-ejecucion-presupuestal/"
+    que_ofrece: "Presupuesto vigente, informes mensuales de ejecución presupuestal, traslados presupuestales y resúmenes de presupuesto ejecutado del Distrito, publicados en cumplimiento de la Ley 1712 de 2014."
+    periodicidad: "Publicación mensual"
+  - nombre: "Informes de Auditoría"
+    organizacion: "Contraloría Distrital de Medellín"
+    url: "https://www.cdm.gov.co/cgm/Paginaweb/IP/"
+    que_ofrece: "Informes de auditoría fiscal a la Alcaldía de Medellín y sus entidades descentralizadas, organizados por modalidad de auditoría, entidad auditada, vigencia y tipo, como parte de la vigilancia de la gestión fiscal del Distrito."
+    periodicidad: "Publicación continua según el ciclo del Plan de Vigilancia y Control Fiscal"
+  - nombre: "Índice de Desempeño Fiscal (IDF) e información fiscal y financiera territorial"
+    organizacion: "Departamento Nacional de Planeación (DNP)"
+    url: "https://www.dnp.gov.co/LaEntidad_/subdireccion-general-descentralizacion-desarrollo-territorial/direccion-descentralizacion-fortalecimiento-fiscal/Paginas/informacion-fiscal-y-financiera.aspx"
+    que_ofrece: "Resultados del Índice de Desempeño Fiscal (que mide sostenibilidad y eficiencia en el manejo de recursos públicos) y ejecuciones presupuestales consolidadas de ingresos y gastos para todos los municipios y departamentos del país, incluida Medellín."
+    periodicidad: "Publicación anual"
+  - nombre: "Concejo aprobó presupuesto del Distrito para 2026"
+    organizacion: "Alcaldía de Medellín – Sala de Prensa"
+    url: "https://www.medellin.gov.co/es/sala-de-prensa/noticias/concejo-aprobo-presupuesto-del-distrito-para-2026-por-12-06-billones-estan-garantizados-los-recursos-para-llevar-la-ciudad-a-otro-nivel-dijo-federico-gutierrez/"
+    que_ofrece: "Comunicado oficial con el desglose del presupuesto aprobado para la vigencia 2026: fuentes de ingreso, distribución entre inversión, funcionamiento y deuda, y asignaciones por sector."
+    periodicidad: "Comunicado anual al aprobarse el presupuesto de cada vigencia"
+  - nombre: "Inversión estratégica para los territorios, eje del presupuesto 2026 aprobado por el Concejo"
+    organizacion: "Concejo de Medellín"
+    url: "https://www.concejodemedellin.gov.co/blog/2025/11/28/inversion-estrategica-para-los-territorios-eje-del-presupuesto-2026-aprobado-por-el-concejo/"
+    que_ofrece: "Nota institucional sobre la aprobación del presupuesto 2026, con declaraciones del secretario de Hacienda sobre la mejora del perfil crediticio del Distrito de BB+ a BBB."
+    periodicidad: "Publicación al aprobarse el presupuesto de cada vigencia"
+  - nombre: "Planeación Local y Presupuesto Participativo – Haz seguimiento"
+    organizacion: "Alcaldía de Medellín – Secretaría de Participación Ciudadana"
+    url: "https://www.medellin.gov.co/es/secretaria-participacion-ciudadana/planeacion-local-y-presupuesto-participativo/haz-seguimiento/"
+    que_ofrece: "Seguimiento oficial a la ejecución física y financiera de los proyectos priorizados por Presupuesto Participativo, tableros interactivos en Power BI, rendiciones públicas de cuentas por comuna y corregimiento, y balances históricos desde 2016."
+    periodicidad: "Actualización continua, con rendiciones públicas de cuentas anuales"
+  - nombre: "Presupuesto Participativo – OPPCM"
+    organizacion: "Concejo de Medellín – Observatorio de Políticas Públicas (OPPCM)"
+    url: "https://www.concejodemedellin.gov.co/oppcm/presupuesto-participativo/"
+    que_ofrece: "Análisis técnicos independientes del Presupuesto Participativo elaborados por el Observatorio del Concejo (creado por el Acuerdo 22 de 2002, con apoyo de las universidades de Antioquia y EAFIT): trayectoria histórica, cambios normativos, estado de los proyectos seleccionados y percepción de los actores involucrados."
+    periodicidad: "Publicación de informes periódicos, sin calendario fijo (el más reciente, sobre la vigencia 2024, en febrero de 2025)"
